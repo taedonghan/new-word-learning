@@ -1,0 +1,17 @@
+**
+!Dockerfile
+!package.json
+!package-lock.json
+!server.mjs
+!index.html
+!tsconfig.json
+!vite.config.ts
+!src/
+!src/**
+!public/
+!public/**
+# Never ship environment files even if added under an allowed directory.
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
