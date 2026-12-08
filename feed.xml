@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 16:54:53 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 17:39:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 유튜브 영상 1,075개로 로블록스 계정 탈취…악성 크롬 확장 유포</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147810</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147810</guid>
+<pubDate>Tue, 08 Dec 2026 17:39:49 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[체크포인트, 개발자 모드로 직접 설치 유도…쿠키·디스코드 토큰·카드정보·지갑 복구문구 노려]]></description>
+</item>
+<item>
+<title>🇰🇷 🏭 랜섬웨어 '더 젠틀맨', 코스닥 상장 이차전지 부품기업 '성우' 해킹 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210078</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210078</guid>
+<pubDate>Tue, 08 Dec 2026 17:39:48 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[7일 다크웹 피해 명단 등재…실제 침해·유출 규모 미확인, 설계·공정 등 산업기밀 확인 필요]]></description>
+</item>
 <item>
 <title>🇯🇵 🚆 日 게이세이 스카이라이너 해킹, 한국인 이용자도 개인정보 유출 통지</title>
 <link>https://sports.hankooki.com/news/articleView.html?idxno=6944980</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 14:56:15 +0900</pubDate>
 <category>매일신문</category>
 <description><![CDATA[NHN클라우드 광주 데이터센터의 엔비디아 GPU 드라이버 취약점 침해와 연관됐으며, 일부 신분증 사본·비암호화 CI도 유출됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 ⚠️ MS 익스체인지 서버 치명적 취약점(CVE-2026-145693) 실제 공격에 악용</title>
-<link>https://www.inews24.com/view/2035093</link>
-<guid isPermaLink="false">https://www.inews24.com/view/2035093</guid>
-<pubDate>Tue, 08 Dec 2026 14:09:34 +0900</pubDate>
-<category>아이뉴스24·KISA</category>
-<description><![CDATA[CVSS 9.3 취약점이 실제 공격에 악용돼 CISA가 목록에 올렸고 KISA도 보안 조치를 권고했습니다. 자체 구축 익스체인지 서버 SE가 대상이며 패치 전까지 임시 대응책을 적용해야 합니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 NHN페이코, 계좌·주민번호 등 회원 606만명 정보 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261208106300017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261208106300017</guid>
-<pubDate>Tue, 08 Dec 2026 14:09:33 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[12월 5일 침해사고로 개인회원 570만명·가맹점 36만명 정보가 유출됐고 계좌번호와 일부 주민등록번호가 포함됐습니다. 로그인·결제 비밀번호와 카드 정보는 유출되지 않았습니다.]]></description>
 </item>
 </channel>
 </rss>
