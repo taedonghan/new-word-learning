@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 20:09:28 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 20:39:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 CISA, 익스체인지 취약점 연방기관 12/10까지 조치 명령</title>
+<link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</guid>
+<pubDate>Tue, 08 Dec 2026 20:39:37 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[CVE-2026-145693 KEV 등재, EEMS·EOMT 적용 의무…민간에도 권고]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 경찰, NHN페이코 유출 수사 착수…현대카드는 경기북부청</title>
 <link>https://www.ytn.co.kr/_ln/0103_202612082004230338</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 16:39:54 +0900</pubDate>
 <category>KBS</category>
 <description><![CDATA[오늘 오전 11시17분 공격을 인지해 의심 IP 3건과 홈페이지 접속을 전면 차단했으며, 일부 개인 주주의 주소 정보 등이 유출된 것으로 파악됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 KCC 인터넷 주문 시스템 해킹…운송기사 등 6만2천명 정보 유출</title>
-<link>https://www.ytn.co.kr/_ln/0103_202612081626445450</link>
-<guid isPermaLink="false">https://www.ytn.co.kr/_ln/0103_202612081626445450</guid>
-<pubDate>Tue, 08 Dec 2026 16:39:53 +0900</pubDate>
-<category>YTN</category>
-<description><![CDATA[5일 거래처 주문 시스템 '스마트파트너'가 해킹돼 직원·운송기사 이름·연락처·차량번호 등이 유출됐고 IP 차단 후 전수 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
