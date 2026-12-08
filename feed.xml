@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 19:24:58 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 20:09:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 경찰, NHN페이코 유출 수사 착수…현대카드는 경기북부청</title>
+<link>https://www.ytn.co.kr/_ln/0103_202612082004230338</link>
+<guid isPermaLink="false">https://www.ytn.co.kr/_ln/0103_202612082004230338</guid>
+<pubDate>Tue, 08 Dec 2026 20:09:28 +0900</pubDate>
+<category>YTN</category>
+<description><![CDATA[서울경찰청이 페이코 606만명 유출 수사에 착수, 현대카드 80만건은 경기북부청 배당]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 현대카드 유출 경로 확인…로그인 없는 '적립률 조회' 페이지 악용</title>
 <link>https://www.news1.kr/finance/insurance-card/6380317</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 16:39:53 +0900</pubDate>
 <category>YTN</category>
 <description><![CDATA[5일 거래처 주문 시스템 '스마트파트너'가 해킹돼 직원·운송기사 이름·연락처·차량번호 등이 유출됐고 IP 차단 후 전수 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇦🇺 🛒 호주 최대 마트 울워스 추가 해킹 정황에 온라인몰 전면 중단</title>
-<link>https://www.news1.kr/world/asia-australia/6379989</link>
-<guid isPermaLink="false">https://www.news1.kr/world/asia-australia/6379989</guid>
-<pubDate>Tue, 08 Dec 2026 16:27:47 +0900</pubDate>
-<category>뉴스1</category>
-<description><![CDATA[고객 DB 1,400만건 해킹 나흘 만에 추가 무단접근이 포착돼 호주·뉴질랜드 온라인 쇼핑과 적립 서비스를 중단했습니다.]]></description>
 </item>
 </channel>
 </rss>
