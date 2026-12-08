@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 07:39:49 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 08:25:02 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 AI 공격 받은 포트라, 코발트스트라이크 기존 라이선스 전면 폐기</title>
+<link>https://www.datanet.co.kr/news/articleView.html?idxno=301040</link>
+<guid isPermaLink="false">https://www.datanet.co.kr/news/articleView.html?idxno=301040</guid>
+<pubDate>Wed, 09 Dec 2026 08:25:03 +0900</pubDate>
+<category>데이터넷</category>
+<description><![CDATA[11/30 AI 기반 침해사고 대응으로 기존 라이선스 키 전부 무효화. 4.13.1 버전 배포 및 신규 키 순차 재발급(고객정보·패키지 유출 미확인).]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 세종 로컬푸드 위탁 서버 침해, 회원·판매자 정보 유출 정황</title>
+<link>https://tjmbc.co.kr/NewsArticle/877780</link>
+<guid isPermaLink="false">https://tjmbc.co.kr/NewsArticle/877780</guid>
+<pubDate>Wed, 09 Dec 2026 08:25:02 +0900</pubDate>
+<category>대전MBC</category>
+<description><![CDATA[싱싱장터 위탁 서버 외부 공격으로 회원·판매자 이름·연락처·주소·정산계좌 유출 정황(카드·주민번호 제외). KISA 신고 후 조사 중.]]></description>
+</item>
 <item>
 <title>🇺🇸 🚨 AI 기반 해커, 오픈소스 SSO 'Apereo CAS' 뚫고 인증 비밀 탈취</title>
 <link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 02:42:36 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[JP모건 체이스는 소셜미디어에서 제기된 다크웹 데이터 유출 주장을 조사 중이나, 현재까지 실제 유출을 뒷받침하는 증거는 찾지 못했다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 한국과학영재학교 재학생, 교내 서버 해킹해 성적·메신저 열람</title>
-<link>https://www.yna.co.kr/view/AKR20261207152500017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261207152500017</guid>
-<pubDate>Tue, 08 Dec 2026 22:10:17 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[기말고사를 앞두고 재학생이 교내 서버에 무단 접속해 미공개 성적과 교사 메신저를 열람·공유했으며, 학교는 문항 교체 후 시험을 진행 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 리눅스 커널, 2주간 CVE 2,300여 건 공개…9년 된 TCP 하이재킹 포함</title>
-<link>https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html</guid>
-<pubDate>Tue, 08 Dec 2026 21:40:33 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[9년 묵은 로컬 TCP 포트 탈취(CVE-2026-143532, PoC 공개)와 고위험 버그가 포함돼 6.1.194 이상 패치됐고, 5.10·5.15는 지원이 종료됐습니다.]]></description>
 </item>
 </channel>
 </rss>
