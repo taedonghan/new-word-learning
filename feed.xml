@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 07:24:46 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 07:39:49 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🚨 AI 기반 해커, 오픈소스 SSO 'Apereo CAS' 뚫고 인증 비밀 탈취</title>
+<link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</guid>
+<pubDate>Wed, 09 Dec 2026 07:39:49 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[LLM 기반 공격 도구를 쓴 해커가 Apereo CAS RCE 취약점으로 물류·보험사 3곳을 뚫고 TOTP 시드 9천개·서명 키를 탈취했습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 ✈️ 美 델타항공 해킹 여파… 고객 43만명 정보 유출 의혹에 집단소송 2건 제기</title>
 <link>https://www.koreadaily.com/article/20261208141454978</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 21:40:33 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[9년 묵은 로컬 TCP 포트 탈취(CVE-2026-143532, PoC 공개)와 고위험 버그가 포함돼 6.1.194 이상 패치됐고, 5.10·5.15는 지원이 종료됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 CISA, 익스체인지 취약점 연방기관 12/10까지 조치 명령</title>
-<link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</guid>
-<pubDate>Tue, 08 Dec 2026 20:39:37 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[CVE-2026-145693 KEV 등재, EEMS·EOMT 적용 의무…민간에도 권고]]></description>
 </item>
 </channel>
 </rss>
