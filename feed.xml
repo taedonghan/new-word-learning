@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 20:39:37 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 21:40:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 리눅스 커널, 2주간 CVE 2,300여 건 공개…9년 된 TCP 하이재킹 포함</title>
+<link>https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html</guid>
+<pubDate>Tue, 08 Dec 2026 21:40:33 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[9년 묵은 로컬 TCP 포트 탈취(CVE-2026-143532, PoC 공개)와 고위험 버그가 포함돼 6.1.194 이상 패치됐고, 5.10·5.15는 지원이 종료됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 CISA, 익스체인지 취약점 연방기관 12/10까지 조치 명령</title>
 <link>https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 16:54:53 +0900</pubDate>
 <category>스포츠한국</category>
 <description><![CDATA[좌석 예약 시스템 해킹(최대 337만건)과 관련해 한국인 전자승차권 이용자들도 이름·생년월일·이메일·동행인 정보 유출 가능성을 통지받았습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 한국예탁결제원 증권대행 홈페이지 해킹…개인 주주 주소 등 유출</title>
-<link>https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733104&amp;ref=A</link>
-<guid isPermaLink="false">https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733104&amp;ref=A</guid>
-<pubDate>Tue, 08 Dec 2026 16:39:54 +0900</pubDate>
-<category>KBS</category>
-<description><![CDATA[오늘 오전 11시17분 공격을 인지해 의심 IP 3건과 홈페이지 접속을 전면 차단했으며, 일부 개인 주주의 주소 정보 등이 유출된 것으로 파악됐습니다.]]></description>
 </item>
 </channel>
 </rss>
