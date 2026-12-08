@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 07:09:35 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 07:24:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 ✈️ 美 델타항공 해킹 여파… 고객 43만명 정보 유출 의혹에 집단소송 2건 제기</title>
+<link>https://www.koreadaily.com/article/20261208141454978</link>
+<guid isPermaLink="false">https://www.koreadaily.com/article/20261208141454978</guid>
+<pubDate>Wed, 09 Dec 2026 07:24:46 +0900</pubDate>
+<category>미주중앙일보</category>
+<description><![CDATA[랜섬웨어 조직 인셉션의 델타항공 144GB 해킹 주장과 고객 43만3천명 여권·신용카드 유출 의혹 속에 연방법원에 집단소송 2건이 제기됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏫 한과영 해킹, 4개월간 SQLi·세션 조작으로 교사·관리자 계정 탈취</title>
 <link>https://www.yna.co.kr/view/AKR20261209000900017</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 20:39:37 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[CVE-2026-145693 KEV 등재, EEMS·EOMT 적용 의무…민간에도 권고]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 경찰, NHN페이코 유출 수사 착수…현대카드는 경기북부청</title>
-<link>https://www.ytn.co.kr/_ln/0103_202612082004230338</link>
-<guid isPermaLink="false">https://www.ytn.co.kr/_ln/0103_202612082004230338</guid>
-<pubDate>Tue, 08 Dec 2026 20:09:28 +0900</pubDate>
-<category>YTN</category>
-<description><![CDATA[서울경찰청이 페이코 606만명 유출 수사에 착수, 현대카드 80만건은 경기북부청 배당]]></description>
 </item>
 </channel>
 </rss>
