@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 02:42:36 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:12:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🦠 TradingView 위장 macOS 악성코드 'LawfulRAT' 발견</title>
+<link>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</guid>
+<pubDate>Wed, 09 Dec 2026 04:12:39 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[Rust 기반 신종 macOS 악성코드 LawfulRAT이 가상 디스플레이 뒤에 숨어 브라우저 세션·가상자산 지갑·자격증명을 탈취하는 것으로 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏦 JP모건, 다크웹 유출 주장 조사…증거 미발견</title>
 <link>https://www.channelnewsasia.com/business/jpmorgan-investigating-alleged-data-breach-finds-no-evidence-leak-6641571</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 17:54:53 +0900</pubDate>
 <category>프레시안</category>
 <description><![CDATA[옛 주차정보시스템 서버 격리·KISA 신고, 이름·차량번호·휴대전화·2011~2016년 카드번호 60건 저장]]></description>
-</item>
-<item>
-<title>🌐 💻 유튜브 영상 1,075개로 로블록스 계정 탈취…악성 크롬 확장 유포</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147810</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147810</guid>
-<pubDate>Tue, 08 Dec 2026 17:39:49 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[체크포인트, 개발자 모드로 직접 설치 유도…쿠키·디스코드 토큰·카드정보·지갑 복구문구 노려]]></description>
 </item>
 </channel>
 </rss>
