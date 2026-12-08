@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 13:54:34 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 14:09:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 ⚠️ MS 익스체인지 서버 치명적 취약점(CVE-2026-145693) 실제 공격에 악용</title>
+<link>https://www.inews24.com/view/2035093</link>
+<guid isPermaLink="false">https://www.inews24.com/view/2035093</guid>
+<pubDate>Tue, 08 Dec 2026 14:09:34 +0900</pubDate>
+<category>아이뉴스24·KISA</category>
+<description><![CDATA[CVSS 9.3 취약점이 실제 공격에 악용돼 CISA가 목록에 올렸고 KISA도 보안 조치를 권고했습니다. 자체 구축 익스체인지 서버 SE가 대상이며 패치 전까지 임시 대응책을 적용해야 합니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💳 NHN페이코, 계좌·주민번호 등 회원 606만명 정보 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261208106300017</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261208106300017</guid>
+<pubDate>Tue, 08 Dec 2026 14:09:33 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[12월 5일 침해사고로 개인회원 570만명·가맹점 36만명 정보가 유출됐고 계좌번호와 일부 주민등록번호가 포함됐습니다. 로그인·결제 비밀번호와 카드 정보는 유출되지 않았습니다.]]></description>
+</item>
 <item>
 <title>🌐 🐙 가짜 프로그램 배포하는 GitHub 저장소 3,500여 개…Mops Stealer 유포</title>
 <link>https://socket.dev/blog/github-mops-stealer</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 08:43:54 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[LG에너지솔루션이 8일 오전 8시 기준 글로벌 생산시설 15곳 중 13곳의 복구를 마치고 생산을 재개했다. 전날 오후 10시 10곳에서 밤사이 3곳이 늘었고 남은 2곳은 안전성 점검 뒤 순차 가동 예정이다. 같은 날 오전 산업통상부와 KISA 등 유관기관이 현장을 방문해 핵심기술 데이터가 몰린 오창공장 서버의 안전성과 국가핵심기술로 지정된 이차전지 기술의 국외 유출 가능성을 국정원과 함께 점검한다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 페이소프트 유출, 비영리단체·후원금 결제까지 확산</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210058</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210058</guid>
-<pubDate>Tue, 08 Dec 2026 08:28:00 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[정기결제 솔루션 페이소프트 침해로 납부자 6,694명의 정기결제 동의서 이미지가 유출됐고 이용기관별 최대 555명까지 피해가 확인됐다. 계정 찾기·비밀번호 재설정 취약점으로 접근해 권한 관리가 미흡했던 동의서 파일을 가져갔으며, 카드번호·유효기간이 포함됐을 수 있다(CVC·결제 비밀번호 미포함). NGO·복지기관 후원금 수납 서비스까지 쓰는 업체라 후원단체 피해도 확인됐고, 효성에프엠에스 침해와의 연관성은 조사 중이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏨 파르나스호텔 식음 예약시스템 해킹, 이름·연락처·예약정보 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261208024200030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261208024200030</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[파르나스호텔앤리조트가 12월 4일 외부 비인가 접근으로 식음 예약시스템의 고객 예약정보가 조회된 정황을 인지해 접근 경로를 차단했다. 유출 항목은 이름·전화번호·이메일·성별·식음료 업장 예약정보·인룸 다이닝 이용정보이며, 회사는 조사와 함께 결제 요청 메시지의 링크를 누르지 말라고 당부했다.]]></description>
 </item>
 </channel>
 </rss>
