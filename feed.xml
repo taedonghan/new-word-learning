@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 04:41:32 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:41:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🛡 MS 12월 정기 패치: 취약점 1,329건 수정·실제 악용 제로데이 2건 포함</title>
+<link>https://aretiq.ai/bulletins/microsoft-december-2026/</link>
+<guid isPermaLink="false">https://aretiq.ai/bulletins/microsoft-december-2026/</guid>
+<pubDate>Wed, 09 Dec 2026 04:41:40 +0900</pubDate>
+<category>Aretiq AI</category>
+<description><![CDATA[마이크로소프트가 12월 정기 보안 업데이트로 취약점 1,329건(치명적 107건)을 패치했으며 Azure API·Exchange 등 실제 악용 제로데이 2건이 포함됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ 美 텍사스 인력위원회(TWC), 계정 탈취 신고 속 수일째 시스템 중단</title>
 <link>https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 18:42:01 +0900</pubDate>
 <category>뉴스1</category>
 <description><![CDATA[금감원·개보위 신고 완료, 개인회원·카드 결제 정보는 미유출로 파악]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 삼성증권 해킹 유출 항목 확대…주민번호·여권번호·계좌 비밀번호까지</title>
-<link>https://www.globale.co.kr/news/articleView.html?idxno=42124</link>
-<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42124</guid>
-<pubDate>Tue, 08 Dec 2026 18:09:34 +0900</pubDate>
-<category>글로벌E</category>
-<description><![CDATA[1만3,895명 대상, 계좌 비밀번호는 암호화 상태…HTS ID·거래내역·잔고도 포함]]></description>
 </item>
 </channel>
 </rss>
