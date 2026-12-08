@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 19:11:27 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 19:24:58 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 현대카드 유출 경로 확인…로그인 없는 '적립률 조회' 페이지 악용</title>
+<link>https://www.news1.kr/finance/insurance-card/6380317</link>
+<guid isPermaLink="false">https://www.news1.kr/finance/insurance-card/6380317</guid>
+<pubDate>Tue, 08 Dec 2026 19:24:58 +0900</pubDate>
+<category>뉴스1</category>
+<description><![CDATA[성명·연락처·자택주소·이메일·암호화 계좌번호 유출 의심, 주민번호·결제정보 제외]]></description>
+</item>
 <item>
 <title>🇦🇺 🔓 호주우정공사(Australia Post) 해킹…고객 500만·임직원 33만5천명 정보 유출</title>
 <link>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 16:27:47 +0900</pubDate>
 <category>뉴스1</category>
 <description><![CDATA[고객 DB 1,400만건 해킹 나흘 만에 추가 무단접근이 포착돼 호주·뉴질랜드 온라인 쇼핑과 적립 서비스를 중단했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 페이코·NHN클라우드 해킹에 AI 도구 '아르텍스' 사용 정황</title>
-<link>https://www.yna.co.kr/view/AKR20261208132500017?input=1195m</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261208132500017?input=1195m</guid>
-<pubDate>Tue, 08 Dec 2026 15:42:48 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[NHN클라우드가 점검을 요청한 외부 IP에서 중국산 AI 자율 침투 도구 '아르텍스' 관리 화면 흔적이 관측된 것으로 전해졌습니다.]]></description>
 </item>
 </channel>
 </rss>
