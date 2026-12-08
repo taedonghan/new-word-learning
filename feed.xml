@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 17:54:53 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:09:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 삼성증권 해킹 유출 항목 확대…주민번호·여권번호·계좌 비밀번호까지</title>
+<link>https://www.globale.co.kr/news/articleView.html?idxno=42124</link>
+<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42124</guid>
+<pubDate>Tue, 08 Dec 2026 18:09:34 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[1만3,895명 대상, 계좌 비밀번호는 암호화 상태…HTS ID·거래내역·잔고도 포함]]></description>
+</item>
 <item>
 <title>🌐 🛒 해킹 조직 N0n, 쿠팡 계열 명품 플랫폼 '파페치' 정보 탈취 주장</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210079</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 15:26:48 +0900</pubDate>
 <category>뉴스1</category>
 <description><![CDATA[금융감독원이 606만 명 개인정보가 유출된 NHN페이코에 대해 8일 현장점검에 착수했으며 14일까지 점검을 진행할 예정입니다.]]></description>
-</item>
-<item>
-<title>🇨🇭 🏢 네슬레, 사이버 보안 사고 징후 조사 착수</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147839</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147839</guid>
-<pubDate>Tue, 08 Dec 2026 15:12:42 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[해킹 조직 '엠페라도르'가 파일 36만 개(51GB) 탈취를 주장하며 8,000만 달러를 요구해 네슬레가 외부 전문가를 투입해 조사 중이며 운영 차질은 없습니다.]]></description>
 </item>
 </channel>
 </rss>
