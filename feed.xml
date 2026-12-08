@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 13:09:46 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 13:54:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🐙 가짜 프로그램 배포하는 GitHub 저장소 3,500여 개…Mops Stealer 유포</title>
+<link>https://socket.dev/blog/github-mops-stealer</link>
+<guid isPermaLink="false">https://socket.dev/blog/github-mops-stealer</guid>
+<pubDate>Tue, 08 Dec 2026 13:54:35 +0900</pubDate>
+<category>Socket</category>
+<description><![CDATA[로블록스 스크립트·게임 치트·크랙 프로그램·AI 도구로 위장한 GitHub 페이지 3,500여 개가 브라우저·지갑·게임 계정 탈취 악성코드를 퍼뜨렸습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💳 NHN페이코 해킹으로 개인정보 570만건 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261208106500017</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261208106500017</guid>
+<pubDate>Tue, 08 Dec 2026 13:54:34 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[NHN페이코가 해킹으로 570만건의 개인정보가 유출됐다고 밝혔습니다. 결제정보는 포함되지 않았다고 합니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 국내 병·의원 등 136곳 랜섬웨어 침입 확인…추가 공격 차단</title>
 <link>https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850162.html</link>
@@ -85,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[파르나스호텔앤리조트가 12월 4일 외부 비인가 접근으로 식음 예약시스템의 고객 예약정보가 조회된 정황을 인지해 접근 경로를 차단했다. 유출 항목은 이름·전화번호·이메일·성별·식음료 업장 예약정보·인룸 다이닝 이용정보이며, 회사는 조사와 함께 결제 요청 메시지의 링크를 누르지 말라고 당부했다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 KISA, 엔비디아 GPU 드라이버 취약점 3건 업데이트 권고</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210050</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210050</guid>
-<pubDate>Mon, 07 Dec 2026 23:58:00 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[KISA가 엔비디아 GPU 드라이버의 고위험 취약점 3건(Out-of-Bounds Write 2건, Use-After-Free 1건, 모두 CVSS 7.8)에 대해 최신 버전 업데이트를 권고했다. GeForce·RTX·Quadro·NVS·Tesla·vGPU 등이 영향권이며, NHN클라우드 사고에서 GPU 드라이버 취약점이 악용된 것과의 직접 연관성은 추가 확인이 필요하다.]]></description>
 </item>
 </channel>
 </rss>
