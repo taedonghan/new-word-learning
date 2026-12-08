@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 04:12:46 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:41:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ 美 텍사스 인력위원회(TWC), 계정 탈취 신고 속 수일째 시스템 중단</title>
+<link>https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</guid>
+<pubDate>Wed, 09 Dec 2026 04:41:32 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[미국 텍사스 인력위원회 실업급여 포털 등이 계정·MFA 탈취 신고 직후 '긴급 점검' 명목으로 지난주부터 수일째 전면 중단 상태입니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🚨 FBI, AI 자동화 공격(SI)·아르텍스(ARTEX) 추가 침해지표 경고</title>
 <link>https://www.ic3.gov/PSA/2026/PSA261205</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 18:09:34 +0900</pubDate>
 <category>글로벌E</category>
 <description><![CDATA[1만3,895명 대상, 계좌 비밀번호는 암호화 상태…HTS ID·거래내역·잔고도 포함]]></description>
-</item>
-<item>
-<title>🌐 🛒 해킹 조직 N0n, 쿠팡 계열 명품 플랫폼 '파페치' 정보 탈취 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210079</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210079</guid>
-<pubDate>Tue, 08 Dec 2026 17:54:54 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[임직원 19명 명부·스토어 6곳 접근권한 탈취 주장…실제 침해·고객정보 유출은 미확인]]></description>
 </item>
 </channel>
 </rss>
