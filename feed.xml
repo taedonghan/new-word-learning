@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 17:39:48 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 17:54:53 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🛒 해킹 조직 N0n, 쿠팡 계열 명품 플랫폼 '파페치' 정보 탈취 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210079</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210079</guid>
+<pubDate>Tue, 08 Dec 2026 17:54:54 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[임직원 19명 명부·스토어 6곳 접근권한 탈취 주장…실제 침해·고객정보 유출은 미확인]]></description>
+</item>
+<item>
+<title>🇰🇷 🏛️ 부산시설공단 공영주차장 옛 서버 악성코드 감염…2만2천명 유출 우려</title>
+<link>https://www.nocutnews.co.kr/news/6618296</link>
+<guid isPermaLink="false">https://www.nocutnews.co.kr/news/6618296</guid>
+<pubDate>Tue, 08 Dec 2026 17:54:53 +0900</pubDate>
+<category>프레시안</category>
+<description><![CDATA[옛 주차정보시스템 서버 격리·KISA 신고, 이름·차량번호·휴대전화·2011~2016년 카드번호 60건 저장]]></description>
+</item>
 <item>
 <title>🌐 💻 유튜브 영상 1,075개로 로블록스 계정 탈취…악성 크롬 확장 유포</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=147810</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 15:12:42 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[해킹 조직 '엠페라도르'가 파일 36만 개(51GB) 탈취를 주장하며 8,000만 달러를 요구해 네슬레가 외부 전문가를 투입해 조사 중이며 운영 차질은 없습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Aretiq AI, LiteLLM 치명적·Payload CMS 고위험 취약점 공지</title>
-<link>https://aretiq.ai/bulletins/2026-12-08/</link>
-<guid isPermaLink="false">https://aretiq.ai/bulletins/2026-12-08/</guid>
-<pubDate>Tue, 08 Dec 2026 14:56:16 +0900</pubDate>
-<category>Aretiq AI</category>
-<description><![CDATA[LiteLLM(CVE-2026-145672)이 PoC 공개로 CRITICAL(AAS 12.3) 상향됐고, Payload CMS(CVE-2026-144465, CVSS 8.7)가 신규 등록됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 NHN페이코 유출, NHN클라우드 해킹 연관·신분증 사본 포함</title>
-<link>https://www.imaeil.com/page/view/2026120814454194972</link>
-<guid isPermaLink="false">https://www.imaeil.com/page/view/2026120814454194972</guid>
-<pubDate>Tue, 08 Dec 2026 14:56:15 +0900</pubDate>
-<category>매일신문</category>
-<description><![CDATA[NHN클라우드 광주 데이터센터의 엔비디아 GPU 드라이버 취약점 침해와 연관됐으며, 일부 신분증 사본·비암호화 CI도 유출됐습니다.]]></description>
 </item>
 </channel>
 </rss>
