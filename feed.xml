@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 04:12:39 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:12:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🚨 FBI, AI 자동화 공격(SI)·아르텍스(ARTEX) 추가 침해지표 경고</title>
+<link>https://www.ic3.gov/PSA/2026/PSA261205</link>
+<guid isPermaLink="false">https://www.ic3.gov/PSA/2026/PSA261205</guid>
+<pubDate>Wed, 09 Dec 2026 04:12:46 +0900</pubDate>
+<category>WaterISAC / FBI IC3</category>
+<description><![CDATA[FBI가 AI 기반 자동화 공격과 아르텍스(ARTEX) 관련 악성 IP 약 100개 및 탐색 행위 지표를 추가 공개하고 대응을 권고했습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🦠 TradingView 위장 macOS 악성코드 'LawfulRAT' 발견</title>
 <link>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 17:54:54 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[임직원 19명 명부·스토어 6곳 접근권한 탈취 주장…실제 침해·고객정보 유출은 미확인]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 부산시설공단 공영주차장 옛 서버 악성코드 감염…2만2천명 유출 우려</title>
-<link>https://www.nocutnews.co.kr/news/6618296</link>
-<guid isPermaLink="false">https://www.nocutnews.co.kr/news/6618296</guid>
-<pubDate>Tue, 08 Dec 2026 17:54:53 +0900</pubDate>
-<category>프레시안</category>
-<description><![CDATA[옛 주차정보시스템 서버 격리·KISA 신고, 이름·차량번호·휴대전화·2011~2016년 카드번호 60건 저장]]></description>
 </item>
 </channel>
 </rss>
