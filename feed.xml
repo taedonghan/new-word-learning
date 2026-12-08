@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 04:41:40 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 05:12:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 산은 퇴직연금·뱅킹, 로그인 허점으로 뚫려… 216명 개인신용정보 유출</title>
+<link>https://www.kmib.co.kr/article/20261209500003</link>
+<guid isPermaLink="false">https://www.kmib.co.kr/article/20261209500003</guid>
+<pubDate>Wed, 09 Dec 2026 05:12:34 +0900</pubDate>
+<category>국민일보</category>
+<description><![CDATA[한국산업은행 퇴직연금·뱅킹 시스템이 인증 없는 특정 페이지 접근 취약점으로 해킹돼 가입자 216명의 주민번호·계좌번호 등 13개 항목이 유출됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🛡 MS 12월 정기 패치: 취약점 1,329건 수정·실제 악용 제로데이 2건 포함</title>
 <link>https://aretiq.ai/bulletins/microsoft-december-2026/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 19:11:26 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[이름·주소·이메일 등 유출, 금융·신분증 정보는 미포함·서비스 정상 운영]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 현대카드 해킹…가맹점주 80만명 개인정보 유출</title>
-<link>https://www.news1.kr/finance/insurance-card/6380294</link>
-<guid isPermaLink="false">https://www.news1.kr/finance/insurance-card/6380294</guid>
-<pubDate>Tue, 08 Dec 2026 18:42:01 +0900</pubDate>
-<category>뉴스1</category>
-<description><![CDATA[금감원·개보위 신고 완료, 개인회원·카드 결제 정보는 미유출로 파악]]></description>
 </item>
 </channel>
 </rss>
