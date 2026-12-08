@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 05:12:34 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 06:09:42 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🚨 워드프레스 ExtendThemes 플러그인 8종 공급망 공격… 비인가 관리자 생성</title>
+<link>https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</guid>
+<pubDate>Wed, 09 Dec 2026 06:09:42 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[22만여 곳에 설치된 ExtendThemes 워드프레스 플러그인 8종의 알림 피드가 변조돼 악성 스크립트 실행 및 비인가 관리자 생성이 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 산은 퇴직연금·뱅킹, 로그인 허점으로 뚫려… 216명 개인신용정보 유출</title>
 <link>https://www.kmib.co.kr/article/20261209500003</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 19:24:58 +0900</pubDate>
 <category>뉴스1</category>
 <description><![CDATA[성명·연락처·자택주소·이메일·암호화 계좌번호 유출 의심, 주민번호·결제정보 제외]]></description>
-</item>
-<item>
-<title>🇦🇺 🔓 호주우정공사(Australia Post) 해킹…고객 500만·임직원 33만5천명 정보 유출</title>
-<link>https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/</guid>
-<pubDate>Tue, 08 Dec 2026 19:11:26 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[이름·주소·이메일 등 유출, 금융·신분증 정보는 미포함·서비스 정상 운영]]></description>
 </item>
 </channel>
 </rss>
