@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 18:09:35 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:42:01 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 현대카드 해킹…가맹점주 80만명 개인정보 유출</title>
+<link>https://www.news1.kr/finance/insurance-card/6380294</link>
+<guid isPermaLink="false">https://www.news1.kr/finance/insurance-card/6380294</guid>
+<pubDate>Tue, 08 Dec 2026 18:42:01 +0900</pubDate>
+<category>뉴스1</category>
+<description><![CDATA[금감원·개보위 신고 완료, 개인회원·카드 결제 정보는 미유출로 파악]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 삼성증권 해킹 유출 항목 확대…주민번호·여권번호·계좌 비밀번호까지</title>
 <link>https://www.globale.co.kr/news/articleView.html?idxno=42124</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 15:42:47 +0900</pubDate>
 <category>전자신문</category>
 <description><![CDATA[한국예탁결제원이 8일 외부 해킹 공격을 인지해 구체적인 개인정보 유출 여부와 규모를 조사 중이며, 확인 시 공식 발표할 예정입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 금감원, '606만 명 유출' NHN페이코 현장점검 착수</title>
-<link>https://www.news1.kr/finance/general-finance/6379878</link>
-<guid isPermaLink="false">https://www.news1.kr/finance/general-finance/6379878</guid>
-<pubDate>Tue, 08 Dec 2026 15:26:48 +0900</pubDate>
-<category>뉴스1</category>
-<description><![CDATA[금융감독원이 606만 명 개인정보가 유출된 NHN페이코에 대해 8일 현장점검에 착수했으며 14일까지 점검을 진행할 예정입니다.]]></description>
 </item>
 </channel>
 </rss>
