@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 15:26:48 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 15:42:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 페이코·NHN클라우드 해킹에 AI 도구 '아르텍스' 사용 정황</title>
+<link>https://www.yna.co.kr/view/AKR20261208132500017?input=1195m</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261208132500017?input=1195m</guid>
+<pubDate>Tue, 08 Dec 2026 15:42:48 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[NHN클라우드가 점검을 요청한 외부 IP에서 중국산 AI 자율 침투 도구 '아르텍스' 관리 화면 흔적이 관측된 것으로 전해졌습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏦 한국예탁결제원 해킹 공격 받아…정보유출 여부 확인 중</title>
+<link>https://www.etnews.com/20261208000382</link>
+<guid isPermaLink="false">https://www.etnews.com/20261208000382</guid>
+<pubDate>Tue, 08 Dec 2026 15:42:47 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[한국예탁결제원이 8일 외부 해킹 공격을 인지해 구체적인 개인정보 유출 여부와 규모를 조사 중이며, 확인 시 공식 발표할 예정입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 금감원, '606만 명 유출' NHN페이코 현장점검 착수</title>
 <link>https://www.news1.kr/finance/general-finance/6379878</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 13:09:46 +0900</pubDate>
 <category>서울경제</category>
 <description><![CDATA[경찰이 NH투자증권(7,961명)과 삼성증권(1만 3,895명) 해킹·정보유출 사건의 경위와 범위를 파악하기 위해 입건 전 조사에 착수했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 신종 랜섬웨어 '나이트스파이어', 중소 병의원 침해로 휴진 피해</title>
-<link>https://www.yna.co.kr/view/AKR20261208083000004</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261208083000004</guid>
-<pubDate>Tue, 08 Dec 2026 12:09:42 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[유지보수업체를 통해 침투하는 이중 탈취형 랜섬웨어에 경찰·KISA가 보안 권고를 배포하고 5개 병의원 파일 627만여 개를 복구했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🛒 도어대시 해킹, 이메일 2억7,400만 개·배달 주소 유출 확인</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147834</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147834</guid>
-<pubDate>Tue, 08 Dec 2026 11:45:01 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[HIBP가 도어대시 유출 2억7,390만 계정을 등록했습니다. 이름·전화번호·배달 주소가 포함됐으며 공격 조직은 3억 건 이상을 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
