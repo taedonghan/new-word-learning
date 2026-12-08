@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 16:39:53 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:54:53 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🚆 日 게이세이 스카이라이너 해킹, 한국인 이용자도 개인정보 유출 통지</title>
+<link>https://sports.hankooki.com/news/articleView.html?idxno=6944980</link>
+<guid isPermaLink="false">https://sports.hankooki.com/news/articleView.html?idxno=6944980</guid>
+<pubDate>Tue, 08 Dec 2026 16:54:53 +0900</pubDate>
+<category>스포츠한국</category>
+<description><![CDATA[좌석 예약 시스템 해킹(최대 337만건)과 관련해 한국인 전자승차권 이용자들도 이름·생년월일·이메일·동행인 정보 유출 가능성을 통지받았습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 한국예탁결제원 증권대행 홈페이지 해킹…개인 주주 주소 등 유출</title>
 <link>https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733104&amp;ref=A</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 14:09:33 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[12월 5일 침해사고로 개인회원 570만명·가맹점 36만명 정보가 유출됐고 계좌번호와 일부 주민등록번호가 포함됐습니다. 로그인·결제 비밀번호와 카드 정보는 유출되지 않았습니다.]]></description>
-</item>
-<item>
-<title>🌐 🐙 가짜 프로그램 배포하는 GitHub 저장소 3,500여 개…Mops Stealer 유포</title>
-<link>https://socket.dev/blog/github-mops-stealer</link>
-<guid isPermaLink="false">https://socket.dev/blog/github-mops-stealer</guid>
-<pubDate>Tue, 08 Dec 2026 13:54:35 +0900</pubDate>
-<category>Socket</category>
-<description><![CDATA[로블록스 스크립트·게임 치트·크랙 프로그램·AI 도구로 위장한 GitHub 페이지 3,500여 개가 브라우저·지갑·게임 계정 탈취 악성코드를 퍼뜨렸습니다.]]></description>
 </item>
 </channel>
 </rss>
