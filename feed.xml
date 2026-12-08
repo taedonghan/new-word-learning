@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 21:40:33 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 22:10:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 한국과학영재학교 재학생, 교내 서버 해킹해 성적·메신저 열람</title>
+<link>https://www.yna.co.kr/view/AKR20261207152500017</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261207152500017</guid>
+<pubDate>Tue, 08 Dec 2026 22:10:17 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[기말고사를 앞두고 재학생이 교내 서버에 무단 접속해 미공개 성적과 교사 메신저를 열람·공유했으며, 학교는 문항 교체 후 시험을 진행 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 리눅스 커널, 2주간 CVE 2,300여 건 공개…9년 된 TCP 하이재킹 포함</title>
 <link>https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 17:39:48 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[7일 다크웹 피해 명단 등재…실제 침해·유출 규모 미확인, 설계·공정 등 산업기밀 확인 필요]]></description>
-</item>
-<item>
-<title>🇯🇵 🚆 日 게이세이 스카이라이너 해킹, 한국인 이용자도 개인정보 유출 통지</title>
-<link>https://sports.hankooki.com/news/articleView.html?idxno=6944980</link>
-<guid isPermaLink="false">https://sports.hankooki.com/news/articleView.html?idxno=6944980</guid>
-<pubDate>Tue, 08 Dec 2026 16:54:53 +0900</pubDate>
-<category>스포츠한국</category>
-<description><![CDATA[좌석 예약 시스템 해킹(최대 337만건)과 관련해 한국인 전자승차권 이용자들도 이름·생년월일·이메일·동행인 정보 유출 가능성을 통지받았습니다.]]></description>
 </item>
 </channel>
 </rss>
