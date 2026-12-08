@@ -4,23 +4,15 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 10:11:53 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 10:13:28 +0900</lastBuildDate>
 <ttl>15</ttl>
 <item>
 <title>🇯🇵 🏢 사이게임즈, 서버 해킹 여파로 ‘우마무스메’ 등 주요 게임 긴급 점검</title>
 <link>https://game.donga.com/125482/</link>
 <guid isPermaLink="false">https://game.donga.com/125482/</guid>
-<pubDate>Tue, 08 Dec 2026 09:58:46 +0900</pubDate>
+<pubDate>Tue, 08 Dec 2026 10:13:28 +0900</pubDate>
 <category>게임동아</category>
 <description><![CDATA[일본 게임사 사이게임즈의 서버 인프라를 담당하는 NHN 테코러스가 7일 자사 데이터센터 내 관리 서버에 대한 외부 무단 접근 흔적을 확인했다. 이에 따라 ‘우마무스메 프리티 더비’, ‘그랑블루 판타지’, ‘프린세스 커넥트! Re:Dive’ 등 일본 주요 게임이 긴급 점검에 들어갔으며 ‘섀도우버스: 월즈 비욘드’는 영향에서 제외됐다. 외부 침입 경로를 차단하고 원인을 조사 중이며 개인정보 유출 여부는 아직 공개되지 않았다.]]></description>
-</item>
-<item>
-<title>🔧 ✅ 테스트 — 이 글이 보이면 팀즈 연동 성공</title>
-<link>https://example.com</link>
-<guid isPermaLink="false">https://example.com</guid>
-<pubDate>Tue, 08 Dec 2026 09:14:17 +0900</pubDate>
-<category>연결 점검</category>
-<description><![CDATA[일꾼이 RSS 파이프라인을 확인하려고 임시로 넣은 항목입니다. 이 글이 팀즈에 보이면 트리거와 게시 액션이 정상 동작하는 것이고, 링크가 example.com으로 열리면 링크 항목도 올바르게 잡힌 것입니다. 확인이 끝나면 새 속보가 쌓이면서 피드에서 자연히 밀려납니다.]]></description>
 </item>
 <item>
 <title>🇰🇷 💳 NH투자증권 해킹 피해 8,000명 육박…고객 계좌번호까지 유출</title>
