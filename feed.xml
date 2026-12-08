@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 16:27:47 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 16:39:53 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 한국예탁결제원 증권대행 홈페이지 해킹…개인 주주 주소 등 유출</title>
+<link>https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733104&amp;ref=A</link>
+<guid isPermaLink="false">https://news.kbs.co.kr/news/pc/view/view.do?ncd=8733104&amp;ref=A</guid>
+<pubDate>Tue, 08 Dec 2026 16:39:54 +0900</pubDate>
+<category>KBS</category>
+<description><![CDATA[오늘 오전 11시17분 공격을 인지해 의심 IP 3건과 홈페이지 접속을 전면 차단했으며, 일부 개인 주주의 주소 정보 등이 유출된 것으로 파악됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏭 KCC 인터넷 주문 시스템 해킹…운송기사 등 6만2천명 정보 유출</title>
+<link>https://www.ytn.co.kr/_ln/0103_202612081626445450</link>
+<guid isPermaLink="false">https://www.ytn.co.kr/_ln/0103_202612081626445450</guid>
+<pubDate>Tue, 08 Dec 2026 16:39:53 +0900</pubDate>
+<category>YTN</category>
+<description><![CDATA[5일 거래처 주문 시스템 '스마트파트너'가 해킹돼 직원·운송기사 이름·연락처·차량번호 등이 유출됐고 IP 차단 후 전수 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇦🇺 🛒 호주 최대 마트 울워스 추가 해킹 정황에 온라인몰 전면 중단</title>
 <link>https://www.news1.kr/world/asia-australia/6379989</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 13:54:35 +0900</pubDate>
 <category>Socket</category>
 <description><![CDATA[로블록스 스크립트·게임 치트·크랙 프로그램·AI 도구로 위장한 GitHub 페이지 3,500여 개가 브라우저·지갑·게임 계정 탈취 악성코드를 퍼뜨렸습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 NHN페이코 해킹으로 개인정보 570만건 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261208106500017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261208106500017</guid>
-<pubDate>Tue, 08 Dec 2026 13:54:34 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[NHN페이코가 해킹으로 570만건의 개인정보가 유출됐다고 밝혔습니다. 결제정보는 포함되지 않았다고 합니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 국내 병·의원 등 136곳 랜섬웨어 침입 확인…추가 공격 차단</title>
-<link>https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850162.html</link>
-<guid isPermaLink="false">https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850162.html</guid>
-<pubDate>Tue, 08 Dec 2026 13:09:47 +0900</pubDate>
-<category>뉴데일리</category>
-<description><![CDATA[경찰이 '나이트스파이어' 랜섬웨어 수사 과정에서 136곳에 해커가 침입해 공격을 준비 중이던 사실을 확인하고 차단 조치했습니다.]]></description>
 </item>
 </channel>
 </rss>
