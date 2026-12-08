@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 08 Dec 2026 14:56:15 +0900</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 15:12:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇭 🏢 네슬레, 사이버 보안 사고 징후 조사 착수</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147839</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147839</guid>
+<pubDate>Tue, 08 Dec 2026 15:12:42 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[해킹 조직 '엠페라도르'가 파일 36만 개(51GB) 탈취를 주장하며 8,000만 달러를 요구해 네슬레가 외부 전문가를 투입해 조사 중이며 운영 차질은 없습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 Aretiq AI, LiteLLM 치명적·Payload CMS 고위험 취약점 공지</title>
 <link>https://aretiq.ai/bulletins/2026-12-08/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 08 Dec 2026 10:41:23 +0900</pubDate>
 <category>노컷뉴스</category>
 <description><![CDATA[금융감독원 '금융권 해킹 사고 대응 및 긴급 점검반' TF가 전날부터 금투업계와 은행권 첫 현장점검 대상으로 삼성증권과 신한금융 계열 제주은행을 선정해 점검에 들어갔다. 삼성증권은 고객의소리(VOC) 해킹 피해자가 세 차례에 걸쳐 1만 3,895명까지 늘었고, 제주은행은 AI 에이전트 추정 공격이 2주 간격으로 반복돼 법인고객·임직원 약 30명 정보가 유출됐다. TF는 해외송금 핀테크 '모인' 등 전자금융업자 2곳도 점검 중이며 연말까지 전 금융권 580여개사 외부접점을 전수점검할 계획이다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏢 사이게임즈, 서버 해킹 여파로 ‘우마무스메’ 등 주요 게임 긴급 점검</title>
-<link>https://game.donga.com/125482/</link>
-<guid isPermaLink="false">https://game.donga.com/125482/</guid>
-<pubDate>Tue, 08 Dec 2026 10:13:28 +0900</pubDate>
-<category>게임동아</category>
-<description><![CDATA[일본 게임사 사이게임즈의 서버 인프라를 담당하는 NHN 테코러스가 7일 자사 데이터센터 내 관리 서버에 대한 외부 무단 접근 흔적을 확인했다. 이에 따라 ‘우마무스메 프리티 더비’, ‘그랑블루 판타지’, ‘프린세스 커넥트! Re:Dive’ 등 일본 주요 게임이 긴급 점검에 들어갔으며 ‘섀도우버스: 월즈 비욘드’는 영향에서 제외됐다. 외부 침입 경로를 차단하고 원인을 조사 중이며 개인정보 유출 여부는 아직 공개되지 않았다.]]></description>
 </item>
 </channel>
 </rss>
