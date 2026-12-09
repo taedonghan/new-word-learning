@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 08:09:34 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 08:54:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 산업은행 해킹에 17개국 IP 동원…전날 당국 합동조사 종료</title>
+<link>https://www.yna.co.kr/view/AKR20261210036800002</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261210036800002</guid>
+<pubDate>Thu, 10 Dec 2026 08:54:29 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[산업은행 퇴직연금·뱅킹 해킹(고객 216명 유출)에 17개국 IP가 동원됐고 로그인 인증 우회 취약점이 원인으로 파악됨. 금융당국 합동조사는 9일 종료.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 IBM 계열 해시코프, HCP 테라폼 클라우드 침해…서비스 중단</title>
 <link>https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 03:42:10 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[체크포인트에 따르면 러시아 연계 해킹 그룹이 중앙아시아·캅카스 36개 기관을 대상으로 스피어피싱과 비밀번호 대입을 감행해 카자흐스탄 등에서 이메일을 탈취했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 SAP 업무시스템 보안 취약점 7건…KISA 긴급 패치 권고</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210123</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210123</guid>
-<pubDate>Thu, 10 Dec 2026 01:55:55 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[SAP HANA(CVSS 9.1)·웹 디스패처(9.0) 등에서 메모리 손상·권한 검증 누락 등 취약점 7건이 발견돼 KISA가 8일 정기 패치 적용을 권고했습니다.]]></description>
 </item>
 </channel>
 </rss>
