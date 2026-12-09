@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 19:41:17 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 20:12:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Emperador 랜섬웨어, MS 서명 드라이버 악용 'SystemKiller'로 30개 보안제품 무력화</title>
+<link>https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</guid>
+<pubDate>Wed, 09 Dec 2026 20:12:32 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[Symantec이 최소 3건의 실제 공격에서 확인한 신규 BYOVD 도구로, MS 서명 드라이버(KSLDriver.sys)를 악용해 30여 개 벤더 보안제품을 5초마다 종료.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 랜섬웨어 '건라', 현대코퍼레이션 자회사 루치노바 해킹 주장</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210115</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 12:54:34 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12/4 외부 비인가 접근으로 이름·주소·휴대전화·아이디·이메일 유출(피해 규모·경로 미공개). IP 차단 및 KISA·개보위 신고]]></description>
-</item>
-<item>
-<title>🇸🇬 🛒 싱가포르 외식 플랫폼 Atlas Kitchen 해킹, 고객 주문정보 유출</title>
-<link>https://www.channelnewsasia.com/singapore/atlas-kitchen-cyberattack-data-compromised-khao-jett-barbecue-epikebabs-6642301</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/atlas-kitchen-cyberattack-data-compromised-khao-jett-barbecue-epikebabs-6642301</guid>
-<pubDate>Wed, 09 Dec 2026 12:39:59 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[11/27~28 침해로 Khao·Jett Barbecue 등 4개 업체 고객 이름·이메일·주문 상세 유출. 실제 주문 정보 악용한 사기 메시지 신고]]></description>
 </item>
 </channel>
 </rss>
