@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 20:55:20 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 22:41:11 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇺 🏦 호주 내셔널오스트레일리아은행(NAB) DDoS 공격…인터넷 뱅킹 수 시간 마비</title>
+<link>https://www.channelnewsasia.com/asia/australia-bank-cyberattack-supermarkets-woolworths-6656521</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/asia/australia-bank-cyberattack-supermarkets-woolworths-6656521</guid>
+<pubDate>Wed, 09 Dec 2026 22:41:11 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[호주 주요 은행 NAB가 9일 대규모 DDoS 공격으로 인터넷 뱅킹이 수 시간 중단돼 복구 중이며, 대형마트·우체국 해킹과 겹쳐 당국이 대응에 나섰습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 ASP.NET 치명적 결함 'NemesIIS', 공개 몇 시간 만에 실제 악용 시도 포착</title>
 <link>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 15:39:50 +0900</pubDate>
 <category>파이낸셜뉴스</category>
 <description><![CDATA[12/7 정보시스템 비정상 접근 인지 후 경로 차단. 실제 유출·규모는 조사 중이며 전체 고객 안내 문자 발송 및 KISA·개보위 신고 진행]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 POS 기업 링크(LYNK) 해킹, 매장 PIN·고객 결제내역 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210096</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210096</guid>
-<pubDate>Wed, 09 Dec 2026 15:24:49 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12/5~6 취약점 침해로 가맹점 사업자정보·매장 비밀번호와 회원 연락처·방문이력·일부 결제내역 유출(규모 미공개). KISA·개보위 신고]]></description>
 </item>
 </channel>
 </rss>
