@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 12:24:33 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:39:57 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🛒 싱가포르 외식 플랫폼 Atlas Kitchen 해킹, 고객 주문정보 유출</title>
+<link>https://www.channelnewsasia.com/singapore/atlas-kitchen-cyberattack-data-compromised-khao-jett-barbecue-epikebabs-6642301</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/atlas-kitchen-cyberattack-data-compromised-khao-jett-barbecue-epikebabs-6642301</guid>
+<pubDate>Wed, 09 Dec 2026 12:39:59 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[11/27~28 침해로 Khao·Jett Barbecue 등 4개 업체 고객 이름·이메일·주문 상세 유출. 실제 주문 정보 악용한 사기 메시지 신고]]></description>
+</item>
+<item>
+<title>🇰🇷 💳 머니박스레밋 해킹…운영자금 무단 이체·고객정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210086</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210086</guid>
+<pubDate>Wed, 09 Dec 2026 12:39:58 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12/2 사고 인지, 성명·이용 은행명 2개 항목 유출. 금감원 보고·피해 자금 회수 추진. 이나인페이 이어 해외송금업체 연속 피해]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 SOOP 해킹, 회원 개인정보·인증 토큰 유출</title>
+<link>https://news.mtn.co.kr/article/2026120912222223121</link>
+<guid isPermaLink="false">https://news.mtn.co.kr/article/2026120912222223121</guid>
+<pubDate>Wed, 09 Dec 2026 12:39:57 +0900</pubDate>
+<category>머니투데이방송</category>
+<description><![CDATA[숲토어 제휴사 관리시스템 SQL 인젝션 악용…아이디·닉네임·주문·결제 내역과 외부 연동 인증 토큰 유출. 토큰 무효화·비밀키 교체]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 경찰, LG에너지솔루션 사이버 공격 정식 수사 전환</title>
 <link>https://www.yna.co.kr/view/AKR20261209093600004</link>
@@ -77,30 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 07:39:49 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[LLM 기반 공격 도구를 쓴 해커가 Apereo CAS RCE 취약점으로 물류·보험사 3곳을 뚫고 TOTP 시드 9천개·서명 키를 탈취했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 ✈️ 美 델타항공 해킹 여파… 고객 43만명 정보 유출 의혹에 집단소송 2건 제기</title>
-<link>https://www.koreadaily.com/article/20261208141454978</link>
-<guid isPermaLink="false">https://www.koreadaily.com/article/20261208141454978</guid>
-<pubDate>Wed, 09 Dec 2026 07:24:46 +0900</pubDate>
-<category>미주중앙일보</category>
-<description><![CDATA[랜섬웨어 조직 인셉션의 델타항공 144GB 해킹 주장과 고객 43만3천명 여권·신용카드 유출 의혹 속에 연방법원에 집단소송 2건이 제기됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏫 한과영 해킹, 4개월간 SQLi·세션 조작으로 교사·관리자 계정 탈취</title>
-<link>https://www.yna.co.kr/view/AKR20261209000900017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261209000900017</guid>
-<pubDate>Wed, 09 Dec 2026 07:09:35 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[한과영 해킹이 8월부터 4개월간 이어져 SQL 인젝션·세션 조작으로 교사·관리자 계정과 외박 시스템이 뚫렸으며 입시자료 유출 의혹도 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🚨 워드프레스 ExtendThemes 플러그인 8종 공급망 공격… 비인가 관리자 생성</title>
-<link>https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/</guid>
-<pubDate>Wed, 09 Dec 2026 06:09:42 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[22만여 곳에 설치된 ExtendThemes 워드프레스 플러그인 8종의 알림 피드가 변조돼 악성 스크립트 실행 및 비인가 관리자 생성이 확인됐습니다.]]></description>
 </item>
 </channel>
 </rss>
