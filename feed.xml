@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 01:42:34 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 01:55:54 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 SAP 업무시스템 보안 취약점 7건…KISA 긴급 패치 권고</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210123</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210123</guid>
+<pubDate>Thu, 10 Dec 2026 01:55:55 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[SAP HANA(CVSS 9.1)·웹 디스패처(9.0) 등에서 메모리 손상·권한 검증 누락 등 취약점 7건이 발견돼 KISA가 8일 정기 패치 적용을 권고했습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 팀뷰어, 위험도 10점 만점 RCE 취약점 발견…긴급 패치 권고</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210122</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210122</guid>
+<pubDate>Thu, 10 Dec 2026 01:55:54 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[팀뷰어(CVE-2026-125690, CVSS 10.0)에서 인증 없이 원격 코드 실행이 가능한 취약점이 발견됐습니다. 15.84.7 이상 등 최신 버전 업데이트가 필요합니다.]]></description>
+</item>
 <item>
 <title>🌐 🏭 신종 ICS 악성코드 'TURNTAG' 발견…로크웰 PLC 알람·안전 설정 변조</title>
 <link>https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 16:54:36 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[대만생명 모바일 가입 시스템 취약점 악용한 백도어로 고객 DB 접근, 54만5,329건 유출. 신광생명도 540명 피해.]]></description>
-</item>
-<item>
-<title>🇯🇵 💻 NHN 일본 계열사 테코러스도 해킹…추가 침투 경로 확인, 고객사 서비스 중단 확산</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210110</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210110</guid>
-<pubDate>Wed, 09 Dec 2026 16:54:35 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[데이터센터 관리서버 비인가 접근에 이어 다른 경로 침투 확인. 기업용 메일·API 중단, 닛폰햄·사이게임즈 게임 5종 영향. 유출 여부 조사 중.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 LG CNS 서버에 랜섬웨어 정황…해커 메모 발견, LG엔솔 오늘 전면 정상화</title>
-<link>https://www.ytn.co.kr/_ln/0102_202612091636183043</link>
-<guid isPermaLink="false">https://www.ytn.co.kr/_ln/0102_202612091636183043</guid>
-<pubDate>Wed, 09 Dec 2026 16:39:37 +0900</pubDate>
-<category>YTN</category>
-<description><![CDATA[LG CNS 클라우드 서버에서 해커 메모 발견, 랜섬웨어 수법 분석. LG엔솔 15개 공장 중 14곳 재가동, 난징 2공장도 오늘 재개 전망.]]></description>
 </item>
 </channel>
 </rss>
