@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 04:27:13 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 05:09:56 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛡️ 북한 연계 추정 조직, 베이징 한국 특파원 7명 노린 악성코드 피싱 공격</title>
+<link>https://v.daum.net/v/20261210043216042</link>
+<guid isPermaLink="false">https://v.daum.net/v/20261210043216042</guid>
+<pubDate>Thu, 10 Dec 2026 05:09:56 +0900</pubDate>
+<category>한국일보</category>
+<description><![CDATA[김정은 방중 기간 베이징 주재 한국 특파원 최소 7명에게 위챗·이메일로 북중 경협 자료 열람기를 위장한 감시용 악성코드가 유포됐습니다. S2W 분석 결과 북한 APT37 수법과 유사합니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 시스코 Secure Email 코드 인젝션 취약점…CISA 실제 악용(KEV) 등재</title>
 <link>https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 20:55:20 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[CVE-2026-142748(CVSS 9.8)에 대해 공개 24시간도 안 돼 16개 IP에서 126건의 RCE 시도가 포착됨. 즉시 패치 권고.]]></description>
-</item>
-<item>
-<title>🌐 💻 Emperador 랜섬웨어, MS 서명 드라이버 악용 'SystemKiller'로 30개 보안제품 무력화</title>
-<link>https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</guid>
-<pubDate>Wed, 09 Dec 2026 20:12:32 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[Symantec이 최소 3건의 실제 공격에서 확인한 신규 BYOVD 도구로, MS 서명 드라이버(KSLDriver.sys)를 악용해 30여 개 벤더 보안제품을 5초마다 종료.]]></description>
 </item>
 </channel>
 </rss>
