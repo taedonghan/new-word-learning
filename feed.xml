@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 09:24:40 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:54:36 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 MS .NET 프레임워크 치명적 RCE 'NemesIIS'(CVE-2026-142748) 공개…CVSS 9.8</title>
+<link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</link>
+<guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</guid>
+<pubDate>Wed, 09 Dec 2026 09:54:36 +0900</pubDate>
+<category>NetSPI</category>
+<description><![CDATA[인증 없이 원격 코드 실행, PoC 작동 확인. IIS·ASP.NET 서버 즉시 패치 필요(.NET 5 이상은 영향 없음).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 의료AI 에어스메디컬, 1만2,997명 개인정보 유출…환자 27명 검사정보 포함</title>
 <link>https://dailymedi.com/news/news_view.php?wr_id=943457</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 04:41:32 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[미국 텍사스 인력위원회 실업급여 포털 등이 계정·MFA 탈취 신고 직후 '긴급 점검' 명목으로 지난주부터 수일째 전면 중단 상태입니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🚨 FBI, AI 자동화 공격(SI)·아르텍스(ARTEX) 추가 침해지표 경고</title>
-<link>https://www.ic3.gov/PSA/2026/PSA261205</link>
-<guid isPermaLink="false">https://www.ic3.gov/PSA/2026/PSA261205</guid>
-<pubDate>Wed, 09 Dec 2026 04:12:46 +0900</pubDate>
-<category>WaterISAC / FBI IC3</category>
-<description><![CDATA[FBI가 AI 기반 자동화 공격과 아르텍스(ARTEX) 관련 악성 IP 약 100개 및 탐색 행위 지표를 추가 공개하고 대응을 권고했습니다.]]></description>
 </item>
 </channel>
 </rss>
