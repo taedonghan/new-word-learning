@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 01:25:04 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 01:42:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏭 신종 ICS 악성코드 'TURNTAG' 발견…로크웰 PLC 알람·안전 설정 변조</title>
+<link>https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html</guid>
+<pubDate>Thu, 10 Dec 2026 01:42:34 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[드라고스(Dragos)가 공개한 10번째 ICS 악성코드 'TURNTAG'는 취약점이나 인증 없이 인터넷에 노출된 로크웰 PLC 300여 대의 알람·안전 설정값을 변조합니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 극동대학교 해킹 피해…학생역량강화시스템 개인정보 유출 정황</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210117</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 16:39:37 +0900</pubDate>
 <category>YTN</category>
 <description><![CDATA[LG CNS 클라우드 서버에서 해커 메모 발견, 랜섬웨어 수법 분석. LG엔솔 15개 공장 중 14곳 재가동, 난징 2공장도 오늘 재개 전망.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 MS HTTP.sys 'IIS2Bleed' 취약점…웹서버 메모리 유출로 무인증 RCE 가능</title>
-<link>https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html</guid>
-<pubDate>Wed, 09 Dec 2026 16:24:40 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[HTTP.sys 범위 요청 처리 결함(CVE-2026-145705, 7.5)으로 web.config·machineKey 유출, IIS 무인증 RCE·서버 다운 가능. 이번 패치로 수정, 실제 악용은 미보고.]]></description>
 </item>
 </channel>
 </rss>
