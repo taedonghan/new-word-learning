@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 12:54:34 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 15:24:49 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 POS 기업 링크(LYNK) 해킹, 매장 PIN·고객 결제내역 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210096</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210096</guid>
+<pubDate>Wed, 09 Dec 2026 15:24:49 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12/5~6 취약점 침해로 가맹점 사업자정보·매장 비밀번호와 회원 연락처·방문이력·일부 결제내역 유출(규모 미공개). KISA·개보위 신고]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 미트박스글로벌 해킹, 고객 이름·주소·연락처 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210087</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 08:25:03 +0900</pubDate>
 <category>데이터넷</category>
 <description><![CDATA[11/30 AI 기반 침해사고 대응으로 기존 라이선스 키 전부 무효화. 4.13.1 버전 배포 및 신규 키 순차 재발급(고객정보·패키지 유출 미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 세종 로컬푸드 위탁 서버 침해, 회원·판매자 정보 유출 정황</title>
-<link>https://tjmbc.co.kr/NewsArticle/877780</link>
-<guid isPermaLink="false">https://tjmbc.co.kr/NewsArticle/877780</guid>
-<pubDate>Wed, 09 Dec 2026 08:25:02 +0900</pubDate>
-<category>대전MBC</category>
-<description><![CDATA[싱싱장터 위탁 서버 외부 공격으로 회원·판매자 이름·연락처·주소·정산계좌 유출 정황(카드·주민번호 제외). KISA 신고 후 조사 중.]]></description>
 </item>
 </channel>
 </rss>
