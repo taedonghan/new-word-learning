@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 11:24:52 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 11:39:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 LG CNS 클라우드PC 관리서버 침해 정황…계열사 확산 촉각</title>
+<link>https://news.ifm.kr/news/articleView.html?idxno=486776</link>
+<guid isPermaLink="false">https://news.ifm.kr/news/articleView.html?idxno=486776</guid>
+<pubDate>Wed, 09 Dec 2026 11:39:37 +0900</pubDate>
+<category>경인방송</category>
+<description><![CDATA[LG엔솔 공격과 같은 날(6일) VDI 관리서버에서 침해 정황 확인, 접속 중단·KISA 신고. 개인정보 유출은 미확인]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 나이트스파이어 랜섬웨어, 국내 병·의원 136곳 침입 확인</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210085</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 05:12:34 +0900</pubDate>
 <category>국민일보</category>
 <description><![CDATA[한국산업은행 퇴직연금·뱅킹 시스템이 인증 없는 특정 페이지 접근 취약점으로 해킹돼 가입자 216명의 주민번호·계좌번호 등 13개 항목이 유출됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🛡 MS 12월 정기 패치: 취약점 1,329건 수정·실제 악용 제로데이 2건 포함</title>
-<link>https://aretiq.ai/bulletins/microsoft-december-2026/</link>
-<guid isPermaLink="false">https://aretiq.ai/bulletins/microsoft-december-2026/</guid>
-<pubDate>Wed, 09 Dec 2026 04:41:40 +0900</pubDate>
-<category>Aretiq AI</category>
-<description><![CDATA[마이크로소프트가 12월 정기 보안 업데이트로 취약점 1,329건(치명적 107건)을 패치했으며 Azure API·Exchange 등 실제 악용 제로데이 2건이 포함됐습니다.]]></description>
 </item>
 </channel>
 </rss>
