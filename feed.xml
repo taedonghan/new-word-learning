@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 18:56:21 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 19:41:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 랜섬웨어 '건라', 현대코퍼레이션 자회사 루치노바 해킹 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210115</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210115</guid>
+<pubDate>Wed, 09 Dec 2026 19:41:17 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 9일 다크웹에 현대코퍼레이션 자회사 루치노바 등재 및 1TB 탈취·약 3일 카운트다운 주장(실제 침해·유출 여부는 미확인).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 이동약자 플랫폼 '계단뿌셔클럽' 해킹…회원 개인정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210114</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 12:39:59 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[11/27~28 침해로 Khao·Jett Barbecue 등 4개 업체 고객 이름·이메일·주문 상세 유출. 실제 주문 정보 악용한 사기 메시지 신고]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 머니박스레밋 해킹…운영자금 무단 이체·고객정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210086</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210086</guid>
-<pubDate>Wed, 09 Dec 2026 12:39:58 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12/2 사고 인지, 성명·이용 은행명 2개 항목 유출. 금감원 보고·피해 자금 회수 추진. 이나인페이 이어 해외송금업체 연속 피해]]></description>
 </item>
 </channel>
 </rss>
