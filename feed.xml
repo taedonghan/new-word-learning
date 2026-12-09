@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 08:39:41 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:24:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 의료AI 에어스메디컬, 1만2,997명 개인정보 유출…환자 27명 검사정보 포함</title>
+<link>https://dailymedi.com/news/news_view.php?wr_id=943457</link>
+<guid isPermaLink="false">https://dailymedi.com/news/news_view.php?wr_id=943457</guid>
+<pubDate>Wed, 09 Dec 2026 09:24:40 +0900</pubDate>
+<category>데일리메디</category>
+<description><![CDATA[원격지원 경로로 세일즈포스 접근해 유출. 국내 589명·환자 27명 검사정보 포함, KISA·개보위 신고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 에베레스트 랜섬웨어, 고영테크놀로지 기술자료 10.3GB 탈취 주장·샘플 공개</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=147859</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 04:12:46 +0900</pubDate>
 <category>WaterISAC / FBI IC3</category>
 <description><![CDATA[FBI가 AI 기반 자동화 공격과 아르텍스(ARTEX) 관련 악성 IP 약 100개 및 탐색 행위 지표를 추가 공개하고 대응을 권고했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🦠 TradingView 위장 macOS 악성코드 'LawfulRAT' 발견</title>
-<link>https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/</guid>
-<pubDate>Wed, 09 Dec 2026 04:12:39 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[Rust 기반 신종 macOS 악성코드 LawfulRAT이 가상 디스플레이 뒤에 숨어 브라우저 세션·가상자산 지갑·자격증명을 탈취하는 것으로 확인됐습니다.]]></description>
 </item>
 </channel>
 </rss>
