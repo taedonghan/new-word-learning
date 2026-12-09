@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 03:42:10 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 04:11:02 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 ASP.NET 'NemesIIS' 취약점 실제 침해 확산…465개 기관 532대 이상 피해</title>
+<link>https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet</link>
+<guid isPermaLink="false">https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet</guid>
+<pubDate>Thu, 10 Dec 2026 04:11:03 +0900</pubDate>
+<category>Huntress</category>
+<description><![CDATA[MS IIS 'NemesIIS'(CVE-2026-142748) 악용으로 465개 기관 532대 이상 서버가 침해돼 NukeRAT·웹셸·AWS 키 탈취 시도가 포착됐습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 F5 BIG-IP 등 보안 취약점 권고…CVE 2건 실제 악용 확인</title>
+<link>https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249</link>
+<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249</guid>
+<pubDate>Thu, 10 Dec 2026 04:11:02 +0900</pubDate>
+<category>Canadian Centre for Cyber Security</category>
+<description><![CDATA[F5 BIG-IP·APM·NGINX Gateway Fabric 등에서 취약점이 발견됐으며, 이 중 CVE-2026-144435와 CVE-2026-145717은 실제 공격에 악용돼 긴급 패치가 권고됐습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 WatchGuard Fireware OS·관리서버 무인증 RCE 등 취약점 패치 권고</title>
 <link>https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 19:41:17 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12월 9일 다크웹에 현대코퍼레이션 자회사 루치노바 등재 및 1TB 탈취·약 3일 카운트다운 주장(실제 침해·유출 여부는 미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 이동약자 플랫폼 '계단뿌셔클럽' 해킹…회원 개인정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210114</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210114</guid>
-<pubDate>Wed, 09 Dec 2026 18:56:21 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[11월 24~28일 앱 서비스 DB 무단 접근으로 일부 회원 개인정보 유출 확인(타 회원 유출 가능성 있음). 12월 4일 공지.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 예탁원 해킹 피해 확대…개인 고객 성명·실명번호 유출</title>
-<link>https://www.inews24.com/view/2035707</link>
-<guid isPermaLink="false">https://www.inews24.com/view/2035707</guid>
-<pubDate>Wed, 09 Dec 2026 17:24:49 +0900</pubDate>
-<category>아이뉴스24</category>
-<description><![CDATA[증권대행 홈페이지 해킹으로 기존 주소 외 성명과 일부 암호화 실명번호 추가 유출 확인. 피해 규모 파악 중, 홈페이지 중단.]]></description>
 </item>
 </channel>
 </rss>
