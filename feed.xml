@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 05:09:56 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 06:12:01 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 베어메탈 클라우드 'Latitude.sh' 해킹…고객 서버 침해 및 VM 일시 중단</title>
+<link>https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/</guid>
+<pubDate>Thu, 10 Dec 2026 06:12:01 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[글로벌 베어메탈 클라우드 호스팅 업체 Latitude.sh가 해킹을 당해 고객 DB와 물리 서버 20대(5대 침해)가 무단 접근됐으며, 전체 사용자 인증 키를 초기화했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛡️ 북한 연계 추정 조직, 베이징 한국 특파원 7명 노린 악성코드 피싱 공격</title>
 <link>https://v.daum.net/v/20261210043216042</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 22:41:11 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[호주 주요 은행 NAB가 9일 대규모 DDoS 공격으로 인터넷 뱅킹이 수 시간 중단돼 복구 중이며, 대형마트·우체국 해킹과 겹쳐 당국이 대응에 나섰습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 ASP.NET 치명적 결함 'NemesIIS', 공개 몇 시간 만에 실제 악용 시도 포착</title>
-<link>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</guid>
-<pubDate>Wed, 09 Dec 2026 20:55:20 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[CVE-2026-142748(CVSS 9.8)에 대해 공개 24시간도 안 돼 16개 IP에서 126건의 RCE 시도가 포착됨. 즉시 패치 권고.]]></description>
 </item>
 </channel>
 </rss>
