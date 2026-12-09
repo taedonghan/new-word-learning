@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 09:54:36 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 11:24:52 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 나이트스파이어 랜섬웨어, 국내 병·의원 136곳 침입 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210085</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210085</guid>
+<pubDate>Wed, 09 Dec 2026 11:24:52 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[의료정보 유지보수 업체 거점으로 확산…경찰, 피해 5곳 암호화 파일 627만여 개 복구, 일부 휴진. 경찰청·KISA 보안권고문·IoC 공개]]></description>
+</item>
 <item>
 <title>🌐 💻 MS .NET 프레임워크 치명적 RCE 'NemesIIS'(CVE-2026-142748) 공개…CVSS 9.8</title>
 <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 04:41:40 +0900</pubDate>
 <category>Aretiq AI</category>
 <description><![CDATA[마이크로소프트가 12월 정기 보안 업데이트로 취약점 1,329건(치명적 107건)을 패치했으며 Azure API·Exchange 등 실제 악용 제로데이 2건이 포함됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ 美 텍사스 인력위원회(TWC), 계정 탈취 신고 속 수일째 시스템 중단</title>
-<link>https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/</guid>
-<pubDate>Wed, 09 Dec 2026 04:41:32 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[미국 텍사스 인력위원회 실업급여 포털 등이 계정·MFA 탈취 신고 직후 '긴급 점검' 명목으로 지난주부터 수일째 전면 중단 상태입니다.]]></description>
 </item>
 </channel>
 </rss>
