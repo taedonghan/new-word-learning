@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 16:54:35 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 17:09:42 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 웅진씽크빅, 정보 추가유출…'스마트올·AI스피킹'</title>
+<link>https://www.newsis.com/view/NISX20261209_0003902468</link>
+<guid isPermaLink="false">https://www.newsis.com/view/NISX20261209_0003902468</guid>
+<pubDate>Wed, 09 Dec 2026 17:09:42 +0900</pubDate>
+<category>뉴시스</category>
+<description><![CDATA[외부 API 탈취 등으로 스마트올(이름·학년)과 AI 스피킹(이메일 ID·암호화PW 등) 회원정보 추가 유출 확인. 접속 차단 및 개보위·KISA 신고.]]></description>
+</item>
 <item>
 <title>🇹🇼 🏦 대만 생명보험사 2곳 해킹…고객정보 54만5천여건 유출</title>
 <link>https://www.yna.co.kr/view/AKR20261209147500009</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 12:24:33 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[내사에서 정식 수사로 전환, "수사 진전 있었다". 생산시설 15곳 중 14곳 재가동, 난징 2공장도 재개 전망. 직접 피해는 미확인]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 LG CNS 클라우드PC 관리서버 침해 정황…계열사 확산 촉각</title>
-<link>https://news.ifm.kr/news/articleView.html?idxno=486776</link>
-<guid isPermaLink="false">https://news.ifm.kr/news/articleView.html?idxno=486776</guid>
-<pubDate>Wed, 09 Dec 2026 11:39:37 +0900</pubDate>
-<category>경인방송</category>
-<description><![CDATA[LG엔솔 공격과 같은 날(6일) VDI 관리서버에서 침해 정황 확인, 접속 중단·KISA 신고. 개인정보 유출은 미확인]]></description>
 </item>
 </channel>
 </rss>
