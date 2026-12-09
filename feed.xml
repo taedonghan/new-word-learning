@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 17:09:42 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 17:24:49 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 예탁원 해킹 피해 확대…개인 고객 성명·실명번호 유출</title>
+<link>https://www.inews24.com/view/2035707</link>
+<guid isPermaLink="false">https://www.inews24.com/view/2035707</guid>
+<pubDate>Wed, 09 Dec 2026 17:24:49 +0900</pubDate>
+<category>아이뉴스24</category>
+<description><![CDATA[증권대행 홈페이지 해킹으로 기존 주소 외 성명과 일부 암호화 실명번호 추가 유출 확인. 피해 규모 파악 중, 홈페이지 중단.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 웅진씽크빅, 정보 추가유출…'스마트올·AI스피킹'</title>
 <link>https://www.newsis.com/view/NISX20261209_0003902468</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 12:39:57 +0900</pubDate>
 <category>머니투데이방송</category>
 <description><![CDATA[숲토어 제휴사 관리시스템 SQL 인젝션 악용…아이디·닉네임·주문·결제 내역과 외부 연동 인증 토큰 유출. 토큰 무효화·비밀키 교체]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 경찰, LG에너지솔루션 사이버 공격 정식 수사 전환</title>
-<link>https://www.yna.co.kr/view/AKR20261209093600004</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261209093600004</guid>
-<pubDate>Wed, 09 Dec 2026 12:24:33 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[내사에서 정식 수사로 전환, "수사 진전 있었다". 생산시설 15곳 중 14곳 재가동, 난징 2공장도 재개 전망. 직접 피해는 미확인]]></description>
 </item>
 </channel>
 </rss>
