@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 12:39:57 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:54:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 미트박스글로벌 해킹, 고객 이름·주소·연락처 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210087</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210087</guid>
+<pubDate>Wed, 09 Dec 2026 12:54:34 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12/4 외부 비인가 접근으로 이름·주소·휴대전화·아이디·이메일 유출(피해 규모·경로 미공개). IP 차단 및 KISA·개보위 신고]]></description>
+</item>
 <item>
 <title>🇸🇬 🛒 싱가포르 외식 플랫폼 Atlas Kitchen 해킹, 고객 주문정보 유출</title>
 <link>https://www.channelnewsasia.com/singapore/atlas-kitchen-cyberattack-data-compromised-khao-jett-barbecue-epikebabs-6642301</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 08:25:02 +0900</pubDate>
 <category>대전MBC</category>
 <description><![CDATA[싱싱장터 위탁 서버 외부 공격으로 회원·판매자 이름·연락처·주소·정산계좌 유출 정황(카드·주민번호 제외). KISA 신고 후 조사 중.]]></description>
-</item>
-<item>
-<title>🇺🇸 🚨 AI 기반 해커, 오픈소스 SSO 'Apereo CAS' 뚫고 인증 비밀 탈취</title>
-<link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</guid>
-<pubDate>Wed, 09 Dec 2026 07:39:49 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[LLM 기반 공격 도구를 쓴 해커가 Apereo CAS RCE 취약점으로 물류·보험사 3곳을 뚫고 TOTP 시드 9천개·서명 키를 탈취했습니다.]]></description>
 </item>
 </channel>
 </rss>
