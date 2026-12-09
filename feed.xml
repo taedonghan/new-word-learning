@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 17:24:49 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 18:56:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 이동약자 플랫폼 '계단뿌셔클럽' 해킹…회원 개인정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210114</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210114</guid>
+<pubDate>Wed, 09 Dec 2026 18:56:21 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[11월 24~28일 앱 서비스 DB 무단 접근으로 일부 회원 개인정보 유출 확인(타 회원 유출 가능성 있음). 12월 4일 공지.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 예탁원 해킹 피해 확대…개인 고객 성명·실명번호 유출</title>
 <link>https://www.inews24.com/view/2035707</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 12:39:58 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12/2 사고 인지, 성명·이용 은행명 2개 항목 유출. 금감원 보고·피해 자금 회수 추진. 이나인페이 이어 해외송금업체 연속 피해]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 SOOP 해킹, 회원 개인정보·인증 토큰 유출</title>
-<link>https://news.mtn.co.kr/article/2026120912222223121</link>
-<guid isPermaLink="false">https://news.mtn.co.kr/article/2026120912222223121</guid>
-<pubDate>Wed, 09 Dec 2026 12:39:57 +0900</pubDate>
-<category>머니투데이방송</category>
-<description><![CDATA[숲토어 제휴사 관리시스템 SQL 인젝션 악용…아이디·닉네임·주문·결제 내역과 외부 연동 인증 토큰 유출. 토큰 무효화·비밀키 교체]]></description>
 </item>
 </channel>
 </rss>
