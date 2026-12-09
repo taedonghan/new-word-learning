@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 20:12:32 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 20:55:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 ASP.NET 치명적 결함 'NemesIIS', 공개 몇 시간 만에 실제 악용 시도 포착</title>
+<link>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html</guid>
+<pubDate>Wed, 09 Dec 2026 20:55:20 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[CVE-2026-142748(CVSS 9.8)에 대해 공개 24시간도 안 돼 16개 IP에서 126건의 RCE 시도가 포착됨. 즉시 패치 권고.]]></description>
+</item>
 <item>
 <title>🌐 💻 Emperador 랜섬웨어, MS 서명 드라이버 악용 'SystemKiller'로 30개 보안제품 무력화</title>
 <link>https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 15:24:49 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[12/5~6 취약점 침해로 가맹점 사업자정보·매장 비밀번호와 회원 연락처·방문이력·일부 결제내역 유출(규모 미공개). KISA·개보위 신고]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 미트박스글로벌 해킹, 고객 이름·주소·연락처 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210087</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210087</guid>
-<pubDate>Wed, 09 Dec 2026 12:54:34 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12/4 외부 비인가 접근으로 이름·주소·휴대전화·아이디·이메일 유출(피해 규모·경로 미공개). IP 차단 및 KISA·개보위 신고]]></description>
 </item>
 </channel>
 </rss>
