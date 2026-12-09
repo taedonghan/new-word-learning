@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 16:39:37 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 16:54:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇹🇼 🏦 대만 생명보험사 2곳 해킹…고객정보 54만5천여건 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261209147500009</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261209147500009</guid>
+<pubDate>Wed, 09 Dec 2026 16:54:36 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[대만생명 모바일 가입 시스템 취약점 악용한 백도어로 고객 DB 접근, 54만5,329건 유출. 신광생명도 540명 피해.]]></description>
+</item>
+<item>
+<title>🇯🇵 💻 NHN 일본 계열사 테코러스도 해킹…추가 침투 경로 확인, 고객사 서비스 중단 확산</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210110</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210110</guid>
+<pubDate>Wed, 09 Dec 2026 16:54:35 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[데이터센터 관리서버 비인가 접근에 이어 다른 경로 침투 확인. 기업용 메일·API 중단, 닛폰햄·사이게임즈 게임 5종 영향. 유출 여부 조사 중.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 LG CNS 서버에 랜섬웨어 정황…해커 메모 발견, LG엔솔 오늘 전면 정상화</title>
 <link>https://www.ytn.co.kr/_ln/0102_202612091636183043</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 11:39:37 +0900</pubDate>
 <category>경인방송</category>
 <description><![CDATA[LG엔솔 공격과 같은 날(6일) VDI 관리서버에서 침해 정황 확인, 접속 중단·KISA 신고. 개인정보 유출은 미확인]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 나이트스파이어 랜섬웨어, 국내 병·의원 136곳 침입 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210085</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210085</guid>
-<pubDate>Wed, 09 Dec 2026 11:24:52 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[의료정보 유지보수 업체 거점으로 확산…경찰, 피해 5곳 암호화 파일 627만여 개 복구, 일부 휴진. 경찰청·KISA 보안권고문·IoC 공개]]></description>
-</item>
-<item>
-<title>🌐 💻 MS .NET 프레임워크 치명적 RCE 'NemesIIS'(CVE-2026-142748) 공개…CVSS 9.8</title>
-<link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</link>
-<guid isPermaLink="false">https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748</guid>
-<pubDate>Wed, 09 Dec 2026 09:54:36 +0900</pubDate>
-<category>NetSPI</category>
-<description><![CDATA[인증 없이 원격 코드 실행, PoC 작동 확인. IIS·ASP.NET 서버 즉시 패치 필요(.NET 5 이상은 영향 없음).]]></description>
 </item>
 </channel>
 </rss>
