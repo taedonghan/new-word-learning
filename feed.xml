@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 07:24:35 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 08:09:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 IBM 계열 해시코프, HCP 테라폼 클라우드 침해…서비스 중단</title>
+<link>https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</guid>
+<pubDate>Thu, 10 Dec 2026 08:09:34 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[해시코프가 HCP 테라폼 클라우드 환경 무단 접근을 확인해 서비스를 중단. 고객 데이터 유출 여부·피해 규모는 조사 중, 자체 설치형은 영향 없음.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 서울시 통합건강증진사업지원단 해킹…탈퇴회원 포함 2,832명 개인정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210124</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 01:55:55 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[SAP HANA(CVSS 9.1)·웹 디스패처(9.0) 등에서 메모리 손상·권한 검증 누락 등 취약점 7건이 발견돼 KISA가 8일 정기 패치 적용을 권고했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 팀뷰어, 위험도 10점 만점 RCE 취약점 발견…긴급 패치 권고</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210122</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210122</guid>
-<pubDate>Thu, 10 Dec 2026 01:55:54 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[팀뷰어(CVE-2026-125690, CVSS 10.0)에서 인증 없이 원격 코드 실행이 가능한 취약점이 발견됐습니다. 15.84.7 이상 등 최신 버전 업데이트가 필요합니다.]]></description>
 </item>
 </channel>
 </rss>
