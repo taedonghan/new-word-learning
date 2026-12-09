@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 09 Dec 2026 11:39:37 +0900</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 12:24:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 경찰, LG에너지솔루션 사이버 공격 정식 수사 전환</title>
+<link>https://www.yna.co.kr/view/AKR20261209093600004</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261209093600004</guid>
+<pubDate>Wed, 09 Dec 2026 12:24:33 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[내사에서 정식 수사로 전환, "수사 진전 있었다". 생산시설 15곳 중 14곳 재가동, 난징 2공장도 재개 전망. 직접 피해는 미확인]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 LG CNS 클라우드PC 관리서버 침해 정황…계열사 확산 촉각</title>
 <link>https://news.ifm.kr/news/articleView.html?idxno=486776</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 06:09:42 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[22만여 곳에 설치된 ExtendThemes 워드프레스 플러그인 8종의 알림 피드가 변조돼 악성 스크립트 실행 및 비인가 관리자 생성이 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 산은 퇴직연금·뱅킹, 로그인 허점으로 뚫려… 216명 개인신용정보 유출</title>
-<link>https://www.kmib.co.kr/article/20261209500003</link>
-<guid isPermaLink="false">https://www.kmib.co.kr/article/20261209500003</guid>
-<pubDate>Wed, 09 Dec 2026 05:12:34 +0900</pubDate>
-<category>국민일보</category>
-<description><![CDATA[한국산업은행 퇴직연금·뱅킹 시스템이 인증 없는 특정 페이지 접근 취약점으로 해킹돼 가입자 216명의 주민번호·계좌번호 등 13개 항목이 유출됐습니다.]]></description>
 </item>
 </channel>
 </rss>
