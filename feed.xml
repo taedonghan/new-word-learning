@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 04:11:02 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 04:27:13 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 시스코 Secure Email 코드 인젝션 취약점…CISA 실제 악용(KEV) 등재</title>
+<link>https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250</link>
+<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250</guid>
+<pubDate>Thu, 10 Dec 2026 04:27:13 +0900</pubDate>
+<category>Canadian Centre for Cyber Security</category>
+<description><![CDATA[시스코 Secure Email Gateway의 코드 인젝션 취약점(CVE-2026-131530)이 12월 9일 미국 CISA 실제 악용 취약점(KEV)에 등재돼 긴급 패치가 권고됐습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 ASP.NET 'NemesIIS' 취약점 실제 침해 확산…465개 기관 532대 이상 피해</title>
 <link>https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 09 Dec 2026 20:12:32 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[Symantec이 최소 3건의 실제 공격에서 확인한 신규 BYOVD 도구로, MS 서명 드라이버(KSLDriver.sys)를 악용해 30여 개 벤더 보안제품을 5초마다 종료.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 랜섬웨어 '건라', 현대코퍼레이션 자회사 루치노바 해킹 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210115</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210115</guid>
-<pubDate>Wed, 09 Dec 2026 19:41:17 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 9일 다크웹에 현대코퍼레이션 자회사 루치노바 등재 및 1TB 탈취·약 3일 카운트다운 주장(실제 침해·유출 여부는 미확인).]]></description>
 </item>
 </channel>
 </rss>
