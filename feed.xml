@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 08:54:29 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 09:24:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 삼성화재, 업무용 VDI 외부 침해 정황 포착…&quot;정보 유출 없어&quot;</title>
+<link>https://www.pointe.co.kr/news/articleView.html?idxno=89127</link>
+<guid isPermaLink="false">https://www.pointe.co.kr/news/articleView.html?idxno=89127</guid>
+<pubDate>Thu, 10 Dec 2026 09:24:47 +0900</pubDate>
+<category>포인트경제</category>
+<description><![CDATA[지난 8일 임직원 업무용 VDI에서 외부 비정상 접속 정황이 포착돼 긴급 차단·금융당국 신고했으며, 정밀조사 결과 개인정보 유출은 없는 것으로 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 산업은행 해킹에 17개국 IP 동원…전날 당국 합동조사 종료</title>
 <link>https://www.yna.co.kr/view/AKR20261210036800002</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 03:42:11 +0900</pubDate>
 <category>Canadian Centre for Cyber Security</category>
 <description><![CDATA[Fireware OS IKEv2 무인증 원격 코드 실행(RCE)과 WatchGuard System Manager 인증 우회·관리자 계정 생성 등 취약점 5건이 공개돼 2026.5 등 최신 패치가 권고됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 🏛️ 러시아 연계 'Caspian Raven', 36개 에너지·국방·정부기관 표적 첩보 공격</title>
-<link>https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html</guid>
-<pubDate>Thu, 10 Dec 2026 03:42:10 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[체크포인트에 따르면 러시아 연계 해킹 그룹이 중앙아시아·캅카스 36개 기관을 대상으로 스피어피싱과 비밀번호 대입을 감행해 카자흐스탄 등에서 이메일을 탈취했습니다.]]></description>
 </item>
 </channel>
 </rss>
