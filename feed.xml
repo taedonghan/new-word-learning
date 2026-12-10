@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 06:54:52 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:24:49 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 노출된 랜섬웨어 서버서 포티게이트 방화벽 238대 침해 확인</title>
+<link>https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</guid>
+<pubDate>Fri, 11 Dec 2026 08:24:49 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[SOCRadar가 노출된 랜섬웨어 서버에서 27개국 포티게이트 238대의 관리자 세션·설정 파일과 forticloud-sync 백도어, 신종 암호화 도구(Contracon)를 확인.]]></description>
+</item>
 <item>
 <title>🌐 💣 AI MCP 서버 'zotero-mcp-server' 공급망 해킹, macOS·윈도우 악성코드 유포</title>
 <link>https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 20:58:14 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[가상자산 이용자를 노려 가짜 CAPTCHA로 PowerShell 실행을 유도한 뒤 악성 확장 프로그램과 정상 AI 코딩 에이전트 OpenCode를 설치해 매시간 공격자 프롬프트로 쿠키·정보를 탈취하는 캠페인이 공개됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 정부, LG CNS·LG엔솔·LG전자 3사 침해사고 민관합동조사 착수</title>
-<link>https://www.edaily.co.kr/News/Read?newsId=04372246645677208</link>
-<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=04372246645677208</guid>
-<pubDate>Thu, 10 Dec 2026 18:56:12 +0900</pubDate>
-<category>이데일리</category>
-<description><![CDATA[과기정통부가 LG CNS·LG에너지솔루션·LG전자 3개 계열사 침해사고 간 관련성을 파악하고 중대 침해사고로 판단해 민관합동조사단을 구성, 공통 IT 인프라 확산 여부 조사에 착수했습니다.]]></description>
 </item>
 </channel>
 </rss>
