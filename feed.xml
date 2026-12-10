@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 20:58:14 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 21:57:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🔓 NHN KCP 자회사 링크 해킹, 매장 PIN·결제 내역 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028784</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028784</guid>
+<pubDate>Thu, 10 Dec 2026 21:57:34 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[NHN KCP의 POS·키오스크 자회사 링크가 지난 5~6일 취약점 무단 접속으로 가맹점 정보와 매장 PIN 일부, 매장회원 정보, 결제 내역 일부가 유출돼 개보위·KISA에 신고했습니다.]]></description>
+</item>
 <item>
 <title>🌐 🛡️ 가짜 CAPTCHA로 AI 코딩 에이전트 'OpenCode' 악용하는 ClickFix 공격</title>
 <link>https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 14:13:01 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[9월 말 이후 전금업·온투업 40곳서 47건 침해(8건 60억 무단이체)가 확인돼 관리자 2FA 의무화·즉각 계좌동결 등이 시행됩니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 순천제일대 교직원 430명 주민번호·ID 유출, 회계시스템 약점 악용 확인</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028750</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028750</guid>
-<pubDate>Thu, 10 Dec 2026 13:39:40 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[교육부 사이버안전센터 분석 결과, 지난 10월 27일~11월 14일 사이 한국사학진흥재단 대학 회계시스템 조회 기능의 보안 약점이 악용돼 교직원 430명의 주민번호·ID 등이 유출된 것으로 파악됐습니다.]]></description>
 </item>
 </channel>
 </rss>
