@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 18:12:46 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 18:56:12 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 정부, LG CNS·LG엔솔·LG전자 3사 침해사고 민관합동조사 착수</title>
+<link>https://www.edaily.co.kr/News/Read?newsId=04372246645677208</link>
+<guid isPermaLink="false">https://www.edaily.co.kr/News/Read?newsId=04372246645677208</guid>
+<pubDate>Thu, 10 Dec 2026 18:56:12 +0900</pubDate>
+<category>이데일리</category>
+<description><![CDATA[과기정통부가 LG CNS·LG에너지솔루션·LG전자 3개 계열사 침해사고 간 관련성을 파악하고 중대 침해사고로 판단해 민관합동조사단을 구성, 공통 IT 인프라 확산 여부 조사에 착수했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 대법원 사법정보공개포털 우회 접근으로 비공개 판례 21건 유출</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=147918</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 13:39:39 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[금융보안원이 9일 오후 한 지역농협의 상시평가 이의신청 안내 메일과 평가 자료를 다수 회원사에 잘못 발송했으며, 첨부 문서 암호가 공개된 사업자등록번호로 설정돼 금융위 자진 신고 절차를 밟고 있습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 📡 알뜰폰 업계 줄줄이 해킹, KCT 티플러스 등 열흘 새 5개사 개인정보 유출</title>
-<link>https://www.inews24.com/view/2035946</link>
-<guid isPermaLink="false">https://www.inews24.com/view/2035946</guid>
-<pubDate>Thu, 10 Dec 2026 11:54:38 +0900</pubDate>
-<category>아이뉴스24</category>
-<description><![CDATA[KCT 티플러스가 지난 4일 해킹으로 회원 1,234명의 개인정보가 유출돼 9일 공지했으며, 최근 열흘 사이 KG모바일·프리텔레콤 등 알뜰폰 5곳에서 유출 사고가 잇따랐습니다.]]></description>
 </item>
 </channel>
 </rss>
