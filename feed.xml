@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 05:24:41 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 06:40:03 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💣 신종 ICS 악성코드 'TurnTag', 美 상수도 100여 곳 제어기 설정 변경</title>
+<link>https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/</guid>
+<pubDate>Fri, 11 Dec 2026 06:40:03 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[Dragos가 미국 상수도 시설 100여 곳을 포함해 24개국 로크웰 오토메이션 PLC 2,000여 대를 노린 신종 산업제어시스템(ICS) 악성코드 'TurnTag'(STRUVITE)를 공개했습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 MS, 실제 악용 중인 IIS 제로데이(CVE-2026-105519) 긴급 패치 배포</title>
 <link>https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 18:12:46 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[대법원 사법정보공개포털 판례 검색 시스템에 우회 경로로 접근해 비공개 판례 21건(성명 29건·형선고 내역 1건)이 유출됐습니다. 법원행정처는 접근 통제와 데이터 회수·삭제를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 SOOP, 숲토어 SQL 인젝션 해킹으로 668명 정보·토큰 유출</title>
-<link>https://www.safetimes.co.kr/news/articleView.html?idxno=248451</link>
-<guid isPermaLink="false">https://www.safetimes.co.kr/news/articleView.html?idxno=248451</guid>
-<pubDate>Thu, 10 Dec 2026 17:13:03 +0900</pubDate>
-<category>세이프타임즈</category>
-<description><![CDATA[인터넷 방송 플랫폼 SOOP이 '숲토어' 제휴사 관리 기능의 SQL 인젝션 취약점으로 해킹돼 668명의 아이디·주문내역·API 인증 토큰 등이 유출됐습니다. 취약점 패치와 IP 차단을 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
