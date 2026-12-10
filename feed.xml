@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 10:16:29 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 10:24:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210126</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210126</guid>
+<pubDate>Thu, 10 Dec 2026 10:24:39 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[상가·점포 플랫폼 점포라인이 지난 4일 외부 침입으로 DB가 암호화돼 백업으로 복구 중이며, 일반 회원 및 공인중개사 정보 유출 여부를 조사하고 있습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 초등교사 등 개인정보 45만건 유출…아이스크림미디어 과징금 17억</title>
 <link>https://www.yna.co.kr/view/AKR20261210046500530</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 04:27:13 +0900</pubDate>
 <category>Canadian Centre for Cyber Security</category>
 <description><![CDATA[시스코 Secure Email Gateway의 코드 인젝션 취약점(CVE-2026-131530)이 12월 9일 미국 CISA 실제 악용 취약점(KEV)에 등재돼 긴급 패치가 권고됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 ASP.NET 'NemesIIS' 취약점 실제 침해 확산…465개 기관 532대 이상 피해</title>
-<link>https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet</link>
-<guid isPermaLink="false">https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet</guid>
-<pubDate>Thu, 10 Dec 2026 04:11:03 +0900</pubDate>
-<category>Huntress</category>
-<description><![CDATA[MS IIS 'NemesIIS'(CVE-2026-142748) 악용으로 465개 기관 532대 이상 서버가 침해돼 NukeRAT·웹셸·AWS 키 탈취 시도가 포착됐습니다.]]></description>
 </item>
 </channel>
 </rss>
