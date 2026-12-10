@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 17:13:00 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 18:12:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 대법원 사법정보공개포털 우회 접근으로 비공개 판례 21건 유출</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147918</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147918</guid>
+<pubDate>Thu, 10 Dec 2026 18:12:46 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[대법원 사법정보공개포털 판례 검색 시스템에 우회 경로로 접근해 비공개 판례 21건(성명 29건·형선고 내역 1건)이 유출됐습니다. 법원행정처는 접근 통제와 데이터 회수·삭제를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 SOOP, 숲토어 SQL 인젝션 해킹으로 668명 정보·토큰 유출</title>
 <link>https://www.safetimes.co.kr/news/articleView.html?idxno=248451</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 11:54:38 +0900</pubDate>
 <category>아이뉴스24</category>
 <description><![CDATA[KCT 티플러스가 지난 4일 해킹으로 회원 1,234명의 개인정보가 유출돼 9일 공지했으며, 최근 열흘 사이 KG모바일·프리텔레콤 등 알뜰폰 5곳에서 유출 사고가 잇따랐습니다.]]></description>
-</item>
-<item>
-<title>🇬🇧 ⚡ 영국 정보당국, 7월 英 발전소 해킹 배후로 이란 지목</title>
-<link>https://www.yna.co.kr/view/AKR20261210071100009</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261210071100009</guid>
-<pubDate>Thu, 10 Dec 2026 10:39:45 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[영국 안보부 장관은 지난 7월 나흘간 폐쇄된 영국 발전소 해킹 배후로 이란 국가 차원의 해커를 공식 지목했으며, 프랑스도 10월 슈퍼마켓 해킹 배후로 이란을 지목했습니다.]]></description>
 </item>
 </channel>
 </rss>
