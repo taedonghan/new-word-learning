@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:24:49 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:39:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏛️ 6개국 출입국 시스템 허점으로 한국인 비자 9,843건 등 노출</title>
+<link>https://www.mk.co.kr/article/12231645</link>
+<guid isPermaLink="false">https://www.mk.co.kr/article/12231645</guid>
+<pubDate>Fri, 11 Dec 2026 08:39:43 +0900</pubDate>
+<category>매일경제</category>
+<description><![CDATA[에티오피아·나이지리아 등 6개국 출입국 관리 시스템 취약점으로 한국인 비자 신청서 9,843건의 여권 사본·일정 등 수백만 명 정보가 노출됐으며 현재는 조치됨.]]></description>
+</item>
 <item>
 <title>🌐 💻 노출된 랜섬웨어 서버서 포티게이트 방화벽 238대 침해 확인</title>
 <link>https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 21:57:34 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[NHN KCP의 POS·키오스크 자회사 링크가 지난 5~6일 취약점 무단 접속으로 가맹점 정보와 매장 PIN 일부, 매장회원 정보, 결제 내역 일부가 유출돼 개보위·KISA에 신고했습니다.]]></description>
-</item>
-<item>
-<title>🌐 🛡️ 가짜 CAPTCHA로 AI 코딩 에이전트 'OpenCode' 악용하는 ClickFix 공격</title>
-<link>https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html</guid>
-<pubDate>Thu, 10 Dec 2026 20:58:14 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[가상자산 이용자를 노려 가짜 CAPTCHA로 PowerShell 실행을 유도한 뒤 악성 확장 프로그램과 정상 AI 코딩 에이전트 OpenCode를 설치해 매시간 공격자 프롬프트로 쿠키·정보를 탈취하는 캠페인이 공개됐습니다.]]></description>
 </item>
 </channel>
 </rss>
