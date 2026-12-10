@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 10:24:39 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 10:39:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 ⚡ 영국 정보당국, 7월 英 발전소 해킹 배후로 이란 지목</title>
+<link>https://www.yna.co.kr/view/AKR20261210071100009</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261210071100009</guid>
+<pubDate>Thu, 10 Dec 2026 10:39:45 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[영국 안보부 장관은 지난 7월 나흘간 폐쇄된 영국 발전소 해킹 배후로 이란 국가 차원의 해커를 공식 지목했으며, 프랑스도 10월 슈퍼마켓 해킹 배후로 이란을 지목했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏛️ 美 최소 17개 주 실업급여 신청시스템 대규모 사이버 공격</title>
+<link>https://www.yna.co.kr/view/AKR20261210076700009</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261210076700009</guid>
+<pubDate>Thu, 10 Dec 2026 10:39:44 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[미국 주별 실업급여 신청 사이트가 대규모 사이버 공격을 받아 최소 17개 주가 피해를 입었고, 텍사스·뉴저지 등 최소 7개 주의 시스템 운영이 중단됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210126</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 06:12:01 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[글로벌 베어메탈 클라우드 호스팅 업체 Latitude.sh가 해킹을 당해 고객 DB와 물리 서버 20대(5대 침해)가 무단 접근됐으며, 전체 사용자 인증 키를 초기화했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛡️ 북한 연계 추정 조직, 베이징 한국 특파원 7명 노린 악성코드 피싱 공격</title>
-<link>https://v.daum.net/v/20261210043216042</link>
-<guid isPermaLink="false">https://v.daum.net/v/20261210043216042</guid>
-<pubDate>Thu, 10 Dec 2026 05:09:56 +0900</pubDate>
-<category>한국일보</category>
-<description><![CDATA[김정은 방중 기간 베이징 주재 한국 특파원 최소 7명에게 위챗·이메일로 북중 경협 자료 열람기를 위장한 감시용 악성코드가 유포됐습니다. S2W 분석 결과 북한 APT37 수법과 유사합니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 시스코 Secure Email 코드 인젝션 취약점…CISA 실제 악용(KEV) 등재</title>
-<link>https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250</link>
-<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250</guid>
-<pubDate>Thu, 10 Dec 2026 04:27:13 +0900</pubDate>
-<category>Canadian Centre for Cyber Security</category>
-<description><![CDATA[시스코 Secure Email Gateway의 코드 인젝션 취약점(CVE-2026-131530)이 12월 9일 미국 CISA 실제 악용 취약점(KEV)에 등재돼 긴급 패치가 권고됐습니다.]]></description>
 </item>
 </channel>
 </rss>
