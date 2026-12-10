@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 23:54:38 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:12:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 포티넷 FortiOS·FortiManager 등 실제 악용 취약점(CVE-2026-147577) 권고</title>
+<link>https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256</link>
+<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256</guid>
+<pubDate>Fri, 11 Dec 2026 00:12:30 +0900</pubDate>
+<category>Canadian Centre for Cyber Security</category>
+<description><![CDATA[캐나다 사이버보안센터가 FortiOS·FortiManager·FortiAnalyzer·FortiWeb 등 포티넷 제품군 보안 권고를 발표했으며, 포티넷은 CVE-2026-147577이 실제 공격에 악용되고 있다고 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 ASP.NET 'NemesIIS' 대규모 악용 확산, 2,200여 대 피해</title>
 <link>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 17:13:00 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[아파치 HTTP 서버(2.4.17~2.4.71)의 mod_http2에서 역방향 DNS 조회 시 힙 손상 및 원격 코드 실행이 가능한 결함(CVE-2026-137827)이 2.4.72에서 패치됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 예탁결제원 해킹, 성명·실명번호 추가 유출 정황</title>
-<link>https://www.womaneconomy.co.kr/news/articleView.html?idxno=262173</link>
-<guid isPermaLink="false">https://www.womaneconomy.co.kr/news/articleView.html?idxno=262173</guid>
-<pubDate>Thu, 10 Dec 2026 16:54:52 +0900</pubDate>
-<category>여성경제신문</category>
-<description><![CDATA[한국예탁결제원 증권대행 홈페이지 해킹 조사에서 기존 주소 외에 성명과 일부 고객의 암호화된 실명번호 유출 정황이 추가 확인됐습니다. 홈페이지는 접속 차단 중입니다.]]></description>
 </item>
 </channel>
 </rss>
