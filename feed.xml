@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 14:13:01 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 14:54:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 코웨이 모바일 주문 시스템 해킹…7만8천 명 정보 유출</title>
+<link>https://www.sedaily.com/article/20125188</link>
+<guid isPermaLink="false">https://www.sedaily.com/article/20125188</guid>
+<pubDate>Thu, 10 Dec 2026 14:54:37 +0900</pubDate>
+<category>서울경제</category>
+<description><![CDATA[8~9일 판매인 모바일 주문 시스템 인증 취약점 악용으로 7만8,000명(900명 금융정보 포함) 정보가 유출돼 IP 차단·개보위 신고가 이뤄졌습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 전자금융·온투업 해킹 47건에 60억 탈취…금융위 보안 대수술</title>
 <link>https://www.yna.co.kr/view/AKR20261210120000002</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 08:54:29 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[산업은행 퇴직연금·뱅킹 해킹(고객 216명 유출)에 17개국 IP가 동원됐고 로그인 인증 우회 취약점이 원인으로 파악됨. 금융당국 합동조사는 9일 종료.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 IBM 계열 해시코프, HCP 테라폼 클라우드 침해…서비스 중단</title>
-<link>https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</guid>
-<pubDate>Thu, 10 Dec 2026 08:09:34 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[해시코프가 HCP 테라폼 클라우드 환경 무단 접근을 확인해 서비스를 중단. 고객 데이터 유출 여부·피해 규모는 조사 중, 자체 설치형은 영향 없음.]]></description>
 </item>
 </channel>
 </rss>
