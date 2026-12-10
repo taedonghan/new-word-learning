@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 11:54:38 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 13:39:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 순천제일대 교직원 430명 주민번호·ID 유출, 회계시스템 약점 악용 확인</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028750</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028750</guid>
+<pubDate>Thu, 10 Dec 2026 13:39:40 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[교육부 사이버안전센터 분석 결과, 지난 10월 27일~11월 14일 사이 한국사학진흥재단 대학 회계시스템 조회 기능의 보안 약점이 악용돼 교직원 430명의 주민번호·ID 등이 유출된 것으로 파악됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏦 금융보안원, 지역농협 상시평가 안내 메일 다수 금융사에 오발송</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147906</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147906</guid>
+<pubDate>Thu, 10 Dec 2026 13:39:39 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[금융보안원이 9일 오후 한 지역농협의 상시평가 이의신청 안내 메일과 평가 자료를 다수 회원사에 잘못 발송했으며, 첨부 문서 암호가 공개된 사업자등록번호로 설정돼 금융위 자진 신고 절차를 밟고 있습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 📡 알뜰폰 업계 줄줄이 해킹, KCT 티플러스 등 열흘 새 5개사 개인정보 유출</title>
 <link>https://www.inews24.com/view/2035946</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 07:24:35 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[서울시 통합건강증진사업지원단 홈페이지가 두 차례 해킹당해 탈퇴 회원 포함 2,832명의 이름·아이디·생년월일·연락처 등이 유출되고 비밀번호 해독 시도까지 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 이수시스템 채용 솔루션 해킹…HMM·현대코퍼·에코프로 지원자 정보 유출·채용 중단</title>
-<link>https://www.ceoscoredaily.com/page/view/2026120909050915633</link>
-<guid isPermaLink="false">https://www.ceoscoredaily.com/page/view/2026120909050915633</guid>
-<pubDate>Thu, 10 Dec 2026 07:11:25 +0900</pubDate>
-<category>CEO스코어데일리</category>
-<description><![CDATA[채용 위탁사 이수시스템의 솔루션이 해킹돼 HMM·현대코퍼레이션·에코프로 등 대기업 입사지원자 개인정보가 유출되고 채용 사이트가 일시 중단됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 엔비디아, 해커 공개 1.17TB 데이터 &quot;제3자 협력사 네트워크 유출&quot;</title>
-<link>https://www.channelnewsasia.com/business/nvidia-says-most-data-posted-hacking-group-came-third-party-supplier-6660106</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/nvidia-says-most-data-posted-hacking-group-came-third-party-supplier-6660106</guid>
-<pubDate>Thu, 10 Dec 2026 06:54:51 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[랜섬웨어 그룹 '더 젠틀멘'이 엔비디아 데이터 1.17TB 탈취를 주장해 공개한 데 대해, 엔비디아는 대부분 제3자 협력사 환경의 기술 정보이며 고객·임직원 정보 유출 정황은 없다고 밝혔습니다.]]></description>
 </item>
 </channel>
 </rss>
