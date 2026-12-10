@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 04:41:05 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 04:57:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🔓 FBI ShinyHunters 해킹, 최소 10만 명 민감 정보 유출</title>
+<link>https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/</guid>
+<pubDate>Fri, 11 Dec 2026 04:57:33 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[미 연방수사국(FBI)이 지난 9월 ShinyHunters 해킹으로 요원·법집행관과 백악관·연방법관·의회 직원 보안심사 자료 등 최소 10만 명의 개인정보가 유출됐다고 의회에 보고했습니다.]]></description>
+</item>
 <item>
 <title>🌐 🔥 美 사이버사령부 내부 네트워크 외국 적대세력 침입</title>
 <link>https://www.yna.co.kr/view/AKR20261211005500071</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 17:13:02 +0900</pubDate>
 <category>뉴스핌</category>
 <description><![CDATA[서울과학기술대 교직원용 통합정보시스템이 해킹돼 학생 996명의 주민번호·학번·계좌번호 등이 유출됐습니다. 대학은 IP·계정을 차단하고 교육부·개보위에 신고했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Ivanti ITSM, CVSS 10.0 RCE 패치 하루 만에 공격 시도 포착</title>
-<link>https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html</guid>
-<pubDate>Thu, 10 Dec 2026 17:13:01 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[Ivanti ITSM의 역직렬화 원격 코드 실행 결함(CVE-2026-126124, CVSS 10.0) 패치 공개 하루 만에 허니팟에서 PowerShell 실행을 노린 실제 공격 시도가 포착됐습니다.]]></description>
 </item>
 </channel>
 </rss>
