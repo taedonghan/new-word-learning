@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 10:39:44 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 11:54:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 📡 알뜰폰 업계 줄줄이 해킹, KCT 티플러스 등 열흘 새 5개사 개인정보 유출</title>
+<link>https://www.inews24.com/view/2035946</link>
+<guid isPermaLink="false">https://www.inews24.com/view/2035946</guid>
+<pubDate>Thu, 10 Dec 2026 11:54:38 +0900</pubDate>
+<category>아이뉴스24</category>
+<description><![CDATA[KCT 티플러스가 지난 4일 해킹으로 회원 1,234명의 개인정보가 유출돼 9일 공지했으며, 최근 열흘 사이 KG모바일·프리텔레콤 등 알뜰폰 5곳에서 유출 사고가 잇따랐습니다.]]></description>
+</item>
 <item>
 <title>🇬🇧 ⚡ 영국 정보당국, 7월 英 발전소 해킹 배후로 이란 지목</title>
 <link>https://www.yna.co.kr/view/AKR20261210071100009</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 06:54:51 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[랜섬웨어 그룹 '더 젠틀멘'이 엔비디아 데이터 1.17TB 탈취를 주장해 공개한 데 대해, 엔비디아는 대부분 제3자 협력사 환경의 기술 정보이며 고객·임직원 정보 유출 정황은 없다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 베어메탈 클라우드 'Latitude.sh' 해킹…고객 서버 침해 및 VM 일시 중단</title>
-<link>https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/</guid>
-<pubDate>Thu, 10 Dec 2026 06:12:01 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[글로벌 베어메탈 클라우드 호스팅 업체 Latitude.sh가 해킹을 당해 고객 DB와 물리 서버 20대(5대 침해)가 무단 접근됐으며, 전체 사용자 인증 키를 초기화했습니다.]]></description>
 </item>
 </channel>
 </rss>
