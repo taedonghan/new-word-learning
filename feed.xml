@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 09:54:35 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 10:16:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 초등교사 등 개인정보 45만건 유출…아이스크림미디어 과징금 17억</title>
+<link>https://www.yna.co.kr/view/AKR20261210046500530</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261210046500530</guid>
+<pubDate>Thu, 10 Dec 2026 10:16:29 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[개인정보위는 아이스크림S 관리자 페이지 해킹으로 초등교사 등 45만건의 개인정보가 유출되고 이상행위 탐지 후 9개월간 대응하지 않은 책임을 물어 과징금 17억2,200만원을 부과했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 인크로스, 개인정보 일부 유출...NHN클라우드 사고 뒤 자체점검</title>
 <link>https://zdnet.co.kr/view/?no=20261210094116</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 04:11:03 +0900</pubDate>
 <category>Huntress</category>
 <description><![CDATA[MS IIS 'NemesIIS'(CVE-2026-142748) 악용으로 465개 기관 532대 이상 서버가 침해돼 NukeRAT·웹셸·AWS 키 탈취 시도가 포착됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 F5 BIG-IP 등 보안 취약점 권고…CVE 2건 실제 악용 확인</title>
-<link>https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249</link>
-<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249</guid>
-<pubDate>Thu, 10 Dec 2026 04:11:02 +0900</pubDate>
-<category>Canadian Centre for Cyber Security</category>
-<description><![CDATA[F5 BIG-IP·APM·NGINX Gateway Fabric 등에서 취약점이 발견됐으며, 이 중 CVE-2026-144435와 CVE-2026-145717은 실제 공격에 악용돼 긴급 패치가 권고됐습니다.]]></description>
 </item>
 </channel>
 </rss>
