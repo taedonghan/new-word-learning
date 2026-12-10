@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 06:40:03 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 06:54:52 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💣 AI MCP 서버 'zotero-mcp-server' 공급망 해킹, macOS·윈도우 악성코드 유포</title>
+<link>https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised</link>
+<guid isPermaLink="false">https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised</guid>
+<pubDate>Fri, 11 Dec 2026 06:54:52 +0900</pubDate>
+<category>StepSecurity</category>
+<description><![CDATA[Zotero 연동 MCP 서버 'zotero-mcp-server' 0.18.1·0.18.2 버전이 정상 릴리스 절차를 통해 악성 드로퍼가 심어진 채 배포돼 Claude Desktop·Cursor 등 이용자 감염 위험이 경고됐습니다.]]></description>
+</item>
 <item>
 <title>🌐 💣 신종 ICS 악성코드 'TurnTag', 美 상수도 100여 곳 제어기 설정 변경</title>
 <link>https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 18:56:12 +0900</pubDate>
 <category>이데일리</category>
 <description><![CDATA[과기정통부가 LG CNS·LG에너지솔루션·LG전자 3개 계열사 침해사고 간 관련성을 파악하고 중대 침해사고로 판단해 민관합동조사단을 구성, 공통 IT 인프라 확산 여부 조사에 착수했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 대법원 사법정보공개포털 우회 접근으로 비공개 판례 21건 유출</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147918</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147918</guid>
-<pubDate>Thu, 10 Dec 2026 18:12:46 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[대법원 사법정보공개포털 판례 검색 시스템에 우회 경로로 접근해 비공개 판례 21건(성명 29건·형선고 내역 1건)이 유출됐습니다. 법원행정처는 접근 통제와 데이터 회수·삭제를 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
