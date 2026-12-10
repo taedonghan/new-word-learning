@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 04:57:33 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 05:24:41 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 MS, 실제 악용 중인 IIS 제로데이(CVE-2026-105519) 긴급 패치 배포</title>
+<link>https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/</guid>
+<pubDate>Fri, 11 Dec 2026 05:24:41 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[마이크로소프트가 실제 공격에 악용되고 있는 IIS 경로 해석 취약점(CVE-2026-105519, CVSS 8.1)에 대해 대역외 긴급 보안 업데이트를 배포했습니다. NemesIIS와 별개 결함입니다.]]></description>
+</item>
 <item>
 <title>🌐 🔓 FBI ShinyHunters 해킹, 최소 10만 명 민감 정보 유출</title>
 <link>https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 17:13:03 +0900</pubDate>
 <category>세이프타임즈</category>
 <description><![CDATA[인터넷 방송 플랫폼 SOOP이 '숲토어' 제휴사 관리 기능의 SQL 인젝션 취약점으로 해킹돼 668명의 아이디·주문내역·API 인증 토큰 등이 유출됐습니다. 취약점 패치와 IP 차단을 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 서울과기대 해킹, 학생 996명 주민번호·계좌번호 등 유출</title>
-<link>https://www.newspim.com/news/view/20261210001198</link>
-<guid isPermaLink="false">https://www.newspim.com/news/view/20261210001198</guid>
-<pubDate>Thu, 10 Dec 2026 17:13:02 +0900</pubDate>
-<category>뉴스핌</category>
-<description><![CDATA[서울과학기술대 교직원용 통합정보시스템이 해킹돼 학생 996명의 주민번호·학번·계좌번호 등이 유출됐습니다. 대학은 IP·계정을 차단하고 교육부·개보위에 신고했습니다.]]></description>
 </item>
 </channel>
 </rss>
