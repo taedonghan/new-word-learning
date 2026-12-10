@@ -4,8 +4,40 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 10 Dec 2026 16:54:52 +0900</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 17:13:00 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 SOOP, 숲토어 SQL 인젝션 해킹으로 668명 정보·토큰 유출</title>
+<link>https://www.safetimes.co.kr/news/articleView.html?idxno=248451</link>
+<guid isPermaLink="false">https://www.safetimes.co.kr/news/articleView.html?idxno=248451</guid>
+<pubDate>Thu, 10 Dec 2026 17:13:03 +0900</pubDate>
+<category>세이프타임즈</category>
+<description><![CDATA[인터넷 방송 플랫폼 SOOP이 '숲토어' 제휴사 관리 기능의 SQL 인젝션 취약점으로 해킹돼 668명의 아이디·주문내역·API 인증 토큰 등이 유출됐습니다. 취약점 패치와 IP 차단을 마쳤습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🎓 서울과기대 해킹, 학생 996명 주민번호·계좌번호 등 유출</title>
+<link>https://www.newspim.com/news/view/20261210001198</link>
+<guid isPermaLink="false">https://www.newspim.com/news/view/20261210001198</guid>
+<pubDate>Thu, 10 Dec 2026 17:13:02 +0900</pubDate>
+<category>뉴스핌</category>
+<description><![CDATA[서울과학기술대 교직원용 통합정보시스템이 해킹돼 학생 996명의 주민번호·학번·계좌번호 등이 유출됐습니다. 대학은 IP·계정을 차단하고 교육부·개보위에 신고했습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 Ivanti ITSM, CVSS 10.0 RCE 패치 하루 만에 공격 시도 포착</title>
+<link>https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html</guid>
+<pubDate>Thu, 10 Dec 2026 17:13:01 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[Ivanti ITSM의 역직렬화 원격 코드 실행 결함(CVE-2026-126124, CVSS 10.0) 패치 공개 하루 만에 허니팟에서 PowerShell 실행을 노린 실제 공격 시도가 포착됐습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 아파치 HTTP 서버, HTTP/2 치명적 RCE 결함 패치</title>
+<link>https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html</guid>
+<pubDate>Thu, 10 Dec 2026 17:13:00 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[아파치 HTTP 서버(2.4.17~2.4.71)의 mod_http2에서 역방향 DNS 조회 시 힙 손상 및 원격 코드 실행이 가능한 결함(CVE-2026-137827)이 2.4.72에서 패치됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 예탁결제원 해킹, 성명·실명번호 추가 유출 정황</title>
 <link>https://www.womaneconomy.co.kr/news/articleView.html?idxno=262173</link>
@@ -69,38 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 10:39:45 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[영국 안보부 장관은 지난 7월 나흘간 폐쇄된 영국 발전소 해킹 배후로 이란 국가 차원의 해커를 공식 지목했으며, 프랑스도 10월 슈퍼마켓 해킹 배후로 이란을 지목했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ 美 최소 17개 주 실업급여 신청시스템 대규모 사이버 공격</title>
-<link>https://www.yna.co.kr/view/AKR20261210076700009</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261210076700009</guid>
-<pubDate>Thu, 10 Dec 2026 10:39:44 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[미국 주별 실업급여 신청 사이트가 대규모 사이버 공격을 받아 최소 17개 주가 피해를 입었고, 텍사스·뉴저지 등 최소 7개 주의 시스템 운영이 중단됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 점포라인 랜섬웨어 공격 추정, 회원·공인중개사 개인정보 유출 가능성</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210126</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210126</guid>
-<pubDate>Thu, 10 Dec 2026 10:24:39 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[상가·점포 플랫폼 점포라인이 지난 4일 외부 침입으로 DB가 암호화돼 백업으로 복구 중이며, 일반 회원 및 공인중개사 정보 유출 여부를 조사하고 있습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 초등교사 등 개인정보 45만건 유출…아이스크림미디어 과징금 17억</title>
-<link>https://www.yna.co.kr/view/AKR20261210046500530</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261210046500530</guid>
-<pubDate>Thu, 10 Dec 2026 10:16:29 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[개인정보위는 아이스크림S 관리자 페이지 해킹으로 초등교사 등 45만건의 개인정보가 유출되고 이상행위 탐지 후 9개월간 대응하지 않은 책임을 물어 과징금 17억2,200만원을 부과했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 인크로스, 개인정보 일부 유출...NHN클라우드 사고 뒤 자체점검</title>
-<link>https://zdnet.co.kr/view/?no=20261210094116</link>
-<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261210094116</guid>
-<pubDate>Thu, 10 Dec 2026 09:54:35 +0900</pubDate>
-<category>지디넷코리아</category>
-<description><![CDATA[NHN클라우드 침해 인지 후 판교 서버 자체 점검에서 4~5일 비인가 명령 및 T딜 가입자 내부 식별값·포인트 내역 유출이 확인돼 KISA·개보위에 신고했습니다.]]></description>
 </item>
 </channel>
 </rss>
