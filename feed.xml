@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 06:39:48 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:09:41 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🔓 캐나다 맥마스터대, 전·현직 학생·교직원 개인정보 유출 공식 확인</title>
+<link>https://www.cktimes.net/news/59496/</link>
+<guid isPermaLink="false">https://www.cktimes.net/news/59496/</guid>
+<pubDate>Sat, 12 Dec 2026 07:09:41 +0900</pubDate>
+<category>토론토 중앙일보</category>
+<description><![CDATA[캐나다 해밀턴 맥마스터대학교(McMaster University)는 전·현직 학생과 교직원 일부의 개인정보가 비인가자에 의해 온라인에 게시된 사실을 공식 확인하고, 피해 범위 조사와 함께 민감 정보 노출 대상자에게 에퀴팩스 24개월 신용 감시를 제공하기로 했습니다.]]></description>
+</item>
 <item>
 <title>🌐 🚨 美 메릴랜드주, 실업급여 시스템 AI 사이버 공격에 50개 주 첫 '비상사태' 선포</title>
 <link>https://www.yna.co.kr/view/AKR20261212010100071</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 20:40:28 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[대형 GA 글로벌금융판매 영업지원시스템 '웹곰스'의 API 취약점을 통한 협력업체 계정 무단 접근으로 고객 보험계약 정보와 임직원·설계사 주민번호·계좌정보 유출 정황이 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 🏢 GitHub, 5월 해킹으로 내부 저장소 4,300개 침해 추가 확인</title>
-<link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</guid>
-<pubDate>Fri, 11 Dec 2026 20:12:30 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[GitHub은 지난 5월 직원 노트북 탈취 사건의 후속 조사에서 내부 저장소 약 4,300개가 복사되고 11개 저장소에서 비인가 Actions 워크플로가 실행된 사실을 확인했으며 고객 데이터 피해는 없다고 밝혔습니다.]]></description>
 </item>
 </channel>
 </rss>
