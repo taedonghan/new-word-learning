@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 14:15:04 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 15:27:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 전자금융·온투업체 40곳서 침해사고 47건, 60억원 무단이체 피해</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210186</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210186</guid>
+<pubDate>Fri, 11 Dec 2026 15:27:44 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[9월 말 이후 전자금융사 35곳·온투업체 5곳서 해킹 등 47건이 발생해 8건에서 60억원이 무단 이체됐습니다. 금융당국은 관리자 이중인증 의무화와 계좌 즉시 동결을 추진합니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🔓 국내 화장품 쇼핑몰 935 16만여 건 해킹 주장…AI 공격 도구 아르텍스 추정</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210173</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 09:54:36 +0900</pubDate>
 <category>뉴스1</category>
 <description><![CDATA[클라우드 기반 공항 지원 시스템에 무단 접근이 발생해 약 170만 명의 여권·예약 정보가 유출됐으며, 카드 정보는 포함되지 않았고 운항은 정상.]]></description>
-</item>
-<item>
-<title>🌐 💻 MS 웹서버 '네메시스' 침해 3,247대로 확대·랜섬웨어 확산</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210159</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210159</guid>
-<pubDate>Fri, 11 Dec 2026 09:24:42 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[ASP.NET 네메시스(CVE-2026-142748) 악용 피해가 2,945개 조직 3,247대로 늘고 말록스 랜섬웨어 실행까지 확인돼 긴급 점검·패치가 권고됨.]]></description>
 </item>
 </channel>
 </rss>
