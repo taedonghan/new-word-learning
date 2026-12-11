@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 19:24:57 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 20:12:30 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏢 GitHub, 5월 해킹으로 내부 저장소 4,300개 침해 추가 확인</title>
+<link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</guid>
+<pubDate>Fri, 11 Dec 2026 20:12:30 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[GitHub은 지난 5월 직원 노트북 탈취 사건의 후속 조사에서 내부 저장소 약 4,300개가 복사되고 11개 저장소에서 비인가 Actions 워크플로가 실행된 사실을 확인했으며 고객 데이터 피해는 없다고 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🌐 🕵️ 중국계 Plume Castle, 셰어포인트 제로데이·NetScaler 부트킷 장기 첩보</title>
 <link>https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 15:55:22 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[BGF리테일이 지난 2일경 CU 고객상담 시스템 외부 침입으로 성명 330건·이메일 156건·전화번호 44건 등 497건이 유출됐다고 공지했습니다. 멤버십 회원 정보는 분리돼 영향이 없으며 시스템은 가동 중단됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 KISA, MS·팔로알토·F5·지오서버 취약점 9건 보안 업데이트 권고</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210188</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210188</guid>
-<pubDate>Fri, 11 Dec 2026 15:40:24 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[KISA가 MS IIS(CVE-2026-105519), 팔로알토 PAN-OS·프리즈마 액세스(CVE-2026-0342), F5 AI 가드레일·BIG-IP APM 2건, 지오서버 5건에 대한 긴급 보안 업데이트를 권고했습니다.]]></description>
 </item>
 </channel>
 </rss>
