@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 15:27:44 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 15:40:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 KISA, MS·팔로알토·F5·지오서버 취약점 9건 보안 업데이트 권고</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210188</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210188</guid>
+<pubDate>Fri, 11 Dec 2026 15:40:24 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[KISA가 MS IIS(CVE-2026-105519), 팔로알토 PAN-OS·프리즈마 액세스(CVE-2026-0342), F5 AI 가드레일·BIG-IP APM 2건, 지오서버 5건에 대한 긴급 보안 업데이트를 권고했습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏥 강남언니, 지난 7월에도 172만 명 개인정보 유출…수술정보·사진 포함</title>
+<link>https://zdnet.co.kr/view/?no=20261211152453</link>
+<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261211152453</guid>
+<pubDate>Fri, 11 Dec 2026 15:40:23 +0900</pubDate>
+<category>지디넷코리아</category>
+<description><![CDATA[힐링페이퍼가 7월 2~6일 상담신청 API 비정상 접근으로 한국인 125만·해외 47만 등 172만 명 정보가 유출됐다고 공지했습니다. 수술·시술 정보와 상담 사진 등이 포함됐으며(비밀번호·카드번호 제외), 개별 통지를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 전자금융·온투업체 40곳서 침해사고 47건, 60억원 무단이체 피해</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210186</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 10:24:54 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[인크로스가 위탁 운영하는 SK텔레콤 티딜 운영 서버에서 비인가 명령 실행과 데이터 반출이 확인돼 고객 내부 식별값·포인트 내역 등이 유출됨.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏫 숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210161</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210161</guid>
-<pubDate>Fri, 11 Dec 2026 10:11:42 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[외부 클라우드 인프라 해킹으로 연구실 안전관리·메타어드바이저 시스템의 학생·교직원·졸업생 31,718명 이름·학번·연락처 등이 유출돼 추가 조사 중.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏛️ 싱가포르 창이공항 170만 명 여권 정보 등 개인정보 유출</title>
-<link>https://www.news1.kr/world/asia-australia/6383563</link>
-<guid isPermaLink="false">https://www.news1.kr/world/asia-australia/6383563</guid>
-<pubDate>Fri, 11 Dec 2026 09:54:36 +0900</pubDate>
-<category>뉴스1</category>
-<description><![CDATA[클라우드 기반 공항 지원 시스템에 무단 접근이 발생해 약 170만 명의 여권·예약 정보가 유출됐으며, 카드 정보는 포함되지 않았고 운항은 정상.]]></description>
 </item>
 </channel>
 </rss>
