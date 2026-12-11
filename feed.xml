@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 10:24:55 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 10:40:02 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 나눔과나눔 해킹…유족 주민번호·가족관계증명서 유출 가능성</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210165</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210165</guid>
+<pubDate>Fri, 11 Dec 2026 10:40:01 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[백업용 시놀로지 NAS 관리자 권한 탈취로 유족 주민번호·가족관계증명서·상담 녹음·후원회원 계좌 등 유출 가능성이 제기돼 개보위·KISA에 신고.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 인크로스, NHN클라우드 해킹 여파로 SKT 티딜 정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210163</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 04:41:05 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[미군 사이버 작전을 총괄하는 사이버사령부의 내부 업무용 네트워크 두 곳에 외국 적대세력이 침입했다고 NBC가 보도했습니다. 미 공군 소프트웨어 배포 플랫폼 '플랫폼 원'에서도 중국산 코드 발견 뒤 접근이 제한됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 포티넷 FortiOS·FortiManager 등 실제 악용 취약점(CVE-2026-147577) 권고</title>
-<link>https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256</link>
-<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256</guid>
-<pubDate>Fri, 11 Dec 2026 00:12:30 +0900</pubDate>
-<category>Canadian Centre for Cyber Security</category>
-<description><![CDATA[캐나다 사이버보안센터가 FortiOS·FortiManager·FortiAnalyzer·FortiWeb 등 포티넷 제품군 보안 권고를 발표했으며, 포티넷은 CVE-2026-147577이 실제 공격에 악용되고 있다고 밝혔습니다.]]></description>
 </item>
 </channel>
 </rss>
