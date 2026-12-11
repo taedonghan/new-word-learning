@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 02:40:30 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 03:41:09 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🔓 라이언에어, 제3자 결제 서비스업체 해킹으로 고객 약 50만 명 개인정보 유출</title>
+<link>https://www.channelnewsasia.com/business/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-data-6711231</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-data-6711231</guid>
+<pubDate>Sat, 12 Dec 2026 03:41:09 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[아일랜드 저가항공사 라이언에어(Ryanair)는 제3자 결제 서비스 제공업체의 데이터 유출 사고로 고객 약 50만 명의 개인정보가 영향을 받았다고 현지시간 11일 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🌐 🛡️ Apache HTTP Server 치명적 원격 코드 실행 취약점(CVE-2026-137827) 경고</title>
 <link>https://orca.security/resources/blog/cve-2026-137827-critical-apache-http-server-memory-corruption-flaw-enables-remote-code-execution/</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 19:24:57 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[웅진씽크빅 스마트올 일대일톡 등 5개 서비스의 API 탈취와 오디오북 '딸기콩' 클라우드 DB 비인가 접속으로 보호자·자녀 이름·생년월일 등이 추가 유출됐습니다(규모 미공개).]]></description>
-</item>
-<item>
-<title>🌐 🛡️ F5 BIG-IP APM·AI 보안 제품 제로데이 2종, 실제 공격 악용 확인</title>
-<link>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</guid>
-<pubDate>Fri, 11 Dec 2026 18:39:57 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[F5가 실제 공격에 악용된 BIG-IP APM 원격코드실행(CVE-2026-145717)과 AI Guardrails·Red Team SSRF(CVE-2026-144435) 제로데이 2종의 긴급 패치를 권고했습니다(CISA KEV 등재).]]></description>
 </item>
 </channel>
 </rss>
