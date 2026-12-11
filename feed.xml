@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 21:54:46 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:25:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏢 GitHub, 5월 해킹으로 기업 고객 제공 정보 일부 노출 확인</title>
+<link>https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</guid>
+<pubDate>Fri, 11 Dec 2026 22:25:20 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[GitHub은 지난 5월 내부 저장소 약 4,300개 유출 사건과 관련해 고객 계정 자체는 안전하지만 자사 내부 저장소에 보관된 기업 고객의 계정 설정·지원·관리 정보와 담당자 이름·연락처가 일부 노출돼 피해 조직에 개별 통지했다고 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🌐 🏢 호주 백화점 데이비드 존스 해킹, 고객 개인정보·구매 이력 유출</title>
 <link>https://www.channelnewsasia.com/business/australias-david-jones-reports-cyber-leak-customer-data-6710591</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 16:55:08 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[이탈리아·독일 14개 은행 앱을 노린 악성 크롬 확장 'WalletLink'가 이체 계좌·금액을 변조하고 정상 화면·영수증 차단으로 사기를 은폐했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 시트릭스, NetScaler 원격 코드 실행·인증 우회 치명적 취약점 6건 패치</title>
-<link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</guid>
-<pubDate>Fri, 11 Dec 2026 16:55:07 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[시트릭스가 NetScaler ADC·Gateway·Console에서 CVSS 9.3~9.4의 RCE 및 인증 우회 취약점 6건을 패치해 즉시 업데이트가 권고됩니다.]]></description>
 </item>
 </channel>
 </rss>
