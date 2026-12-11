@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 15:40:23 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 15:55:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 CU 고객센터 해킹으로 이름·전화번호 등 개인정보 497건 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261211127100030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261211127100030</guid>
+<pubDate>Fri, 11 Dec 2026 15:55:22 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[BGF리테일이 지난 2일경 CU 고객상담 시스템 외부 침입으로 성명 330건·이메일 156건·전화번호 44건 등 497건이 유출됐다고 공지했습니다. 멤버십 회원 정보는 분리돼 영향이 없으며 시스템은 가동 중단됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 KISA, MS·팔로알토·F5·지오서버 취약점 9건 보안 업데이트 권고</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210188</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 10:40:01 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[백업용 시놀로지 NAS 관리자 권한 탈취로 유족 주민번호·가족관계증명서·상담 녹음·후원회원 계좌 등 유출 가능성이 제기돼 개보위·KISA에 신고.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 인크로스, NHN클라우드 해킹 여파로 SKT 티딜 정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210163</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210163</guid>
-<pubDate>Fri, 11 Dec 2026 10:24:54 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[인크로스가 위탁 운영하는 SK텔레콤 티딜 운영 서버에서 비인가 명령 실행과 데이터 반출이 확인돼 고객 내부 식별값·포인트 내역 등이 유출됨.]]></description>
 </item>
 </channel>
 </rss>
