@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 10:11:42 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 10:24:55 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 인크로스, NHN클라우드 해킹 여파로 SKT 티딜 정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210163</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210163</guid>
+<pubDate>Fri, 11 Dec 2026 10:24:54 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[인크로스가 위탁 운영하는 SK텔레콤 티딜 운영 서버에서 비인가 명령 실행과 데이터 반출이 확인돼 고객 내부 식별값·포인트 내역 등이 유출됨.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏫 숭실대, 클라우드 사업자 해킹으로 31,718명 개인정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210161</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 00:12:30 +0900</pubDate>
 <category>Canadian Centre for Cyber Security</category>
 <description><![CDATA[캐나다 사이버보안센터가 FortiOS·FortiManager·FortiAnalyzer·FortiWeb 등 포티넷 제품군 보안 권고를 발표했으며, 포티넷은 CVE-2026-147577이 실제 공격에 악용되고 있다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 ASP.NET 'NemesIIS' 대규모 악용 확산, 2,200여 대 피해</title>
-<link>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html</guid>
-<pubDate>Thu, 10 Dec 2026 23:54:38 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[치명적 ASP.NET 취약점(CVE-2026-142748)의 실제 공격이 2,200여 대 이상으로 확산됐으며, 머신키 탈취와 AI 기반 후속 침투도 포착돼 패치 후 머신키 교체가 권고됩니다.]]></description>
 </item>
 </channel>
 </rss>
