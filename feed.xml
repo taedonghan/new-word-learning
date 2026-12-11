@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 23:12:03 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 02:24:42 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🦠 독일 경찰 등 국제 공조로 'Chaos' 랜섬웨어 다크웹 사이트 압수</title>
+<link>https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</guid>
+<pubDate>Sat, 12 Dec 2026 02:24:42 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[독일·미국·우크라이나·유로폴 등이 합동 작전을 통해 'Chaos' 랜섬웨어 조직의 데이터 유출 사이트를 압수하고, 이 조직이 과거 Royal·BlackSuit와 동일 그룹(전 세계 670여 곳 공격, 피해액 약 3억7천만 달러)임을 확인했습니다.]]></description>
+</item>
 <item>
 <title>🌐 🛡️ MS HTTP.sys 취약점 'IIS2Bleed'(CVE-2026-145705) 스캐닝 포착</title>
 <link>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 17:56:33 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[한국예탁결제원이 증권대행 홈페이지 해킹 2차 공지를 통해 기존 주소 외에 성명과 일부 고객의 암호화된 실명번호 유출을 추가 확인했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 기아샵 고객 90만 명 개인정보 유출…차대·차량번호까지 노출</title>
-<link>https://www.mt.co.kr/industry/2026/12/11/2026121117270828822</link>
-<guid isPermaLink="false">https://www.mt.co.kr/industry/2026/12/11/2026121117270828822</guid>
-<pubDate>Fri, 11 Dec 2026 17:56:32 +0900</pubDate>
-<category>머니투데이</category>
-<description><![CDATA[NHN클라우드 해킹 여파로 NHN커머스 운영 '기아샵' 고객 약 90만 명의 이름·아이디·CI와 차대·차량·계약번호까지 유출돼 서버 격리·신고를 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
