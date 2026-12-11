@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 15:55:22 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 16:55:06 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇪🇺 💳 악성 크롬 확장 프로그램 'WalletLink', 뱅킹 이체 가로채기·사기 은폐</title>
+<link>https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</guid>
+<pubDate>Fri, 11 Dec 2026 16:55:08 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[이탈리아·독일 14개 은행 앱을 노린 악성 크롬 확장 'WalletLink'가 이체 계좌·금액을 변조하고 정상 화면·영수증 차단으로 사기를 은폐했습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 시트릭스, NetScaler 원격 코드 실행·인증 우회 치명적 취약점 6건 패치</title>
+<link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</guid>
+<pubDate>Fri, 11 Dec 2026 16:55:07 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[시트릭스가 NetScaler ADC·Gateway·Console에서 CVSS 9.3~9.4의 RCE 및 인증 우회 취약점 6건을 패치해 즉시 업데이트가 권고됩니다.]]></description>
+</item>
+<item>
+<title>🇹🇭 🏛️ 태국 야당 대표 아이폰, 재부팅·업데이트 후에도 살아남는 스파이웨어 감염</title>
+<link>https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</guid>
+<pubDate>Fri, 11 Dec 2026 16:55:06 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[태국 야당 대표 나타퐁의 아이폰이 파라곤 스파이웨어에 최소 5차례 감염돼 재부팅·iOS 업데이트 후에도 메시지 탈취 기능이 유지된 것으로 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 CU 고객센터 해킹으로 이름·전화번호 등 개인정보 497건 유출</title>
 <link>https://www.yna.co.kr/view/AKR20261211127100030</link>
@@ -77,30 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 10:54:46 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[증권대행 홈페이지 해킹 조사 결과 주주 63명의 성명·주소가 유출됐으나 금융거래정보는 포함되지 않았으며, 다음 주 초 사이트를 재개할 예정.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 NHN 자회사 와플랫 해킹, AI 노인 돌봄 개인정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210166</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210166</guid>
-<pubDate>Fri, 11 Dec 2026 10:54:39 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[관리자 시스템 API 접근통제 취약점 악용으로 이름·휴대전화번호·주소·생년월일·해시 비밀번호 등 10개 항목이 유출돼 KISA·개보위에 신고함.]]></description>
-</item>
-<item>
-<title>🇯🇵 ☁️ 일본 NHN테코러스 해킹 확산…사이게임즈 유출·게임 5종 AWS 이전</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210164</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210164</guid>
-<pubDate>Fri, 11 Dec 2026 10:40:08 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[NHN테코러스 해킹으로 사이게임즈 게임 데이터가 유출돼 우마무스메 등 게임 5종이 AWS로 이전하며, 이메일·호스팅 중단 및 추가 비인가 접근이 확인됨.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 나눔과나눔 해킹…유족 주민번호·가족관계증명서 유출 가능성</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210165</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210165</guid>
-<pubDate>Fri, 11 Dec 2026 10:40:01 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[백업용 시놀로지 NAS 관리자 권한 탈취로 유족 주민번호·가족관계증명서·상담 녹음·후원회원 계좌 등 유출 가능성이 제기돼 개보위·KISA에 신고.]]></description>
 </item>
 </channel>
 </rss>
