@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 22:25:20 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:39:58 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🔓 그린피스, 위탁업체 메타엠 해킹으로 후원자 15명 번호 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028889</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028889</guid>
+<pubDate>Fri, 11 Dec 2026 22:39:58 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[국제환경단체 그린피스가 과거 후원 안내 업무를 위탁했던 메타엠의 상담 시스템 해킹으로, 계약 종료 후 파기되지 않고 남아 있던 2024년 7~10월 후원자 15명의 휴대전화번호가 외부로 유출됐다고 공지했습니다.]]></description>
+</item>
 <item>
 <title>🌐 🏢 GitHub, 5월 해킹으로 기업 고객 제공 정보 일부 노출 확인</title>
 <link>https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 17:41:45 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[퀀티파이드이에스지 ESG 보고서 작성 서비스가 서버 취약점 공격으로 관리자 권한이 탈취돼 회원 이름·이메일·회원번호가 유출됐습니다(비밀번호·결제정보 제외).]]></description>
-</item>
-<item>
-<title>🇪🇺 💳 악성 크롬 확장 프로그램 'WalletLink', 뱅킹 이체 가로채기·사기 은폐</title>
-<link>https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</guid>
-<pubDate>Fri, 11 Dec 2026 16:55:08 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[이탈리아·독일 14개 은행 앱을 노린 악성 크롬 확장 'WalletLink'가 이체 계좌·금액을 변조하고 정상 화면·영수증 차단으로 사기를 은폐했습니다.]]></description>
 </item>
 </channel>
 </rss>
