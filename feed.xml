@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 09:24:42 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 09:54:36 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏛️ 싱가포르 창이공항 170만 명 여권 정보 등 개인정보 유출</title>
+<link>https://www.news1.kr/world/asia-australia/6383563</link>
+<guid isPermaLink="false">https://www.news1.kr/world/asia-australia/6383563</guid>
+<pubDate>Fri, 11 Dec 2026 09:54:36 +0900</pubDate>
+<category>뉴스1</category>
+<description><![CDATA[클라우드 기반 공항 지원 시스템에 무단 접근이 발생해 약 170만 명의 여권·예약 정보가 유출됐으며, 카드 정보는 포함되지 않았고 운항은 정상.]]></description>
+</item>
 <item>
 <title>🌐 💻 MS 웹서버 '네메시스' 침해 3,247대로 확대·랜섬웨어 확산</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210159</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 10 Dec 2026 23:42:42 +0900</pubDate>
 <category>Canadian Centre for Cyber Security</category>
 <description><![CDATA[캐나다 사이버보안센터가 PAN-OS(10.2~12.2) 및 Prisma Access 보안 권고를 발표했으며, 팔로알토는 CVE-2026-0342가 실제 공격에 악용되고 있다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 GTA VI PC판 사칭 악성 GitHub 저장소 대량 유포</title>
-<link>https://www.huntress.com/blog/gta-vi-malware</link>
-<guid isPermaLink="false">https://www.huntress.com/blog/gta-vi-malware</guid>
-<pubDate>Thu, 10 Dec 2026 23:12:43 +0900</pubDate>
-<category>Huntress</category>
-<description><![CDATA[콘솔만 출시된 GTA VI의 PC 설치기·에뮬레이터를 사칭한 GitHub 저장소가 AI로 대량 생성돼 AutoIt 로더·백도어·REVSTEALER 인포스틸러를 유포 중입니다.]]></description>
 </item>
 </channel>
 </rss>
