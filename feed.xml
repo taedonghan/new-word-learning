@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 10:54:46 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 12:40:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 강남언니 개인정보 추가 유출 확인…9월 사고 이전 7월에도 노출</title>
+<link>https://www.asiatoday.co.kr/kn/view.php?key=20261211010004679</link>
+<guid isPermaLink="false">https://www.asiatoday.co.kr/kn/view.php?key=20261211010004679</guid>
+<pubDate>Fri, 11 Dec 2026 12:40:45 +0900</pubDate>
+<category>아시아투데이</category>
+<description><![CDATA[지난 9월 22만 명 유출 사고에 대한 개인정보위 조사 과정에서 7월에도 동일 유형의 비정상 외부 접근으로 개인정보가 유출된 사실이 뒤늦게 확인됨.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 예탁결제원 해킹 조사 결과, 주주 63명 이름·주소 유출 확인</title>
 <link>https://www.yna.co.kr/view/AKR20261211067600008</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 06:54:52 +0900</pubDate>
 <category>StepSecurity</category>
 <description><![CDATA[Zotero 연동 MCP 서버 'zotero-mcp-server' 0.18.1·0.18.2 버전이 정상 릴리스 절차를 통해 악성 드로퍼가 심어진 채 배포돼 Claude Desktop·Cursor 등 이용자 감염 위험이 경고됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💣 신종 ICS 악성코드 'TurnTag', 美 상수도 100여 곳 제어기 설정 변경</title>
-<link>https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/</guid>
-<pubDate>Fri, 11 Dec 2026 06:40:03 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[Dragos가 미국 상수도 시설 100여 곳을 포함해 24개국 로크웰 오토메이션 PLC 2,000여 대를 노린 신종 산업제어시스템(ICS) 악성코드 'TurnTag'(STRUVITE)를 공개했습니다.]]></description>
 </item>
 </channel>
 </rss>
