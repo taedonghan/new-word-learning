@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 12:40:45 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 12:54:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💀 랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210167</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210167</guid>
+<pubDate>Fri, 11 Dec 2026 12:54:33 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[랜섬웨어 조직 메타인크립터가 국내 기업으로 분류된 Gnsoft·SM Information을 다크웹 피해 명단에 올리고 각각 50만 달러씩 총 100만 달러를 요구함(실제 침해 여부는 미확인).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 강남언니 개인정보 추가 유출 확인…9월 사고 이전 7월에도 노출</title>
 <link>https://www.asiatoday.co.kr/kn/view.php?key=20261211010004679</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 08:24:49 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[SOCRadar가 노출된 랜섬웨어 서버에서 27개국 포티게이트 238대의 관리자 세션·설정 파일과 forticloud-sync 백도어, 신종 암호화 도구(Contracon)를 확인.]]></description>
-</item>
-<item>
-<title>🌐 💣 AI MCP 서버 'zotero-mcp-server' 공급망 해킹, macOS·윈도우 악성코드 유포</title>
-<link>https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised</link>
-<guid isPermaLink="false">https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised</guid>
-<pubDate>Fri, 11 Dec 2026 06:54:52 +0900</pubDate>
-<category>StepSecurity</category>
-<description><![CDATA[Zotero 연동 MCP 서버 'zotero-mcp-server' 0.18.1·0.18.2 버전이 정상 릴리스 절차를 통해 악성 드로퍼가 심어진 채 배포돼 Claude Desktop·Cursor 등 이용자 감염 위험이 경고됐습니다.]]></description>
 </item>
 </channel>
 </rss>
