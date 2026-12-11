@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 18:12:27 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 18:39:57 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🛡️ F5 BIG-IP APM·AI 보안 제품 제로데이 2종, 실제 공격 악용 확인</title>
+<link>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</guid>
+<pubDate>Fri, 11 Dec 2026 18:39:57 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[F5가 실제 공격에 악용된 BIG-IP APM 원격코드실행(CVE-2026-145717)과 AI Guardrails·Red Team SSRF(CVE-2026-144435) 제로데이 2종의 긴급 패치를 권고했습니다(CISA KEV 등재).]]></description>
+</item>
 <item>
 <title>🌐 🏢 네슬레 해킹 공식 확인…임직원·소비자·협력사 데이터 비인가 접근</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210191</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 15:27:44 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[9월 말 이후 전자금융사 35곳·온투업체 5곳서 해킹 등 47건이 발생해 8건에서 60억원이 무단 이체됐습니다. 금융당국은 관리자 이중인증 의무화와 계좌 즉시 동결을 추진합니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🔓 국내 화장품 쇼핑몰 935 16만여 건 해킹 주장…AI 공격 도구 아르텍스 추정</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210173</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210173</guid>
-<pubDate>Fri, 11 Dec 2026 14:15:04 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[씨엔시큐리티 더스트아이가 국내 화장품 쇼핑몰 935 대상 텔레그램 해킹 주장을 탐지했으며, 중국 해커가 AI 도구 아르텍스(ARTEX) 유사 방식으로 회원정보 164,622건과 평문 비밀번호·관리자 계정 8개를 탈취했다고 주장함(실제 유출 여부는 미확인).]]></description>
 </item>
 </channel>
 </rss>
