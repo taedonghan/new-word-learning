@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 16:55:06 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 17:41:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 퀀티파이드이에스지, ESG 툴 해킹으로 이름·이메일·회원번호 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028844</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028844</guid>
+<pubDate>Fri, 11 Dec 2026 17:41:45 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[퀀티파이드이에스지 ESG 보고서 작성 서비스가 서버 취약점 공격으로 관리자 권한이 탈취돼 회원 이름·이메일·회원번호가 유출됐습니다(비밀번호·결제정보 제외).]]></description>
+</item>
 <item>
 <title>🇪🇺 💳 악성 크롬 확장 프로그램 'WalletLink', 뱅킹 이체 가로채기·사기 은폐</title>
 <link>https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 12:40:45 +0900</pubDate>
 <category>아시아투데이</category>
 <description><![CDATA[지난 9월 22만 명 유출 사고에 대한 개인정보위 조사 과정에서 7월에도 동일 유형의 비정상 외부 접근으로 개인정보가 유출된 사실이 뒤늦게 확인됨.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 예탁결제원 해킹 조사 결과, 주주 63명 이름·주소 유출 확인</title>
-<link>https://www.yna.co.kr/view/AKR20261211067600008</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261211067600008</guid>
-<pubDate>Fri, 11 Dec 2026 10:54:46 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[증권대행 홈페이지 해킹 조사 결과 주주 63명의 성명·주소가 유출됐으나 금융거래정보는 포함되지 않았으며, 다음 주 초 사이트를 재개할 예정.]]></description>
 </item>
 </channel>
 </rss>
