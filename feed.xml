@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 18:39:57 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 19:24:57 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🕵️ 중국계 Plume Castle, 셰어포인트 제로데이·NetScaler 부트킷 장기 첩보</title>
+<link>https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html</guid>
+<pubDate>Fri, 11 Dec 2026 19:24:58 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[구글 GTIG·맨디언트가 중국계 첩보 조직 Plume Castle이 MS SharePoint 제로데이(패치 2개월 전 악용)와 펌웨어 업그레이드 내성 NetScaler 부트킷(FLASHHILL)으로 통신·항공우주 기업에 장기 침투한 사실을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 웅진씽크빅, 스마트올 5개 서비스·딸기콩 개인정보 추가 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261211169600030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261211169600030</guid>
+<pubDate>Fri, 11 Dec 2026 19:24:57 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[웅진씽크빅 스마트올 일대일톡 등 5개 서비스의 API 탈취와 오디오북 '딸기콩' 클라우드 DB 비인가 접속으로 보호자·자녀 이름·생년월일 등이 추가 유출됐습니다(규모 미공개).]]></description>
+</item>
 <item>
 <title>🌐 🛡️ F5 BIG-IP APM·AI 보안 제품 제로데이 2종, 실제 공격 악용 확인</title>
 <link>https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 15:40:24 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[KISA가 MS IIS(CVE-2026-105519), 팔로알토 PAN-OS·프리즈마 액세스(CVE-2026-0342), F5 AI 가드레일·BIG-IP APM 2건, 지오서버 5건에 대한 긴급 보안 업데이트를 권고했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 강남언니, 지난 7월에도 172만 명 개인정보 유출…수술정보·사진 포함</title>
-<link>https://zdnet.co.kr/view/?no=20261211152453</link>
-<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261211152453</guid>
-<pubDate>Fri, 11 Dec 2026 15:40:23 +0900</pubDate>
-<category>지디넷코리아</category>
-<description><![CDATA[힐링페이퍼가 7월 2~6일 상담신청 API 비정상 접근으로 한국인 125만·해외 47만 등 172만 명 정보가 유출됐다고 공지했습니다. 수술·시술 정보와 상담 사진 등이 포함됐으며(비밀번호·카드번호 제외), 개별 통지를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 전자금융·온투업체 40곳서 침해사고 47건, 60억원 무단이체 피해</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210186</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210186</guid>
-<pubDate>Fri, 11 Dec 2026 15:27:44 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[9월 말 이후 전자금융사 35곳·온투업체 5곳서 해킹 등 47건이 발생해 8건에서 60억원이 무단 이체됐습니다. 금융당국은 관리자 이중인증 의무화와 계좌 즉시 동결을 추진합니다.]]></description>
 </item>
 </channel>
 </rss>
