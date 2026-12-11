@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 20:40:28 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 21:54:46 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏢 호주 백화점 데이비드 존스 해킹, 고객 개인정보·구매 이력 유출</title>
+<link>https://www.channelnewsasia.com/business/australias-david-jones-reports-cyber-leak-customer-data-6710591</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/australias-david-jones-reports-cyber-leak-customer-data-6710591</guid>
+<pubDate>Fri, 11 Dec 2026 21:54:46 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[호주 백화점 체인 데이비드 존스(David Jones)가 비인가 접근으로 고객 이름·이메일·주소·전화번호·생년월일·구매 이력이 유출돼 조사 중이며(카드정보 제외), 이메일 리워드 바우처 매장 사용을 일시 중단하고 비밀번호 재설정을 안내했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 글로벌금융판매 해킹, 보험계약·설계사 주민번호 유출 정황</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210192</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 16:55:07 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[시트릭스가 NetScaler ADC·Gateway·Console에서 CVSS 9.3~9.4의 RCE 및 인증 우회 취약점 6건을 패치해 즉시 업데이트가 권고됩니다.]]></description>
-</item>
-<item>
-<title>🇹🇭 🏛️ 태국 야당 대표 아이폰, 재부팅·업데이트 후에도 살아남는 스파이웨어 감염</title>
-<link>https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</guid>
-<pubDate>Fri, 11 Dec 2026 16:55:06 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[태국 야당 대표 나타퐁의 아이폰이 파라곤 스파이웨어에 최소 5차례 감염돼 재부팅·iOS 업데이트 후에도 메시지 탈취 기능이 유지된 것으로 확인됐습니다.]]></description>
 </item>
 </channel>
 </rss>
