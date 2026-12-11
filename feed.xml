@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 07:09:41 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:39:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🚨 美 대형 퇴직연금사 '프린시펄 파이낸셜' 사이버 사고로 9일째 고객 시스템 마비</title>
+<link>https://www.yna.co.kr/view/AKR20261212012500072</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212012500072</guid>
+<pubDate>Sat, 12 Dec 2026 07:39:45 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[약 828조 원 규모의 퇴직연금을 관리하는 미국 프린시펄 파이낸셜이 지난 2일 전산망 내 의심스러운 활동을 감지한 뒤 고객용 시스템을 중단해, 가입자 1,100만여 명의 401(k) 계좌 접속이 9일째 차단되고 있습니다.]]></description>
+</item>
 <item>
 <title>🌐 🔓 캐나다 맥마스터대, 전·현직 학생·교직원 개인정보 유출 공식 확인</title>
 <link>https://www.cktimes.net/news/59496/</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 21:54:46 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[호주 백화점 체인 데이비드 존스(David Jones)가 비인가 접근으로 고객 이름·이메일·주소·전화번호·생년월일·구매 이력이 유출돼 조사 중이며(카드정보 제외), 이메일 리워드 바우처 매장 사용을 일시 중단하고 비밀번호 재설정을 안내했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 글로벌금융판매 해킹, 보험계약·설계사 주민번호 유출 정황</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210192</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210192</guid>
-<pubDate>Fri, 11 Dec 2026 20:40:28 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[대형 GA 글로벌금융판매 영업지원시스템 '웹곰스'의 API 취약점을 통한 협력업체 계정 무단 접근으로 고객 보험계약 정보와 임직원·설계사 주민번호·계좌정보 유출 정황이 확인됐습니다.]]></description>
 </item>
 </channel>
 </rss>
