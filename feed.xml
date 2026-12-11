@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 17:41:45 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 17:56:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 한국예탁결제원 해킹 2차 공지…성명·암호화된 실명번호 추가 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028846</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028846</guid>
+<pubDate>Fri, 11 Dec 2026 17:56:33 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[한국예탁결제원이 증권대행 홈페이지 해킹 2차 공지를 통해 기존 주소 외에 성명과 일부 고객의 암호화된 실명번호 유출을 추가 확인했습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 기아샵 고객 90만 명 개인정보 유출…차대·차량번호까지 노출</title>
+<link>https://www.mt.co.kr/industry/2026/12/11/2026121117270828822</link>
+<guid isPermaLink="false">https://www.mt.co.kr/industry/2026/12/11/2026121117270828822</guid>
+<pubDate>Fri, 11 Dec 2026 17:56:32 +0900</pubDate>
+<category>머니투데이</category>
+<description><![CDATA[NHN클라우드 해킹 여파로 NHN커머스 운영 '기아샵' 고객 약 90만 명의 이름·아이디·CI와 차대·차량·계약번호까지 유출돼 서버 격리·신고를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 퀀티파이드이에스지, ESG 툴 해킹으로 이름·이메일·회원번호 유출</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028844</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 13:09:41 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[각국 주재 미국 대사관의 주거비·급여 지급에 쓰이는 시프츠(SHIFTS) 시스템이 사이버 공격을 받아 가동 중단 후 취약점 패치 및 임시 지급 절차로 대응 중.]]></description>
-</item>
-<item>
-<title>🇰🇷 💀 랜섬웨어 조직 메타인크립터, 국내 기업 2곳 해킹 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210167</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210167</guid>
-<pubDate>Fri, 11 Dec 2026 12:54:33 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[랜섬웨어 조직 메타인크립터가 국내 기업으로 분류된 Gnsoft·SM Information을 다크웹 피해 명단에 올리고 각각 50만 달러씩 총 100만 달러를 요구함(실제 침해 여부는 미확인).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 강남언니 개인정보 추가 유출 확인…9월 사고 이전 7월에도 노출</title>
-<link>https://www.asiatoday.co.kr/kn/view.php?key=20261211010004679</link>
-<guid isPermaLink="false">https://www.asiatoday.co.kr/kn/view.php?key=20261211010004679</guid>
-<pubDate>Fri, 11 Dec 2026 12:40:45 +0900</pubDate>
-<category>아시아투데이</category>
-<description><![CDATA[지난 9월 22만 명 유출 사고에 대한 개인정보위 조사 과정에서 7월에도 동일 유형의 비정상 외부 접근으로 개인정보가 유출된 사실이 뒤늦게 확인됨.]]></description>
 </item>
 </channel>
 </rss>
