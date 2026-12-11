@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 20:12:30 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 20:40:28 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 글로벌금융판매 해킹, 보험계약·설계사 주민번호 유출 정황</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210192</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210192</guid>
+<pubDate>Fri, 11 Dec 2026 20:40:28 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[대형 GA 글로벌금융판매 영업지원시스템 '웹곰스'의 API 취약점을 통한 협력업체 계정 무단 접근으로 고객 보험계약 정보와 임직원·설계사 주민번호·계좌정보 유출 정황이 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🌐 🏢 GitHub, 5월 해킹으로 내부 저장소 4,300개 침해 추가 확인</title>
 <link>https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 16:55:06 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[태국 야당 대표 나타퐁의 아이폰이 파라곤 스파이웨어에 최소 5차례 감염돼 재부팅·iOS 업데이트 후에도 메시지 탈취 기능이 유지된 것으로 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 CU 고객센터 해킹으로 이름·전화번호 등 개인정보 497건 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261211127100030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261211127100030</guid>
-<pubDate>Fri, 11 Dec 2026 15:55:22 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[BGF리테일이 지난 2일경 CU 고객상담 시스템 외부 침입으로 성명 330건·이메일 156건·전화번호 44건 등 497건이 유출됐다고 공지했습니다. 멤버십 회원 정보는 분리돼 영향이 없으며 시스템은 가동 중단됐습니다.]]></description>
 </item>
 </channel>
 </rss>
