@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 11 Dec 2026 22:39:58 +0900</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 23:12:03 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🛡️ MS HTTP.sys 취약점 'IIS2Bleed'(CVE-2026-145705) 스캐닝 포착</title>
+<link>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</guid>
+<pubDate>Fri, 11 Dec 2026 23:12:03 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[MS Windows HTTP.sys 취약점 'IIS2Bleed'(CVE-2026-145705, CVSS 7.5)를 노린 실제 탐색 공격이 포착됐습니다. 성공 시 web.config의 machineKey가 노출돼 원격 코드 실행으로 이어질 수 있어 12월 보안 업데이트 적용이 권고됩니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🔓 그린피스, 위탁업체 메타엠 해킹으로 후원자 15명 번호 유출</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028889</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 17:56:32 +0900</pubDate>
 <category>머니투데이</category>
 <description><![CDATA[NHN클라우드 해킹 여파로 NHN커머스 운영 '기아샵' 고객 약 90만 명의 이름·아이디·CI와 차대·차량·계약번호까지 유출돼 서버 격리·신고를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 퀀티파이드이에스지, ESG 툴 해킹으로 이름·이메일·회원번호 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028844</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028844</guid>
-<pubDate>Fri, 11 Dec 2026 17:41:45 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[퀀티파이드이에스지 ESG 보고서 작성 서비스가 서버 취약점 공격으로 관리자 권한이 탈취돼 회원 이름·이메일·회원번호가 유출됐습니다(비밀번호·결제정보 제외).]]></description>
 </item>
 </channel>
 </rss>
