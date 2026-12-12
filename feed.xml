@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 12:24:44 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:39:36 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🚨 소개팅 앱 아만다, 가입한 적 없는 비회원 이름·번호까지 유출 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210195</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210195</guid>
+<pubDate>Sat, 12 Dec 2026 12:39:36 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[소개팅 앱 아만다 운영사 링크허브가 지난달 말 해킹 추가 조사 결과 회원 주소록에 저장돼 있던 비회원의 휴대전화번호와 일부 이름까지 유출된 사실을 확인해 11일 공지를 갱신했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🚨 에어프레미아, 외부 분석업체 '믹스패널' 해킹으로 개인정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210194</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 02:40:30 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[노출된 Vite 개발 서버의 치명적 취약점(CVE-2026-140097, CVSS 9.1)을 악용해 배터리 데이터 표에 셸코드를 숨긴 러스트 로더로 Havoc C2 악성코드를 유포하는 공격이 포착돼 최신 버전 업데이트가 권고됩니다.]]></description>
-</item>
-<item>
-<title>🌐 🦠 독일 경찰 등 국제 공조로 'Chaos' 랜섬웨어 다크웹 사이트 압수</title>
-<link>https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</guid>
-<pubDate>Sat, 12 Dec 2026 02:24:42 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[독일·미국·우크라이나·유로폴 등이 합동 작전을 통해 'Chaos' 랜섬웨어 조직의 데이터 유출 사이트를 압수하고, 이 조직이 과거 Royal·BlackSuit와 동일 그룹(전 세계 670여 곳 공격, 피해액 약 3억7천만 달러)임을 확인했습니다.]]></description>
 </item>
 </channel>
 </rss>
