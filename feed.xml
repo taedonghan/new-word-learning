@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 12:54:37 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 14:24:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 대형 PG사 나이스정보통신 해킹…'머니플러스' 가맹점 정보·2차 유출 정황</title>
+<link>https://www.etnews.com/20261212000034</link>
+<guid isPermaLink="false">https://www.etnews.com/20261212000034</guid>
+<pubDate>Sat, 12 Dec 2026 14:24:45 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[나이스정보통신이 지난 10일 '머니플러스' 해킹으로 가맹점 정보가 유출된 데 이어 11일 2차 유출 정황까지 포착해 금융위·금감원에 신고하고 일부 서비스 외부 접속을 차단했습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🚨 풀무원, 해킹으로 고객 이름·주소·공동현관 비밀번호까지 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261212033400030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212033400030</guid>
+<pubDate>Sat, 12 Dec 2026 14:24:44 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[풀무원이 지난 9일 밤 불법 시스템 접근으로 고객 이름·전화번호·주소와 배송지 공동현관 비밀번호가 유출됐다고 12일 공지하며 비밀번호 변경과 사칭 피싱 주의를 당부했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🚨 웅진씽크빅, 고객·임직원 개인정보 5,400여 건 유출 확인</title>
 <link>https://www.newsis.com/view/NISX20261212_0003906346</link>
@@ -85,22 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 04:25:05 +0900</pubDate>
 <category>IT조선</category>
 <description><![CDATA[삼성전자 클라우드 업무 시스템 관리를 맡은 국내 외주 협력사가 해킹돼 접근 권한이 탈취되면서 오피스 문서 등 업무용 파일 수천 건(수십 GB 추정)이 외부로 유출된 정황이 포착됐으며, 삼성전자 측은 정확한 경위를 파악 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 🔓 라이언에어, 제3자 결제 서비스업체 해킹으로 고객 약 50만 명 개인정보 유출</title>
-<link>https://www.channelnewsasia.com/business/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-data-6711231</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-data-6711231</guid>
-<pubDate>Sat, 12 Dec 2026 03:41:09 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[아일랜드 저가항공사 라이언에어(Ryanair)는 제3자 결제 서비스 제공업체의 데이터 유출 사고로 고객 약 50만 명의 개인정보가 영향을 받았다고 현지시간 11일 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🌐 🛡️ Apache HTTP Server 치명적 원격 코드 실행 취약점(CVE-2026-137827) 경고</title>
-<link>https://orca.security/resources/blog/cve-2026-137827-critical-apache-http-server-memory-corruption-flaw-enables-remote-code-execution/</link>
-<guid isPermaLink="false">https://orca.security/resources/blog/cve-2026-137827-critical-apache-http-server-memory-corruption-flaw-enables-remote-code-execution/</guid>
-<pubDate>Sat, 12 Dec 2026 02:40:31 +0900</pubDate>
-<category>Orca Security</category>
-<description><![CDATA[Apache HTTP Server 2.4.17~2.4.71의 mod_http2 모듈에서 인증 없이 원격 코드 실행이 가능한 치명적 힙 메모리 손상 취약점(CVE-2026-137827)이 공개됐으며, 우회 방법이 없어 2.4.72 이상 즉시 패치가 권고됩니다.]]></description>
 </item>
 </channel>
 </rss>
