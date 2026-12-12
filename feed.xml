@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 19:39:54 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 20:10:05 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 굿닥 해킹 데이터 580만 건 다크웹 무료 유포 정황</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210202</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210202</guid>
+<pubDate>Sat, 12 Dec 2026 20:10:05 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[병원 예약 플랫폼 굿닥에서 탈취된 것으로 주장되는 약 580만 건 DB(64개 의료기관 예약·동의 기록, 일부 평문 주민등록번호, 관리자 정보 포함)가 12일 다크웹에 무료 공개된 정황이 포착됐습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 러시아 Turla, 메모리 내 C# 컴파일·실행 백도어 'ShadowWraith' 공개</title>
 <link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 12:54:37 +0900</pubDate>
 <category>뉴시스</category>
 <description><![CDATA[웅진씽크빅이 12일 수정 공지를 통해 AI스피킹(5,294건)·스마트올 진단평가(86건)·인사정보(직원 급여 포함) 등 서비스 전반에서 총 5,400여 건이 지난 3일 API 탈취 공격으로 유출됐다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🚨 소개팅 앱 아만다, 가입한 적 없는 비회원 이름·번호까지 유출 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210195</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210195</guid>
-<pubDate>Sat, 12 Dec 2026 12:39:36 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[소개팅 앱 아만다 운영사 링크허브가 지난달 말 해킹 추가 조사 결과 회원 주소록에 저장돼 있던 비회원의 휴대전화번호와 일부 이름까지 유출된 사실을 확인해 11일 공지를 갱신했습니다.]]></description>
 </item>
 </channel>
 </rss>
