@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 02:24:53 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 02:54:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 이브 온라인 해킹…플레이어 실명·캐릭터 연결 정보 유출</title>
+<link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</guid>
+<pubDate>Sun, 13 Dec 2026 02:54:34 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[개발사 펜리스 크리에이션즈의 내부 자격증명 탈취로 이용자 이메일·실명·생년월일·캐릭터명이 유출돼 게임 내 캐릭터와 실제 신원이 연결될 우려가 커졌습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎓 극동대 해킹 여파…교내 인터넷·정보시스템 접속 장애</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210205</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 16:54:39 +0900</pubDate>
 <category>아이뉴스24</category>
 <description><![CDATA[명품 플랫폼 머스트잇이 지난해 6월 해킹 재조사 결과 개인통관고유부호·환불계좌 등이 추가 유출되고 탈퇴·휴면 회원 등 안내 누락도 확인돼 12일 정정 공지했다.]]></description>
-</item>
-<item>
-<title>🇨🇿 🏛️ 체코 내무부, 사이버 공격 탐지로 시스템 차단…모바일 신분증·여권 창구 업무 중단</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210200</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210200</guid>
-<pubDate>Sat, 12 Dec 2026 15:39:38 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[체코 내무부가 지난 10일 사이버 공격을 탐지한 뒤 확산 방지를 위해 일부 정보시스템을 차단하면서 시민포털과 모바일 신분증(eDoklady), 지방 관공서의 여권·신분증·운전면허 창구 업무가 중단됐습니다.]]></description>
 </item>
 </channel>
 </rss>
