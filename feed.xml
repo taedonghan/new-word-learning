@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 16:54:39 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 17:09:55 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇪🇺 🏢 유럽 저비용 항공사 3곳 연쇄 해킹, 승객 57만5천명 정보 유출</title>
+<link>https://www.g-enews.com/view.php?ud=202612121644033320fda4f5ab74_1</link>
+<guid isPermaLink="false">https://www.g-enews.com/view.php?ud=202612121644033320fda4f5ab74_1</guid>
+<pubDate>Sat, 12 Dec 2026 17:09:55 +0900</pubDate>
+<category>글로벌이코노믹</category>
+<description><![CDATA[영국 결제업체 아펙스 침해로 라이언에어(50만명)·제트투(7만5천명) 승객 정보가 유출됐고, 위즈에어도 별도 계정 무단 침입이 확인돼 당국 신고와 차단에 나섰다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 머스트잇, '유출 없다'던 통관부호·환불계좌도 샜다⋯1년 반 만에 정정</title>
 <link>https://www.inews24.com/view/2036690</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 10:24:40 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[미국 의료영상기업 래드넷이 디지털헬스 자회사 딥헬스(DeepHealth) 클라우드·소프트웨어 취약점 등 최근 3건의 사이버 침해로 환자 데이터 노출 가능성과 일부 영상센터 서비스 중단을 공시했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 딜로이트, 미국 직원 급여 기록 해킹·개인정보 유출 확인</title>
-<link>https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581</link>
-<guid isPermaLink="false">https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581</guid>
-<pubDate>Sat, 12 Dec 2026 09:24:37 +0900</pubDate>
-<category>Reuters</category>
-<description><![CDATA[글로벌 회계·컨설팅사 딜로이트가 미국 법인 내부 급여 기록 시스템에 대한 무단 침해로 일부 직원 개인정보가 유출됐다고 밝혔습니다. 고객 및 고객 시스템 피해는 없으며 수사·규제 당국에 신고했습니다.]]></description>
 </item>
 </channel>
 </rss>
