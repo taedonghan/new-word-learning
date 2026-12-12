@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 09:24:37 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 10:24:40 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏥 美 의료영상기업 래드넷(RadNet), 연쇄 사이버 침해로 환자 정보 노출·서비스 차질</title>
+<link>https://www.channelnewsasia.com/business/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-services-6711516</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-services-6711516</guid>
+<pubDate>Sat, 12 Dec 2026 10:24:40 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[미국 의료영상기업 래드넷이 디지털헬스 자회사 딥헬스(DeepHealth) 클라우드·소프트웨어 취약점 등 최근 3건의 사이버 침해로 환자 데이터 노출 가능성과 일부 영상센터 서비스 중단을 공시했습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 딜로이트, 미국 직원 급여 기록 해킹·개인정보 유출 확인</title>
 <link>https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 11 Dec 2026 23:12:03 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[MS Windows HTTP.sys 취약점 'IIS2Bleed'(CVE-2026-145705, CVSS 7.5)를 노린 실제 탐색 공격이 포착됐습니다. 성공 시 web.config의 machineKey가 노출돼 원격 코드 실행으로 이어질 수 있어 12월 보안 업데이트 적용이 권고됩니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🔓 그린피스, 위탁업체 메타엠 해킹으로 후원자 15명 번호 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028889</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028889</guid>
-<pubDate>Fri, 11 Dec 2026 22:39:58 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[국제환경단체 그린피스가 과거 후원 안내 업무를 위탁했던 메타엠의 상담 시스템 해킹으로, 계약 종료 후 파기되지 않고 남아 있던 2024년 7~10월 후원자 15명의 휴대전화번호가 외부로 유출됐다고 공지했습니다.]]></description>
 </item>
 </channel>
 </rss>
