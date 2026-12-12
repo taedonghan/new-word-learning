@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 02:54:34 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 06:09:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 식약처 포털서 118명 개인정보 유출…5년 9개월 만에 확인</title>
+<link>https://www.yna.co.kr/view/AKR20261212028400017</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212028400017</guid>
+<pubDate>Sun, 13 Dec 2026 06:09:31 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[식의약 데이터포털 오픈API 연결 오류로 리베이트 연루 의료인 등 118명의 실명·주소·수수 내역이 비식별 조치 없이 민간 플랫폼에 노출된 사실이 뒤늦게 확인돼 삭제 및 통지 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 이브 온라인 해킹…플레이어 실명·캐릭터 연결 정보 유출</title>
 <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 17:09:55 +0900</pubDate>
 <category>글로벌이코노믹</category>
 <description><![CDATA[영국 결제업체 아펙스 침해로 라이언에어(50만명)·제트투(7만5천명) 승객 정보가 유출됐고, 위즈에어도 별도 계정 무단 침입이 확인돼 당국 신고와 차단에 나섰다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 머스트잇, '유출 없다'던 통관부호·환불계좌도 샜다⋯1년 반 만에 정정</title>
-<link>https://www.inews24.com/view/2036690</link>
-<guid isPermaLink="false">https://www.inews24.com/view/2036690</guid>
-<pubDate>Sat, 12 Dec 2026 16:54:39 +0900</pubDate>
-<category>아이뉴스24</category>
-<description><![CDATA[명품 플랫폼 머스트잇이 지난해 6월 해킹 재조사 결과 개인통관고유부호·환불계좌 등이 추가 유출되고 탈퇴·휴면 회원 등 안내 누락도 확인돼 12일 정정 공지했다.]]></description>
 </item>
 </channel>
 </rss>
