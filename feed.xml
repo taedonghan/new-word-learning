@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 17:09:55 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 19:39:54 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 러시아 Turla, 메모리 내 C# 컴파일·실행 백도어 'ShadowWraith' 공개</title>
+<link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</guid>
+<pubDate>Sat, 12 Dec 2026 19:39:55 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[MS가 러시아 Turla(Storm-2453)가 아시아·중동·우크라이나 정부·국방 기관을 겨냥해 사용하는 윈도우 백도어 'ShadowWraith'를 공개했습니다. C# 코드를 메모리에서 직접 컴파일해 실행합니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 NemesIIS 해킹에 ARTEX AI 악용…ASP.NET 머신키 탈취로 패치 후 재침입</title>
+<link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</guid>
+<pubDate>Sat, 12 Dec 2026 19:39:54 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[MS가 ASP.NET 취약점(CVE-2026-142748) 공격에 AI 도구 ARTEX가 악용돼 머신키·자격증명을 탐색 중이라고 밝혔습니다. 3,374대 서버가 침해됐으며 패치만으로 부족해 머신키 교체가 필수입니다.]]></description>
+</item>
 <item>
 <title>🇪🇺 🏢 유럽 저비용 항공사 3곳 연쇄 해킹, 승객 57만5천명 정보 유출</title>
 <link>https://www.g-enews.com/view.php?ud=202612121644033320fda4f5ab74_1</link>
@@ -85,22 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 12:39:36 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[소개팅 앱 아만다 운영사 링크허브가 지난달 말 해킹 추가 조사 결과 회원 주소록에 저장돼 있던 비회원의 휴대전화번호와 일부 이름까지 유출된 사실을 확인해 11일 공지를 갱신했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🚨 에어프레미아, 외부 분석업체 '믹스패널' 해킹으로 개인정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210194</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210194</guid>
-<pubDate>Sat, 12 Dec 2026 12:24:44 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[에어프레미아가 웹·앱 분석 서비스 업체 믹스패널 해킹으로 12월 7일까지 이용 고객의 이름·생년월일·이메일·전화번호·이용 행동정보 등이 유출됐을 가능성이 있다고 공지했습니다(메타엠 사고 이어 보름 만).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 의료영상기업 래드넷(RadNet), 연쇄 사이버 침해로 환자 정보 노출·서비스 차질</title>
-<link>https://www.channelnewsasia.com/business/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-services-6711516</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-services-6711516</guid>
-<pubDate>Sat, 12 Dec 2026 10:24:40 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[미국 의료영상기업 래드넷이 디지털헬스 자회사 딥헬스(DeepHealth) 클라우드·소프트웨어 취약점 등 최근 3건의 사이버 침해로 환자 데이터 노출 가능성과 일부 영상센터 서비스 중단을 공시했습니다.]]></description>
 </item>
 </channel>
 </rss>
