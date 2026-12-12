@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 23:54:38 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:54:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 행복ICT 해킹…세종로컬푸드 농가 개인정보·정산계좌 실제 유출 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210203</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210203</guid>
+<pubDate>Sun, 13 Dec 2026 01:54:31 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[당초 유출 가능성만 공지했던 세종로컬푸드·행복ICT가 농가 대표자 개인정보와 판매대금 정산계좌 정보의 실제 유출을 공식 확인했습니다.]]></description>
+</item>
 <item>
 <title>🇬🇧 🏛️ 英원자력청 '사이버 사건'으로 MS 365 차단 및 업무 차질</title>
 <link>https://www.yna.co.kr/view/AKR20261212049600085</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 15:24:47 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[지난달 시험환경 해킹으로 고객 개인정보와 예탁자산 잔액·소득·자산 구간 등이 유출된 일본 라쿠텐증권이 약 271만 건에 1인당 2,000엔(최대 약 54억 엔 특별손실)을 지급하기로 했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🚨 [후속] 풀무원(샵풀무원) 해킹 유출 규모 57만 명 확인…휴면회원 39만 명 포함</title>
-<link>https://www.yna.co.kr/view/AKR20261212033451030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212033451030</guid>
-<pubDate>Sat, 12 Dec 2026 15:09:35 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[풀무원 공식 온라인몰 '샵풀무원' 해킹 유출 대상이 회원 16만2천·선물하기 1만4천·휴면회원 39만3천 등 총 57만 명으로 확인됐으며, 아이디·암호화 비밀번호·생년월일 등 9개 항목과 공동현관 비밀번호가 포함됐습니다.]]></description>
 </item>
 </channel>
 </rss>
