@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 20:39:35 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 23:09:42 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 NHN와플랫, API 해킹으로 개인정보 10종 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028902</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028902</guid>
+<pubDate>Sat, 12 Dec 2026 23:09:42 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[지난달 24~25일 관리자 API 취약점 공격으로 이름·주소·생년월일 등 10종이 유출됐습니다. 유출 규모는 미공개이며 API 차단·신고를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 HashiCorp, HCP Terraform 해킹으로 일부 고객 피해 공식 확인</title>
 <link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 14:24:45 +0900</pubDate>
 <category>전자신문</category>
 <description><![CDATA[나이스정보통신이 지난 10일 '머니플러스' 해킹으로 가맹점 정보가 유출된 데 이어 11일 2차 유출 정황까지 포착해 금융위·금감원에 신고하고 일부 서비스 외부 접속을 차단했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🚨 풀무원, 해킹으로 고객 이름·주소·공동현관 비밀번호까지 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261212033400030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212033400030</guid>
-<pubDate>Sat, 12 Dec 2026 14:24:44 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[풀무원이 지난 9일 밤 불법 시스템 접근으로 고객 이름·전화번호·주소와 배송지 공동현관 비밀번호가 유출됐다고 12일 공지하며 비밀번호 변경과 사칭 피싱 주의를 당부했습니다.]]></description>
 </item>
 </channel>
 </rss>
