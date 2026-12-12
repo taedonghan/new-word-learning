@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 02:09:44 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 02:24:53 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎓 극동대 해킹 여파…교내 인터넷·정보시스템 접속 장애</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210205</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210205</guid>
+<pubDate>Sun, 13 Dec 2026 02:24:53 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[극동대학교가 해킹 피해에 따른 보안 점검·조치를 진행하는 과정에서 지난 10일 오후부터 교내 유·무선 인터넷과 일부 정보시스템 접속 장애가 발생했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ [단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210204</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 15:39:38 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[체코 내무부가 지난 10일 사이버 공격을 탐지한 뒤 확산 방지를 위해 일부 정보시스템을 차단하면서 시민포털과 모바일 신분증(eDoklady), 지방 관공서의 여권·신분증·운전면허 창구 업무가 중단됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛡️ KISA 긴급공지: '텔레그램 채팅방 이전' 사칭 미니 앱 계정 탈취 피싱 확산</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147961</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147961</guid>
-<pubDate>Sat, 12 Dec 2026 15:24:48 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[업무용 텔레그램 단체방에 '채팅방 이전' 안내로 가짜 미니 앱(@psychoplus_bot 등) 실행과 5자리 로그인 코드 입력을 유도해 계정을 탈취·재전파하는 공격이 기승을 부려 KISA가 2단계 인증 설정을 당부했습니다.]]></description>
 </item>
 </channel>
 </rss>
