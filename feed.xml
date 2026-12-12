@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 15:24:47 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 15:39:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇿 🏛️ 체코 내무부, 사이버 공격 탐지로 시스템 차단…모바일 신분증·여권 창구 업무 중단</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210200</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210200</guid>
+<pubDate>Sat, 12 Dec 2026 15:39:38 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[체코 내무부가 지난 10일 사이버 공격을 탐지한 뒤 확산 방지를 위해 일부 정보시스템을 차단하면서 시민포털과 모바일 신분증(eDoklady), 지방 관공서의 여권·신분증·운전면허 창구 업무가 중단됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛡️ KISA 긴급공지: '텔레그램 채팅방 이전' 사칭 미니 앱 계정 탈취 피싱 확산</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=147961</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 08:11:40 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[AI 활용 해킹으로 최소 17개 주 실업급여·연방기관 침해가 잇따르자 트럼프 대통령이 연방·주정부에 사이버보안 점검 및 노후 시스템 현대화를 지시하고 민간 정보 공유를 독려했습니다.]]></description>
-</item>
-<item>
-<title>🌐 🚨 美 대형 퇴직연금사 '프린시펄 파이낸셜' 사이버 사고로 9일째 고객 시스템 마비</title>
-<link>https://www.yna.co.kr/view/AKR20261212012500072</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212012500072</guid>
-<pubDate>Sat, 12 Dec 2026 07:39:45 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[약 828조 원 규모의 퇴직연금을 관리하는 미국 프린시펄 파이낸셜이 지난 2일 전산망 내 의심스러운 활동을 감지한 뒤 고객용 시스템을 중단해, 가입자 1,100만여 명의 401(k) 계좌 접속이 9일째 차단되고 있습니다.]]></description>
 </item>
 </channel>
 </rss>
