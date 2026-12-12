@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 15:09:35 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 15:24:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛡️ KISA 긴급공지: '텔레그램 채팅방 이전' 사칭 미니 앱 계정 탈취 피싱 확산</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147961</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147961</guid>
+<pubDate>Sat, 12 Dec 2026 15:24:48 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[업무용 텔레그램 단체방에 '채팅방 이전' 안내로 가짜 미니 앱(@psychoplus_bot 등) 실행과 5자리 로그인 코드 입력을 유도해 계정을 탈취·재전파하는 공격이 기승을 부려 KISA가 2단계 인증 설정을 당부했습니다.]]></description>
+</item>
+<item>
+<title>🇯🇵 🏦 일본 라쿠텐증권, 자산·소득정보 유출 271만 건 대상 1인당 2,000엔 보상 지급</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210199</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210199</guid>
+<pubDate>Sat, 12 Dec 2026 15:24:47 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[지난달 시험환경 해킹으로 고객 개인정보와 예탁자산 잔액·소득·자산 구간 등이 유출된 일본 라쿠텐증권이 약 271만 건에 1인당 2,000엔(최대 약 54억 엔 특별손실)을 지급하기로 했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🚨 [후속] 풀무원(샵풀무원) 해킹 유출 규모 57만 명 확인…휴면회원 39만 명 포함</title>
 <link>https://www.yna.co.kr/view/AKR20261212033451030</link>
@@ -85,22 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 07:39:45 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[약 828조 원 규모의 퇴직연금을 관리하는 미국 프린시펄 파이낸셜이 지난 2일 전산망 내 의심스러운 활동을 감지한 뒤 고객용 시스템을 중단해, 가입자 1,100만여 명의 401(k) 계좌 접속이 9일째 차단되고 있습니다.]]></description>
-</item>
-<item>
-<title>🌐 🔓 캐나다 맥마스터대, 전·현직 학생·교직원 개인정보 유출 공식 확인</title>
-<link>https://www.cktimes.net/news/59496/</link>
-<guid isPermaLink="false">https://www.cktimes.net/news/59496/</guid>
-<pubDate>Sat, 12 Dec 2026 07:09:41 +0900</pubDate>
-<category>토론토 중앙일보</category>
-<description><![CDATA[캐나다 해밀턴 맥마스터대학교(McMaster University)는 전·현직 학생과 교직원 일부의 개인정보가 비인가자에 의해 온라인에 게시된 사실을 공식 확인하고, 피해 범위 조사와 함께 민감 정보 노출 대상자에게 에퀴팩스 24개월 신용 감시를 제공하기로 했습니다.]]></description>
-</item>
-<item>
-<title>🌐 🚨 美 메릴랜드주, 실업급여 시스템 AI 사이버 공격에 50개 주 첫 '비상사태' 선포</title>
-<link>https://www.yna.co.kr/view/AKR20261212010100071</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212010100071</guid>
-<pubDate>Sat, 12 Dec 2026 06:39:48 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[미국 최소 17개 주의 실업급여 사이트가 AI 기반 사이버 공격을 받아 마비가 잇따르는 가운데, 메릴랜드주가 실업보험 시스템(BEACON) 중단에 대응해 주방위군 사이버 병력을 투입하며 미국 50개 주 가운데 처음으로 비상사태를 선포했습니다.]]></description>
 </item>
 </channel>
 </rss>
