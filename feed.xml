@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 23:09:42 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 23:54:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 🏛️ 英원자력청 '사이버 사건'으로 MS 365 차단 및 업무 차질</title>
+<link>https://www.yna.co.kr/view/AKR20261212049600085</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212049600085</guid>
+<pubDate>Sat, 12 Dec 2026 23:54:38 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[영국 핵융합 연구기관인 원자력청이 지난 9일 발생한 사이버 사건으로 전 직원의 MS 365 접속을 차단하고 대외 회의를 취소했습니다. NCSC가 조사를 지원 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 NHN와플랫, API 해킹으로 개인정보 10종 유출</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028902</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 15:09:35 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[풀무원 공식 온라인몰 '샵풀무원' 해킹 유출 대상이 회원 16만2천·선물하기 1만4천·휴면회원 39만3천 등 총 57만 명으로 확인됐으며, 아이디·암호화 비밀번호·생년월일 등 9개 항목과 공동현관 비밀번호가 포함됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 대형 PG사 나이스정보통신 해킹…'머니플러스' 가맹점 정보·2차 유출 정황</title>
-<link>https://www.etnews.com/20261212000034</link>
-<guid isPermaLink="false">https://www.etnews.com/20261212000034</guid>
-<pubDate>Sat, 12 Dec 2026 14:24:45 +0900</pubDate>
-<category>전자신문</category>
-<description><![CDATA[나이스정보통신이 지난 10일 '머니플러스' 해킹으로 가맹점 정보가 유출된 데 이어 11일 2차 유출 정황까지 포착해 금융위·금감원에 신고하고 일부 서비스 외부 접속을 차단했습니다.]]></description>
 </item>
 </channel>
 </rss>
