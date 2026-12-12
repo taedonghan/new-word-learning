@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 14:24:44 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 15:09:35 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🚨 [후속] 풀무원(샵풀무원) 해킹 유출 규모 57만 명 확인…휴면회원 39만 명 포함</title>
+<link>https://www.yna.co.kr/view/AKR20261212033451030</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212033451030</guid>
+<pubDate>Sat, 12 Dec 2026 15:09:35 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[풀무원 공식 온라인몰 '샵풀무원' 해킹 유출 대상이 회원 16만2천·선물하기 1만4천·휴면회원 39만3천 등 총 57만 명으로 확인됐으며, 아이디·암호화 비밀번호·생년월일 등 9개 항목과 공동현관 비밀번호가 포함됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 대형 PG사 나이스정보통신 해킹…'머니플러스' 가맹점 정보·2차 유출 정황</title>
 <link>https://www.etnews.com/20261212000034</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 06:39:48 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[미국 최소 17개 주의 실업급여 사이트가 AI 기반 사이버 공격을 받아 마비가 잇따르는 가운데, 메릴랜드주가 실업보험 시스템(BEACON) 중단에 대응해 주방위군 사이버 병력을 투입하며 미국 50개 주 가운데 처음으로 비상사태를 선포했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🔓 삼성전자 클라우드 업무 시스템 해킹 정황…외주 협력사 경유 수천 건 유출</title>
-<link>https://it.chosun.com/news/articleView.html?idxno=3000000003183</link>
-<guid isPermaLink="false">https://it.chosun.com/news/articleView.html?idxno=3000000003183</guid>
-<pubDate>Sat, 12 Dec 2026 04:25:05 +0900</pubDate>
-<category>IT조선</category>
-<description><![CDATA[삼성전자 클라우드 업무 시스템 관리를 맡은 국내 외주 협력사가 해킹돼 접근 권한이 탈취되면서 오피스 문서 등 업무용 파일 수천 건(수십 GB 추정)이 외부로 유출된 정황이 포착됐으며, 삼성전자 측은 정확한 경위를 파악 중입니다.]]></description>
 </item>
 </channel>
 </rss>
