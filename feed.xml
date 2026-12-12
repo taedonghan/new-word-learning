@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 10:24:40 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 12:24:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🚨 에어프레미아, 외부 분석업체 '믹스패널' 해킹으로 개인정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210194</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210194</guid>
+<pubDate>Sat, 12 Dec 2026 12:24:44 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[에어프레미아가 웹·앱 분석 서비스 업체 믹스패널 해킹으로 12월 7일까지 이용 고객의 이름·생년월일·이메일·전화번호·이용 행동정보 등이 유출됐을 가능성이 있다고 공지했습니다(메타엠 사고 이어 보름 만).]]></description>
+</item>
 <item>
 <title>🇺🇸 🏥 美 의료영상기업 래드넷(RadNet), 연쇄 사이버 침해로 환자 정보 노출·서비스 차질</title>
 <link>https://www.channelnewsasia.com/business/radnet-says-cyber-incidents-may-have-exposed-patient-data-disrupted-some-services-6711516</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 02:24:42 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[독일·미국·우크라이나·유로폴 등이 합동 작전을 통해 'Chaos' 랜섬웨어 조직의 데이터 유출 사이트를 압수하고, 이 조직이 과거 Royal·BlackSuit와 동일 그룹(전 세계 670여 곳 공격, 피해액 약 3억7천만 달러)임을 확인했습니다.]]></description>
-</item>
-<item>
-<title>🌐 🛡️ MS HTTP.sys 취약점 'IIS2Bleed'(CVE-2026-145705) 스캐닝 포착</title>
-<link>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</guid>
-<pubDate>Fri, 11 Dec 2026 23:12:03 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[MS Windows HTTP.sys 취약점 'IIS2Bleed'(CVE-2026-145705, CVSS 7.5)를 노린 실제 탐색 공격이 포착됐습니다. 성공 시 web.config의 machineKey가 노출돼 원격 코드 실행으로 이어질 수 있어 12월 보안 업데이트 적용이 권고됩니다.]]></description>
 </item>
 </channel>
 </rss>
