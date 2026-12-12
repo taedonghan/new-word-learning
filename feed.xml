@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 01:54:31 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 02:09:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ [단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210204</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210204</guid>
+<pubDate>Sun, 13 Dec 2026 02:09:44 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[10일 OS 취약점 악용 침해로 조정 신청인·대리인·피신청인 개인정보와 신분증 사본 등의 유출 우려가 제기됐습니다. 패치·KISA 신고 후 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 행복ICT 해킹…세종로컬푸드 농가 개인정보·정산계좌 실제 유출 확인</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210203</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 15:24:48 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[업무용 텔레그램 단체방에 '채팅방 이전' 안내로 가짜 미니 앱(@psychoplus_bot 등) 실행과 5자리 로그인 코드 입력을 유도해 계정을 탈취·재전파하는 공격이 기승을 부려 KISA가 2단계 인증 설정을 당부했습니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏦 일본 라쿠텐증권, 자산·소득정보 유출 271만 건 대상 1인당 2,000엔 보상 지급</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210199</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210199</guid>
-<pubDate>Sat, 12 Dec 2026 15:24:47 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[지난달 시험환경 해킹으로 고객 개인정보와 예탁자산 잔액·소득·자산 구간 등이 유출된 일본 라쿠텐증권이 약 271만 건에 1인당 2,000엔(최대 약 54억 엔 특별손실)을 지급하기로 했습니다.]]></description>
 </item>
 </channel>
 </rss>
