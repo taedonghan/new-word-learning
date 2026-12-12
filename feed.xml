@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sat, 12 Dec 2026 15:39:38 +0900</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 16:54:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 머스트잇, '유출 없다'던 통관부호·환불계좌도 샜다⋯1년 반 만에 정정</title>
+<link>https://www.inews24.com/view/2036690</link>
+<guid isPermaLink="false">https://www.inews24.com/view/2036690</guid>
+<pubDate>Sat, 12 Dec 2026 16:54:39 +0900</pubDate>
+<category>아이뉴스24</category>
+<description><![CDATA[명품 플랫폼 머스트잇이 지난해 6월 해킹 재조사 결과 개인통관고유부호·환불계좌 등이 추가 유출되고 탈퇴·휴면 회원 등 안내 누락도 확인돼 12일 정정 공지했다.]]></description>
+</item>
 <item>
 <title>🇨🇿 🏛️ 체코 내무부, 사이버 공격 탐지로 시스템 차단…모바일 신분증·여권 창구 업무 중단</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210200</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 09:24:37 +0900</pubDate>
 <category>Reuters</category>
 <description><![CDATA[글로벌 회계·컨설팅사 딜로이트가 미국 법인 내부 급여 기록 시스템에 대한 무단 침해로 일부 직원 개인정보가 유출됐다고 밝혔습니다. 고객 및 고객 시스템 피해는 없으며 수사·규제 당국에 신고했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ 트럼프, 연방·주정부에 AI 해킹 대응 보안 점검 지시</title>
-<link>https://www.yna.co.kr/view/AKR20261212015900071</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212015900071</guid>
-<pubDate>Sat, 12 Dec 2026 08:11:40 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[AI 활용 해킹으로 최소 17개 주 실업급여·연방기관 침해가 잇따르자 트럼프 대통령이 연방·주정부에 사이버보안 점검 및 노후 시스템 현대화를 지시하고 민간 정보 공유를 독려했습니다.]]></description>
 </item>
 </channel>
 </rss>
