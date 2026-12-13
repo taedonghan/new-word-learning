@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 21:39:39 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 22:24:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🔓 싱가포르 Sgcarmart·MyCarForum 회원 DB 해킹</title>
+<link>https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281</guid>
+<pubDate>Sun, 13 Dec 2026 22:24:44 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[싱가포르 온라인 자동차 플랫폼 Sgcarmart와 MyCarForum의 회원 DB가 침해돼 이름·연락처·주소·차량 등록번호 등이 유출됐으며, 전 회원 비밀번호가 초기화됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🔓 나이스정보통신, 가맹점·임직원 정보 4만5,980건 유출 확인</title>
 <link>https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 02:09:44 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[10일 OS 취약점 악용 침해로 조정 신청인·대리인·피신청인 개인정보와 신분증 사본 등의 유출 우려가 제기됐습니다. 패치·KISA 신고 후 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 행복ICT 해킹…세종로컬푸드 농가 개인정보·정산계좌 실제 유출 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210203</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210203</guid>
-<pubDate>Sun, 13 Dec 2026 01:54:31 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[당초 유출 가능성만 공지했던 세종로컬푸드·행복ICT가 농가 대표자 개인정보와 판매대금 정산계좌 정보의 실제 유출을 공식 확인했습니다.]]></description>
 </item>
 </channel>
 </rss>
