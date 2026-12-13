@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 16:09:32 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 21:39:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🔓 나이스정보통신, 가맹점·임직원 정보 4만5,980건 유출 확인</title>
+<link>https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282</link>
+<guid isPermaLink="false">https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282</guid>
+<pubDate>Sun, 13 Dec 2026 21:39:38 +0900</pubDate>
+<category>디지털투데이</category>
+<description><![CDATA[나이스정보통신이 머니플러스와 단말기 출고관리 시스템(SAP ERP) 비정상 접근으로 가맹점·임직원 개인정보 4만5,980건이 유출됐으며, 1년간 무료 피싱·해킹 보상보험 가입을 지원한다고 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🇨🇳 🦠 중국 연계 StormBamboo, 네팔·티베트 홍수 사칭 해킹 캠페인</title>
 <link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 01:54:31 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[당초 유출 가능성만 공지했던 세종로컬푸드·행복ICT가 농가 대표자 개인정보와 판매대금 정산계좌 정보의 실제 유출을 공식 확인했습니다.]]></description>
-</item>
-<item>
-<title>🇬🇧 🏛️ 英원자력청 '사이버 사건'으로 MS 365 차단 및 업무 차질</title>
-<link>https://www.yna.co.kr/view/AKR20261212049600085</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212049600085</guid>
-<pubDate>Sat, 12 Dec 2026 23:54:38 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[영국 핵융합 연구기관인 원자력청이 지난 9일 발생한 사이버 사건으로 전 직원의 MS 365 접속을 차단하고 대외 회의를 취소했습니다. NCSC가 조사를 지원 중입니다.]]></description>
 </item>
 </channel>
 </rss>
