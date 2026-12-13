@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 04:40:07 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 06:25:04 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 AI 해킹 도구 ‘아르텍스’ 국내 서버 344대 탐지</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210216</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210216</guid>
+<pubDate>Mon, 14 Dec 2026 06:25:04 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[스텔스몰 추적 결과 AI 자율 침투 도구 아르텍스(ARTEX) 서버가 한국 344대(48시간 내 136대) 포함 전 세계 2,500대 탐지됐으며, 금융·정부 침해 흔적도 확인돼 8787번 포트 점검이 권고됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 LG CNS, 전·현직 임직원·협력사 직원 정보 유출 가능성</title>
 <link>https://www.donga.com/news/Economy/article/all/20261214/135192415/2</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 10:25:55 +0900</pubDate>
 <category>뉴스핌</category>
 <description><![CDATA[NHN페이코 가맹점 36만 명 정보 유출 여파로 카페24가 페이코 신규 신청을 일시 중단했습니다. 기존 쇼핑몰 결제는 정상 운영되며 사칭 스미싱 주의를 당부했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 식약처 포털서 118명 개인정보 유출…5년 9개월 만에 확인</title>
-<link>https://www.yna.co.kr/view/AKR20261212028400017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261212028400017</guid>
-<pubDate>Sun, 13 Dec 2026 06:09:31 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[식의약 데이터포털 오픈API 연결 오류로 리베이트 연루 의료인 등 118명의 실명·주소·수수 내역이 비식별 조치 없이 민간 플랫폼에 노출된 사실이 뒤늦게 확인돼 삭제 및 통지 중입니다.]]></description>
 </item>
 </channel>
 </rss>
