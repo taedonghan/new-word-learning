@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 10:25:55 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 11:54:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 이반티 ITSM 치명적 결함 노린 원격코드실행 탐색 공격 포착</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147898</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147898</guid>
+<pubDate>Sun, 13 Dec 2026 11:54:49 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[이반티 ITSM 12월 보안 업데이트 직후 허니팟에서 파워셸 실행 및 외부 신호 전송을 시도하는 원격코드실행 탐색 공격이 포착돼 최신 패치와 서버 점검이 권고됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 보이저엑스 '온글잎' 개인정보 추가 유출 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210211</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210211</guid>
+<pubDate>Sun, 13 Dec 2026 11:54:48 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[보이저엑스가 온글잎 해킹 추가 공지를 통해 2023년 갤럭시 행사·와디즈 펀딩 이용자까지 이름·연락처·현금영수증 발급정보가 유출됐음을 확인하고 DB 외부 접근을 차단했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 카페24, NHN페이코 해킹 여파로 간편결제 신규 신청 중단</title>
 <link>https://www.newspim.com/news/view/20261213000012</link>
@@ -85,22 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 20:10:05 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[병원 예약 플랫폼 굿닥에서 탈취된 것으로 주장되는 약 580만 건 DB(64개 의료기관 예약·동의 기록, 일부 평문 주민등록번호, 관리자 정보 포함)가 12일 다크웹에 무료 공개된 정황이 포착됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 러시아 Turla, 메모리 내 C# 컴파일·실행 백도어 'ShadowWraith' 공개</title>
-<link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</guid>
-<pubDate>Sat, 12 Dec 2026 19:39:55 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[MS가 러시아 Turla(Storm-2453)가 아시아·중동·우크라이나 정부·국방 기관을 겨냥해 사용하는 윈도우 백도어 'ShadowWraith'를 공개했습니다. C# 코드를 메모리에서 직접 컴파일해 실행합니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 NemesIIS 해킹에 ARTEX AI 악용…ASP.NET 머신키 탈취로 패치 후 재침입</title>
-<link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</guid>
-<pubDate>Sat, 12 Dec 2026 19:39:54 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[MS가 ASP.NET 취약점(CVE-2026-142748) 공격에 AI 도구 ARTEX가 악용돼 머신키·자격증명을 탐색 중이라고 밝혔습니다. 3,374대 서버가 침해됐으며 패치만으로 부족해 머신키 교체가 필수입니다.]]></description>
 </item>
 </channel>
 </rss>
