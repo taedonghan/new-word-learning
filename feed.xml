@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 15:24:37 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 16:09:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇳 🦠 중국 연계 StormBamboo, 네팔·티베트 홍수 사칭 해킹 캠페인</title>
+<link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</guid>
+<pubDate>Sun, 13 Dec 2026 16:09:32 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[중국 연계 해킹그룹 StormBamboo가 네팔 주정부 탈취 메일과 인도 기관 웹사이트를 악용해 홍수 피해 확인을 미끼로 200여 개 기관에 Sliver 악성코드를 유포한 정황이 포착됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏦 美 텍사스 은행, 직원 사칭 해킹으로 고객정보 유출·금전 협박</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=147899</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 23:54:38 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[영국 핵융합 연구기관인 원자력청이 지난 9일 발생한 사이버 사건으로 전 직원의 MS 365 접속을 차단하고 대외 회의를 취소했습니다. NCSC가 조사를 지원 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 NHN와플랫, API 해킹으로 개인정보 10종 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028902</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028902</guid>
-<pubDate>Sat, 12 Dec 2026 23:09:42 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[지난달 24~25일 관리자 API 취약점 공격으로 이름·주소·생년월일 등 10종이 유출됐습니다. 유출 규모는 미공개이며 API 차단·신고를 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
