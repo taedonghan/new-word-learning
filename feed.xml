@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 06:09:31 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 10:25:55 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 카페24, NHN페이코 해킹 여파로 간편결제 신규 신청 중단</title>
+<link>https://www.newspim.com/news/view/20261213000012</link>
+<guid isPermaLink="false">https://www.newspim.com/news/view/20261213000012</guid>
+<pubDate>Sun, 13 Dec 2026 10:25:55 +0900</pubDate>
+<category>뉴스핌</category>
+<description><![CDATA[NHN페이코 가맹점 36만 명 정보 유출 여파로 카페24가 페이코 신규 신청을 일시 중단했습니다. 기존 쇼핑몰 결제는 정상 운영되며 사칭 스미싱 주의를 당부했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 식약처 포털서 118명 개인정보 유출…5년 9개월 만에 확인</title>
 <link>https://www.yna.co.kr/view/AKR20261212028400017</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 19:39:54 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[MS가 ASP.NET 취약점(CVE-2026-142748) 공격에 AI 도구 ARTEX가 악용돼 머신키·자격증명을 탐색 중이라고 밝혔습니다. 3,374대 서버가 침해됐으며 패치만으로 부족해 머신키 교체가 필수입니다.]]></description>
-</item>
-<item>
-<title>🇪🇺 🏢 유럽 저비용 항공사 3곳 연쇄 해킹, 승객 57만5천명 정보 유출</title>
-<link>https://www.g-enews.com/view.php?ud=202612121644033320fda4f5ab74_1</link>
-<guid isPermaLink="false">https://www.g-enews.com/view.php?ud=202612121644033320fda4f5ab74_1</guid>
-<pubDate>Sat, 12 Dec 2026 17:09:55 +0900</pubDate>
-<category>글로벌이코노믹</category>
-<description><![CDATA[영국 결제업체 아펙스 침해로 라이언에어(50만명)·제트투(7만5천명) 승객 정보가 유출됐고, 위즈에어도 별도 계정 무단 침입이 확인돼 당국 신고와 차단에 나섰다.]]></description>
 </item>
 </channel>
 </rss>
