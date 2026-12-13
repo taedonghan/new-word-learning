@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 23:10:03 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:24:59 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🔓 NHN클라우드 해킹 여파 확산…기아샵 90만명·티딜도 정보 유출</title>
+<link>https://byline.network/?p=9004111222631771</link>
+<guid isPermaLink="false">https://byline.network/?p=9004111222631771</guid>
+<pubDate>Mon, 14 Dec 2026 00:24:59 +0900</pubDate>
+<category>바이라인네트워크</category>
+<description><![CDATA[NHN클라우드 침해 여파로 페이코에 이어 기아 공식 쇼핑몰 '기아샵' 약 90만 명의 차량·회원정보와 SKT '티딜' 이용자 정보가 유출됐으며, 일본 NHN테코러스 침해로 사이게임즈도 인프라 이전에 나섰습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🚨 MS 'NemesIIS' 악용 한국 제약기업 5.5GB 기밀자료 유출 정황</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210215</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 02:54:34 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[개발사 펜리스 크리에이션즈의 내부 자격증명 탈취로 이용자 이메일·실명·생년월일·캐릭터명이 유출돼 게임 내 캐릭터와 실제 신원이 연결될 우려가 커졌습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 극동대 해킹 여파…교내 인터넷·정보시스템 접속 장애</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210205</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210205</guid>
-<pubDate>Sun, 13 Dec 2026 02:24:53 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[극동대학교가 해킹 피해에 따른 보안 점검·조치를 진행하는 과정에서 지난 10일 오후부터 교내 유·무선 인터넷과 일부 정보시스템 접속 장애가 발생했습니다.]]></description>
 </item>
 </channel>
 </rss>
