@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 12:11:44 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 15:24:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏦 美 텍사스 은행, 직원 사칭 해킹으로 고객정보 유출·금전 협박</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147899</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147899</guid>
+<pubDate>Sun, 13 Dec 2026 15:24:37 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[미국 인터내셔널뱅크오브커머스가 직원 사칭 사회공학 공격으로 외부 클라우드 계정의 고객 계좌·사회보장번호 등이 유출되고 금전 협박까지 받았다고 SEC에 공시했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛡️ 금감원, 택배비·범칙금 사칭 해외 부정결제 스미싱 경보 발령</title>
 <link>https://www.yna.co.kr/view/AKR20261212039900002</link>
@@ -93,14 +101,6 @@
 <pubDate>Sat, 12 Dec 2026 23:09:42 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[지난달 24~25일 관리자 API 취약점 공격으로 이름·주소·생년월일 등 10종이 유출됐습니다. 유출 규모는 미공개이며 API 차단·신고를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 HashiCorp, HCP Terraform 해킹으로 일부 고객 피해 공식 확인</title>
-<link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</guid>
-<pubDate>Sat, 12 Dec 2026 20:39:35 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[HashiCorp가 수요일부터 전면 중단된 호스팅 서비스 'HCP Terraform' 침해 사고로 일부 고객이 영향을 받았다고 확인해 개별 통지했습니다. 온프레미스 제품은 무관하며 복구 시점은 미정입니다.]]></description>
 </item>
 </channel>
 </rss>
