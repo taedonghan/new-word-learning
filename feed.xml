@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:24:59 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 04:40:07 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 LG CNS, 전·현직 임직원·협력사 직원 정보 유출 가능성</title>
+<link>https://www.donga.com/news/Economy/article/all/20261214/135192415/2</link>
+<guid isPermaLink="false">https://www.donga.com/news/Economy/article/all/20261214/135192415/2</guid>
+<pubDate>Mon, 14 Dec 2026 04:40:07 +0900</pubDate>
+<category>동아일보</category>
+<description><![CDATA[최근 발생한 클라우드PC 관리 서버 침해사고 조사 과정에서 외부 비인가 접근 정황이 확인돼 일부 임직원과 협력사 직원의 사번·이름·VM 정보 유출 가능성이 포착됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🔓 NHN클라우드 해킹 여파 확산…기아샵 90만명·티딜도 정보 유출</title>
 <link>https://byline.network/?p=9004111222631771</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 06:09:31 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[식의약 데이터포털 오픈API 연결 오류로 리베이트 연루 의료인 등 118명의 실명·주소·수수 내역이 비식별 조치 없이 민간 플랫폼에 노출된 사실이 뒤늦게 확인돼 삭제 및 통지 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 이브 온라인 해킹…플레이어 실명·캐릭터 연결 정보 유출</title>
-<link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</guid>
-<pubDate>Sun, 13 Dec 2026 02:54:34 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[개발사 펜리스 크리에이션즈의 내부 자격증명 탈취로 이용자 이메일·실명·생년월일·캐릭터명이 유출돼 게임 내 캐릭터와 실제 신원이 연결될 우려가 커졌습니다.]]></description>
 </item>
 </channel>
 </rss>
