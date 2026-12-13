@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Sun, 13 Dec 2026 22:24:44 +0900</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 23:10:03 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🚨 MS 'NemesIIS' 악용 한국 제약기업 5.5GB 기밀자료 유출 정황</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210215</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210215</guid>
+<pubDate>Sun, 13 Dec 2026 23:10:03 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[MS 'NemesIIS' 취약점 공격이 전 세계 3,395대 서버로 번지며 랜섬웨어 배포가 확인된 가운데, 국내 한 제약기업도 내부 서버 6대가 뚫려 인허가 자료 등 기밀문서 약 5.5GB가 탈취된 정황이 포착됐습니다.]]></description>
+</item>
 <item>
 <title>🇸🇬 🔓 싱가포르 Sgcarmart·MyCarForum 회원 DB 해킹</title>
 <link>https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 02:24:53 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[극동대학교가 해킹 피해에 따른 보안 점검·조치를 진행하는 과정에서 지난 10일 오후부터 교내 유·무선 인터넷과 일부 정보시스템 접속 장애가 발생했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ [단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210204</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210204</guid>
-<pubDate>Sun, 13 Dec 2026 02:09:44 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[10일 OS 취약점 악용 침해로 조정 신청인·대리인·피신청인 개인정보와 신분증 사본 등의 유출 우려가 제기됐습니다. 패치·KISA 신고 후 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
