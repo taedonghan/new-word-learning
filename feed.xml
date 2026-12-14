@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 11:44:41 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:24:50 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇺 🛒 호주 최대 철물점 버닝스, 온라인몰 고객정보 추가 유출</title>
+<link>https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101</guid>
+<pubDate>Mon, 14 Dec 2026 12:24:50 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[호주·뉴질랜드 전자상거래 플랫폼 비인가 접근으로 이름·주소·연락처·주문정보가 노출(카드·비번 제외)돼 피해 규모를 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 [더존비즈온 사태] 12월 14일 현황…대성건설·한국나가세·대우에스티 유출 의심</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=147979</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 21:39:38 +0900</pubDate>
 <category>디지털투데이</category>
 <description><![CDATA[나이스정보통신이 머니플러스와 단말기 출고관리 시스템(SAP ERP) 비정상 접근으로 가맹점·임직원 개인정보 4만5,980건이 유출됐으며, 1년간 무료 피싱·해킹 보상보험 가입을 지원한다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🇨🇳 🦠 중국 연계 StormBamboo, 네팔·티베트 홍수 사칭 해킹 캠페인</title>
-<link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</guid>
-<pubDate>Sun, 13 Dec 2026 16:09:32 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[중국 연계 해킹그룹 StormBamboo가 네팔 주정부 탈취 메일과 인도 기관 웹사이트를 악용해 홍수 피해 확인을 미끼로 200여 개 기관에 Sliver 악성코드를 유포한 정황이 포착됐습니다.]]></description>
 </item>
 </channel>
 </rss>
