@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 15:12:50 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 15:59:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 카디프생명, GA 협력사 해킹으로 고객 개인정보 유출</title>
+<link>https://www.asiae.co.kr/article/2026121415522307080</link>
+<guid isPermaLink="false">https://www.asiae.co.kr/article/2026121415522307080</guid>
+<pubDate>Mon, 14 Dec 2026 15:59:17 +0900</pubDate>
+<category>아시아경제</category>
+<description><![CDATA[BNP파리바카디프생명이 판매제휴 GA 글로벌금융판매 시스템 침해사고로 자사 보험계약 관련 일부 고객 개인정보가 유출됐다고 공지하고 유출 범위를 확인 중입니다.]]></description>
+</item>
 <item>
 <title>🇦🇺 🏥 호주 모나시 IVF, 탈취 환자 정보 온라인 공개</title>
 <link>https://www.mdtoday.co.kr/news/articleView.html?idxno=631385</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 04:40:07 +0900</pubDate>
 <category>동아일보</category>
 <description><![CDATA[최근 발생한 클라우드PC 관리 서버 침해사고 조사 과정에서 외부 비인가 접근 정황이 확인돼 일부 임직원과 협력사 직원의 사번·이름·VM 정보 유출 가능성이 포착됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🔓 NHN클라우드 해킹 여파 확산…기아샵 90만명·티딜도 정보 유출</title>
-<link>https://byline.network/?p=9004111222631771</link>
-<guid isPermaLink="false">https://byline.network/?p=9004111222631771</guid>
-<pubDate>Mon, 14 Dec 2026 00:24:59 +0900</pubDate>
-<category>바이라인네트워크</category>
-<description><![CDATA[NHN클라우드 침해 여파로 페이코에 이어 기아 공식 쇼핑몰 '기아샵' 약 90만 명의 차량·회원정보와 SKT '티딜' 이용자 정보가 유출됐으며, 일본 NHN테코러스 침해로 사이게임즈도 인프라 이전에 나섰습니다.]]></description>
 </item>
 </channel>
 </rss>
