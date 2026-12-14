@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 20:25:10 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 20:39:51 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 이메일 클라이언트 Mailbird 공식 윈도우 설치파일서 악성코드 발견</title>
+<link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</guid>
+<pubDate>Mon, 14 Dec 2026 20:39:51 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[Mailbird Next 윈도우 64비트 4.38.2 공식 설치파일과 앱 내 업데이트에서 악성코드가 발견됐습니다. 4.39.1 이상으로 즉시 업데이트가 필요합니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ 美 NASA·에너지부·특허청 등 정부기관 약 80곳 AI 해킹 피해</title>
 <link>https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 15:12:50 +0900</pubDate>
 <category>메디컬투데이</category>
 <description><![CDATA[이달 초 해킹당한 호주 난임업체 모나시 IVF의 환자 건강·금융 정보가 법원 금지명령에도 온라인에 게시돼 2차 피해가 우려됩니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 부산시설공단 유출 수사…피해 우려 2만6천 명 확대</title>
-<link>https://www.sisajournal.com/news/articleView.html?idxno=397430</link>
-<guid isPermaLink="false">https://www.sisajournal.com/news/articleView.html?idxno=397430</guid>
-<pubDate>Mon, 14 Dec 2026 14:25:38 +0900</pubDate>
-<category>시사저널</category>
-<description><![CDATA[부산시설공단 공영주차장 시스템 악성코드 유출 피해 우려가 당초 2만2천 명에서 4천 명 늘어 경찰이 수사에 착수했습니다.]]></description>
 </item>
 </channel>
 </rss>
