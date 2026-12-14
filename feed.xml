@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 23:28:00 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 00:25:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 🏦 英 투자 플랫폼 AJ Bell 고객 데이터 유출</title>
+<link>https://www.channelnewsasia.com/business/uks-aj-bell-hit-customer-data-breach-6715191</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/uks-aj-bell-hit-customer-data-breach-6715191</guid>
+<pubDate>Tue, 15 Dec 2026 00:25:48 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[영국 투자 플랫폼 AJ Bell에서 비인가 접근으로 소수 고객 정보가 유출됐으며, 고객 자산 피해는 없고 당국 신고 후 안내 중이다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏦 美 연금보험사 아테네(Athene) 해킹으로 대규모 개인정보 유출</title>
 <link>https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 18:55:14 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[엠로의 구매포털 '엠로클라우드'에 외부 비인가 접근이 발생해 공급사 정보와 SMS 내역이 유출된 정황이 확인됐습니다. 닷새간 서비스가 중단됐으며 KISA가 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Mitel, 실제 악용 중인 MiCollab 취약점 대응 스크립트 개정 배포</title>
-<link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</guid>
-<pubDate>Mon, 14 Dec 2026 17:41:42 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[Mitel이 실제 공격에 악용 중인 MiCollab 및 MiVB SVI 치명적 취약점 5종에 대해 보안 패치 전 노출을 줄이기 위한 개정 하드닝 스크립트를 배포했습니다.]]></description>
 </item>
 </channel>
 </rss>
