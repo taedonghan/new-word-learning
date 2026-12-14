@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 09:40:52 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 10:54:56 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 서울시 통합건강증진사업지원단 해킹, 회원 2,832명 개인정보 유출</title>
+<link>https://www.globale.co.kr/news/articleView.html?idxno=42235</link>
+<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42235</guid>
+<pubDate>Mon, 14 Dec 2026 10:54:56 +0900</pubDate>
+<category>글로벌E</category>
+<description><![CDATA[관리자 계정 탈취·서버 침입으로 탈퇴 회원 포함 2,832명의 이름·생년월일·연락처·암호화 비밀번호가 유출돼 전 회원 비밀번호를 초기화했습니다.]]></description>
+</item>
 <item>
 <title>🇯🇵 🏛️ 일본 국민민주당 접수 양식 해킹…최대 924명 유출</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=147897</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 12:11:44 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[금융감독원이 택배 재배송비·교통 범칙금 납부 링크로 가짜 결제창에 카드정보나 앱카드 PIN을 입력하게 해 해외 고액 결제를 빼가는 스미싱이 잇따르자 소비자 경보 '주의'를 발령했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 이반티 ITSM 치명적 결함 노린 원격코드실행 탐색 공격 포착</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147898</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147898</guid>
-<pubDate>Sun, 13 Dec 2026 11:54:49 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[이반티 ITSM 12월 보안 업데이트 직후 허니팟에서 파워셸 실행 및 외부 신호 전송을 시도하는 원격코드실행 탐색 공격이 포착돼 최신 패치와 서버 점검이 권고됐습니다.]]></description>
 </item>
 </channel>
 </rss>
