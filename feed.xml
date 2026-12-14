@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 22:55:15 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 23:09:58 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 MS 365 'SoftSeal' 결함으로 100여 개 브랜드 사칭 피싱 약 1,000만 건 발송</title>
+<link>https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</guid>
+<pubDate>Mon, 14 Dec 2026 23:09:59 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[SPF·DMARC·ARC 인증을 우회해 101개 기업을 사칭한 피싱 메일이 수신함에 직행했으며, MS는 12월 긴급 패치와 차단 규칙을 적용했다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 日 스노우피크 해킹, 韓 회원 데이터 유출 우려</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029004</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029004</guid>
+<pubDate>Mon, 14 Dec 2026 23:09:58 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[일본 본사 멤버십 시스템 비정상 API 호출 7,313건으로 한국 회원의 등급·포인트·거래정보 유출 가능성이 확인돼 개보위 신고 및 차단 조치가 진행됐다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 美 보안업체 Kryptos Logic, Predator 스파이웨어 제로데이 공급 확인</title>
 <link>https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 17:41:41 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[Vite 치명적 취약점(CVE-2026-140097)이 악용돼 개발 서버 백도어가 Claude Code·OpenAI Codex·Gemini CLI 등 AI 코딩 도구 토큰과 클라우드 시크릿을 탈취하고 있습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 한마음청소년수련원 개인정보 유출…효성에프엠에스 해킹 여파</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028996</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028996</guid>
-<pubDate>Mon, 14 Dec 2026 17:25:07 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[기부금 관리업체 효성에프엠에스·페이소프트 해킹으로 후원자 정보가 유출돼 수련원이 사과문을 올렸으나, 구체적 유출 항목과 피해 규모는 공개되지 않았습니다.]]></description>
-</item>
-<item>
-<title>🇦🇺 🛒 호주 울워스 해킹 여파, 엿새간 매출 1,560억 원 손실</title>
-<link>https://www.etnews.com/20261214000352</link>
-<guid isPermaLink="false">https://www.etnews.com/20261214000352</guid>
-<pubDate>Mon, 14 Dec 2026 17:12:39 +0900</pubDate>
-<category>전자신문</category>
-<description><![CDATA[1,400만 명 유출과 2차 침입으로 온라인몰·물류가 마비돼 6일간 약 1억8,000만 호주달러 매출이 줄었고, 일부 지역 식료품 공급도 차질을 빚고 있습니다.]]></description>
 </item>
 </channel>
 </rss>
