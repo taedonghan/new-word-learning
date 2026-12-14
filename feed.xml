@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 15:59:17 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 16:39:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏥 한미사이언스 고객 개인정보 유출</title>
+<link>https://biz.chosun.com/science-chosun/science/2026/12/14/MJSGMODDGEYTCNBQME4DSMZYME/</link>
+<guid isPermaLink="false">https://biz.chosun.com/science-chosun/science/2026/12/14/MJSGMODDGEYTCNBQME4DSMZYME/</guid>
+<pubDate>Mon, 14 Dec 2026 16:39:47 +0900</pubDate>
+<category>조선비즈</category>
+<description><![CDATA[한미사이언스에 외부인이 비정상 접근해 이름·연락처와 의사면허번호, 일부 주민번호·계좌번호 등 고객 정보가 유출돼 IP 차단과 관계기관 신고 후 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 카디프생명, GA 협력사 해킹으로 고객 개인정보 유출</title>
 <link>https://www.asiae.co.kr/article/2026121415522307080</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 06:25:04 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[스텔스몰 추적 결과 AI 자율 침투 도구 아르텍스(ARTEX) 서버가 한국 344대(48시간 내 136대) 포함 전 세계 2,500대 탐지됐으며, 금융·정부 침해 흔적도 확인돼 8787번 포트 점검이 권고됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 LG CNS, 전·현직 임직원·협력사 직원 정보 유출 가능성</title>
-<link>https://www.donga.com/news/Economy/article/all/20261214/135192415/2</link>
-<guid isPermaLink="false">https://www.donga.com/news/Economy/article/all/20261214/135192415/2</guid>
-<pubDate>Mon, 14 Dec 2026 04:40:07 +0900</pubDate>
-<category>동아일보</category>
-<description><![CDATA[최근 발생한 클라우드PC 관리 서버 침해사고 조사 과정에서 외부 비인가 접근 정황이 확인돼 일부 임직원과 협력사 직원의 사번·이름·VM 정보 유출 가능성이 포착됐습니다.]]></description>
 </item>
 </channel>
 </rss>
