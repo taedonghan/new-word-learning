@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 12:24:50 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:54:53 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 다올투자증권 해킹 시도로 홈페이지 서비스 잠정 중단</title>
+<link>https://www.newsis.com/view/NISX20261214_0003907692</link>
+<guid isPermaLink="false">https://www.newsis.com/view/NISX20261214_0003907692</guid>
+<pubDate>Mon, 14 Dec 2026 12:54:53 +0900</pubDate>
+<category>뉴시스</category>
+<description><![CDATA[해킹 시도를 확인해 13일부터 홈페이지·인증 서비스와 해외 IP 전 매체 접속을 중단했습니다. 고객정보 유출은 없으며 HTS·MTS 거래는 가능합니다.]]></description>
+</item>
 <item>
 <title>🇦🇺 🛒 호주 최대 철물점 버닝스, 온라인몰 고객정보 추가 유출</title>
 <link>https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 22:24:44 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[싱가포르 온라인 자동차 플랫폼 Sgcarmart와 MyCarForum의 회원 DB가 침해돼 이름·연락처·주소·차량 등록번호 등이 유출됐으며, 전 회원 비밀번호가 초기화됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🔓 나이스정보통신, 가맹점·임직원 정보 4만5,980건 유출 확인</title>
-<link>https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282</link>
-<guid isPermaLink="false">https://www.digitaltoday.co.kr/news/articleView.html?idxno=722282</guid>
-<pubDate>Sun, 13 Dec 2026 21:39:38 +0900</pubDate>
-<category>디지털투데이</category>
-<description><![CDATA[나이스정보통신이 머니플러스와 단말기 출고관리 시스템(SAP ERP) 비정상 접근으로 가맹점·임직원 개인정보 4만5,980건이 유출됐으며, 1년간 무료 피싱·해킹 보상보험 가입을 지원한다고 밝혔습니다.]]></description>
 </item>
 </channel>
 </rss>
