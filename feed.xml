@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 05:24:55 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 07:09:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 워드프레스 'Popup Maker' 공급망 해킹으로 30만 사이트 백도어 노출</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</guid>
+<pubDate>Tue, 15 Dec 2026 07:09:45 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[공식 알림 피드가 변조돼 관리자 접속 시 가짜 플러그인과 숨겨진 관리자 계정이 설치됐으며, 1.25.0 업데이트와 백도어 점검이 권고됐다.]]></description>
+</item>
 <item>
 <title>🌐 💳 트레저 물류 파트너사 침해로 고객 11만4천여 명 정보 추가 유출</title>
 <link>https://www.tokenpost.kr/news/breaking/454924</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 20:25:10 +0900</pubDate>
 <category>CNA (Reuters)</category>
 <description><![CDATA[MS IIS 취약점을 악용한 AI 해킹으로 미 NASA·에너지부·특허청 등 정부기관 약 80곳이 침해됐으며, NASA는 인증정보·메일 탈취 정황이 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 법무부 전자여행허가 해킹…외국인 1만2천 명 정보 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261214170600004</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261214170600004</guid>
-<pubDate>Mon, 14 Dec 2026 20:12:37 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[법무부 K-ETA 홈페이지가 취약점 공격을 받아 외국인 약 1만2천 명의 신청 정보가 유출됐으며, 비자포털·하이코리아에서도 같은 공격이 확인돼 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
