@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 23:09:58 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 23:28:00 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏦 美 연금보험사 아테네(Athene) 해킹으로 대규모 개인정보 유출</title>
+<link>https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366</guid>
+<pubDate>Mon, 14 Dec 2026 23:28:00 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[아폴로 산하 미국 대형 연금보험사 아테네가 이달 초 비인가 접근으로 상당수 개인정보가 유출됐다고 공시했으며, 일부 시스템 차단과 검증 강화를 진행 중이다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 MS 365 'SoftSeal' 결함으로 100여 개 브랜드 사칭 피싱 약 1,000만 건 발송</title>
 <link>https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 17:41:42 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[Mitel이 실제 공격에 악용 중인 MiCollab 및 MiVB SVI 치명적 취약점 5종에 대해 보안 패치 전 노출을 줄이기 위한 개정 하드닝 스크립트를 배포했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Vite 취약점 악용…Claude·Codex 노린 백도어 유포</title>
-<link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
-<pubDate>Mon, 14 Dec 2026 17:41:41 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[Vite 치명적 취약점(CVE-2026-140097)이 악용돼 개발 서버 백도어가 Claude Code·OpenAI Codex·Gemini CLI 등 AI 코딩 도구 토큰과 클라우드 시크릿을 탈취하고 있습니다.]]></description>
 </item>
 </channel>
 </rss>
