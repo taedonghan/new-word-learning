@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 17:25:07 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 17:41:41 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Mitel, 실제 악용 중인 MiCollab 취약점 대응 스크립트 개정 배포</title>
+<link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</guid>
+<pubDate>Mon, 14 Dec 2026 17:41:42 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[Mitel이 실제 공격에 악용 중인 MiCollab 및 MiVB SVI 치명적 취약점 5종에 대해 보안 패치 전 노출을 줄이기 위한 개정 하드닝 스크립트를 배포했습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 Vite 취약점 악용…Claude·Codex 노린 백도어 유포</title>
+<link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</guid>
+<pubDate>Mon, 14 Dec 2026 17:41:41 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[Vite 치명적 취약점(CVE-2026-140097)이 악용돼 개발 서버 백도어가 Claude Code·OpenAI Codex·Gemini CLI 등 AI 코딩 도구 토큰과 클라우드 시크릿을 탈취하고 있습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 한마음청소년수련원 개인정보 유출…효성에프엠에스 해킹 여파</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028996</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 11:24:50 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[본죽·본도시락 등을 운영하는 본그룹이 12일 밤 랜섬웨어 공격을 받아 일부 매장 키오스크·POS와 자체 앱 '본오더' 주문이 중단됐다. 관련 서버를 차단하고 관계기관에 신고해 긴급 복구 중이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 서울시 통합건강증진사업지원단 해킹, 회원 2,832명 개인정보 유출</title>
-<link>https://www.globale.co.kr/news/articleView.html?idxno=42235</link>
-<guid isPermaLink="false">https://www.globale.co.kr/news/articleView.html?idxno=42235</guid>
-<pubDate>Mon, 14 Dec 2026 10:54:56 +0900</pubDate>
-<category>글로벌E</category>
-<description><![CDATA[관리자 계정 탈취·서버 침입으로 탈퇴 회원 포함 2,832명의 이름·생년월일·연락처·암호화 비밀번호가 유출돼 전 회원 비밀번호를 초기화했습니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏛️ 일본 국민민주당 접수 양식 해킹…최대 924명 유출</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147897</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147897</guid>
-<pubDate>Mon, 14 Dec 2026 09:40:53 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[사흘간 이어진 사이버 공격에 당원·서포터 관리 시스템 접수 양식이 뚫려 879명 유출(의심 45명)이 확인됐습니다. 이름·주소·연락처가 포함됐으며 카드·비밀번호는 제외됐습니다.]]></description>
 </item>
 </channel>
 </rss>
