@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 12:54:53 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 14:25:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 부산시설공단 유출 수사…피해 우려 2만6천 명 확대</title>
+<link>https://www.sisajournal.com/news/articleView.html?idxno=397430</link>
+<guid isPermaLink="false">https://www.sisajournal.com/news/articleView.html?idxno=397430</guid>
+<pubDate>Mon, 14 Dec 2026 14:25:38 +0900</pubDate>
+<category>시사저널</category>
+<description><![CDATA[부산시설공단 공영주차장 시스템 악성코드 유출 피해 우려가 당초 2만2천 명에서 4천 명 늘어 경찰이 수사에 착수했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 다올투자증권 해킹 시도로 홈페이지 서비스 잠정 중단</title>
 <link>https://www.newsis.com/view/NISX20261214_0003907692</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 23:10:03 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[MS 'NemesIIS' 취약점 공격이 전 세계 3,395대 서버로 번지며 랜섬웨어 배포가 확인된 가운데, 국내 한 제약기업도 내부 서버 6대가 뚫려 인허가 자료 등 기밀문서 약 5.5GB가 탈취된 정황이 포착됐습니다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🔓 싱가포르 Sgcarmart·MyCarForum 회원 DB 해킹</title>
-<link>https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/sgcarmart-mycarforum-cyber-breach-data-cybersecurity-6713281</guid>
-<pubDate>Sun, 13 Dec 2026 22:24:44 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[싱가포르 온라인 자동차 플랫폼 Sgcarmart와 MyCarForum의 회원 DB가 침해돼 이름·연락처·주소·차량 등록번호 등이 유출됐으며, 전 회원 비밀번호가 초기화됐습니다.]]></description>
 </item>
 </channel>
 </rss>
