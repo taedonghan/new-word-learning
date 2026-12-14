@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 21:39:44 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 22:55:15 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 美 보안업체 Kryptos Logic, Predator 스파이웨어 제로데이 공급 확인</title>
+<link>https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</guid>
+<pubDate>Mon, 14 Dec 2026 22:55:16 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[앰네스티·라이트하우스 조사로 2021~2024년 iOS·크롬 제로데이를 인텔렉사에 공급한 사실이 드러났고, 일부 코드는 러시아 APT29 공격에서도 발견됐다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 솔트웨어, 핏클라우드 해킹으로 AWS 키·포털 ID 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029002</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029002</guid>
+<pubDate>Mon, 14 Dec 2026 22:55:15 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[FitCloud 계정 도용으로 고객사 AWS 연동 액세스 키와 빌링 포털 로그인 ID가 유출돼 키 재발급·해외 IP 차단·MFA 의무화 조치가 진행됐다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 에임비랩 마이피드 해킹으로 회원 이름·연락처 등 5종 유출</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028999</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 17:12:39 +0900</pubDate>
 <category>전자신문</category>
 <description><![CDATA[1,400만 명 유출과 2차 침입으로 온라인몰·물류가 마비돼 6일간 약 1억8,000만 호주달러 매출이 줄었고, 일부 지역 식료품 공급도 차질을 빚고 있습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏥 한미사이언스 고객 개인정보 유출</title>
-<link>https://biz.chosun.com/science-chosun/science/2026/12/14/MJSGMODDGEYTCNBQME4DSMZYME/</link>
-<guid isPermaLink="false">https://biz.chosun.com/science-chosun/science/2026/12/14/MJSGMODDGEYTCNBQME4DSMZYME/</guid>
-<pubDate>Mon, 14 Dec 2026 16:39:47 +0900</pubDate>
-<category>조선비즈</category>
-<description><![CDATA[한미사이언스에 외부인이 비정상 접근해 이름·연락처와 의사면허번호, 일부 주민번호·계좌번호 등 고객 정보가 유출돼 IP 차단과 관계기관 신고 후 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 카디프생명, GA 협력사 해킹으로 고객 개인정보 유출</title>
-<link>https://www.asiae.co.kr/article/2026121415522307080</link>
-<guid isPermaLink="false">https://www.asiae.co.kr/article/2026121415522307080</guid>
-<pubDate>Mon, 14 Dec 2026 15:59:17 +0900</pubDate>
-<category>아시아경제</category>
-<description><![CDATA[BNP파리바카디프생명이 판매제휴 GA 글로벌금융판매 시스템 침해사고로 자사 보험계약 관련 일부 고객 개인정보가 유출됐다고 공지하고 유출 범위를 확인 중입니다.]]></description>
 </item>
 </channel>
 </rss>
