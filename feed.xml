@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:25:48 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 01:40:54 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 유로폴 등 13개국 공조로 'Akira' 랜섬웨어 서버·도메인 300여 개 압수</title>
+<link>https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/</guid>
+<pubDate>Tue, 15 Dec 2026 01:40:54 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[국제 공조 작전 'Operation Dystopia'로 300여 개 인프라가 차단되고 루마니아에서 용의자가 체포됐으나, 유출 사이트 등 일부 활동은 남아 있다.]]></description>
+</item>
 <item>
 <title>🇬🇧 🏦 英 투자 플랫폼 AJ Bell 고객 데이터 유출</title>
 <link>https://www.channelnewsasia.com/business/uks-aj-bell-hit-customer-data-breach-6715191</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 19:24:55 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[이더스캔이 MS ASP.NET(NemesIIS)·IIS 취약점 악용으로 일부 서버가 침해돼 보안 패치와 키 교체를 진행 중이라고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 엠로클라우드 해킹, 공급사 정보 유출 정황</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147994</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147994</guid>
-<pubDate>Mon, 14 Dec 2026 18:55:14 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[엠로의 구매포털 '엠로클라우드'에 외부 비인가 접근이 발생해 공급사 정보와 SMS 내역이 유출된 정황이 확인됐습니다. 닷새간 서비스가 중단됐으며 KISA가 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
