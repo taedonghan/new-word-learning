@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 17:41:41 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:55:14 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 엠로클라우드 해킹, 공급사 정보 유출 정황</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147994</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147994</guid>
+<pubDate>Mon, 14 Dec 2026 18:55:14 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[엠로의 구매포털 '엠로클라우드'에 외부 비인가 접근이 발생해 공급사 정보와 SMS 내역이 유출된 정황이 확인됐습니다. 닷새간 서비스가 중단됐으며 KISA가 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 Mitel, 실제 악용 중인 MiCollab 취약점 대응 스크립트 개정 배포</title>
 <link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 11:44:41 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[더존비즈온 백업 서버(APO) 침해사고로 대성건설·한국나가세·대우에스티 3곳의 임직원·소득자 개인정보 유출 가능성이 새로 확인돼 침해 확산 차단과 관계기관 조사가 진행 중이다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 본그룹, 랜섬웨어 공격 피해…일부 매장·본오더 주문 차질</title>
-<link>https://www.yna.co.kr/view/AKR20261214076300030</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261214076300030</guid>
-<pubDate>Mon, 14 Dec 2026 11:24:50 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[본죽·본도시락 등을 운영하는 본그룹이 12일 밤 랜섬웨어 공격을 받아 일부 매장 키오스크·POS와 자체 앱 '본오더' 주문이 중단됐다. 관련 서버를 차단하고 관계기관에 신고해 긴급 복구 중이다.]]></description>
 </item>
 </channel>
 </rss>
