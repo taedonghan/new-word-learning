@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 20:39:51 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 21:39:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 에임비랩 마이피드 해킹으로 회원 이름·연락처 등 5종 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028999</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028999</guid>
+<pubDate>Mon, 14 Dec 2026 21:39:44 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[축산 스타트업 에임비랩의 스마트 사료관리 플랫폼 마이피드가 비정상 접근 공격을 받아 회원 이름·휴대전화·주소·이메일·ID 등 5종이 유출됐습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 이메일 클라이언트 Mailbird 공식 윈도우 설치파일서 악성코드 발견</title>
 <link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 15:59:17 +0900</pubDate>
 <category>아시아경제</category>
 <description><![CDATA[BNP파리바카디프생명이 판매제휴 GA 글로벌금융판매 시스템 침해사고로 자사 보험계약 관련 일부 고객 개인정보가 유출됐다고 공지하고 유출 범위를 확인 중입니다.]]></description>
-</item>
-<item>
-<title>🇦🇺 🏥 호주 모나시 IVF, 탈취 환자 정보 온라인 공개</title>
-<link>https://www.mdtoday.co.kr/news/articleView.html?idxno=631385</link>
-<guid isPermaLink="false">https://www.mdtoday.co.kr/news/articleView.html?idxno=631385</guid>
-<pubDate>Mon, 14 Dec 2026 15:12:50 +0900</pubDate>
-<category>메디컬투데이</category>
-<description><![CDATA[이달 초 해킹당한 호주 난임업체 모나시 IVF의 환자 건강·금융 정보가 법원 금지명령에도 온라인에 게시돼 2차 피해가 우려됩니다.]]></description>
 </item>
 </channel>
 </rss>
