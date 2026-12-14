@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 07:09:45 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:25:05 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 KCC정보통신도 랜섬웨어 표적…메타인크립터, 해킹 주장</title>
+<link>https://www.kpinews.kr/newsView/1065567368081537</link>
+<guid isPermaLink="false">https://www.kpinews.kr/newsView/1065567368081537</guid>
+<pubDate>Tue, 15 Dec 2026 08:25:06 +0900</pubDate>
+<category>KPI뉴스</category>
+<description><![CDATA[랜섬웨어 조직 메타인크립터가 유출 사이트에 IT·보안 기업 KCC정보통신과 데이터센터 기업 아이커머를 피해 주장 명단에 올렸습니다. 실제 침해·반출 여부는 미확인입니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 힐리언스 선마을 ERP 시스템 해킹…임직원·협력사 개인정보 유출 가능성</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210240</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210240</guid>
+<pubDate>Tue, 15 Dec 2026 08:25:05 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[지난 11일 ERP 비인가 접근 정황이 확인돼 임직원·협력사·거래처 개인정보 유출 가능성이 제기됐습니다. 감염 서버 분리 및 신규 서버 복구 후 KISA에 신고해 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 워드프레스 'Popup Maker' 공급망 해킹으로 30만 사이트 백도어 노출</title>
 <link>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 21:39:44 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[축산 스타트업 에임비랩의 스마트 사료관리 플랫폼 마이피드가 비정상 접근 공격을 받아 회원 이름·휴대전화·주소·이메일·ID 등 5종이 유출됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 이메일 클라이언트 Mailbird 공식 윈도우 설치파일서 악성코드 발견</title>
-<link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</guid>
-<pubDate>Mon, 14 Dec 2026 20:39:51 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[Mailbird Next 윈도우 64비트 4.38.2 공식 설치파일과 앱 내 업데이트에서 악성코드가 발견됐습니다. 4.39.1 이상으로 즉시 업데이트가 필요합니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ 美 NASA·에너지부·특허청 등 정부기관 약 80곳 AI 해킹 피해</title>
-<link>https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991</guid>
-<pubDate>Mon, 14 Dec 2026 20:25:10 +0900</pubDate>
-<category>CNA (Reuters)</category>
-<description><![CDATA[MS IIS 취약점을 악용한 AI 해킹으로 미 NASA·에너지부·특허청 등 정부기관 약 80곳이 침해됐으며, NASA는 인증정보·메일 탈취 정황이 확인됐습니다.]]></description>
 </item>
 </channel>
 </rss>
