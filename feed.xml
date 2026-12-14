@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 11:24:50 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 11:44:41 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 [더존비즈온 사태] 12월 14일 현황…대성건설·한국나가세·대우에스티 유출 의심</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147979</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147979</guid>
+<pubDate>Mon, 14 Dec 2026 11:44:41 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[더존비즈온 백업 서버(APO) 침해사고로 대성건설·한국나가세·대우에스티 3곳의 임직원·소득자 개인정보 유출 가능성이 새로 확인돼 침해 확산 차단과 관계기관 조사가 진행 중이다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 본그룹, 랜섬웨어 공격 피해…일부 매장·본오더 주문 차질</title>
 <link>https://www.yna.co.kr/view/AKR20261214076300030</link>
@@ -93,14 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 16:09:32 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[중국 연계 해킹그룹 StormBamboo가 네팔 주정부 탈취 메일과 인도 기관 웹사이트를 악용해 홍수 피해 확인을 미끼로 200여 개 기관에 Sliver 악성코드를 유포한 정황이 포착됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏦 美 텍사스 은행, 직원 사칭 해킹으로 고객정보 유출·금전 협박</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147899</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147899</guid>
-<pubDate>Sun, 13 Dec 2026 15:24:37 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[미국 인터내셔널뱅크오브커머스가 직원 사칭 사회공학 공격으로 외부 클라우드 계정의 고객 계좌·사회보장번호 등이 유출되고 금전 협박까지 받았다고 SEC에 공시했습니다.]]></description>
 </item>
 </channel>
 </rss>
