@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 16:39:47 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 17:12:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇺 🛒 호주 울워스 해킹 여파, 엿새간 매출 1,560억 원 손실</title>
+<link>https://www.etnews.com/20261214000352</link>
+<guid isPermaLink="false">https://www.etnews.com/20261214000352</guid>
+<pubDate>Mon, 14 Dec 2026 17:12:39 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[1,400만 명 유출과 2차 침입으로 온라인몰·물류가 마비돼 6일간 약 1억8,000만 호주달러 매출이 줄었고, 일부 지역 식료품 공급도 차질을 빚고 있습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏥 한미사이언스 고객 개인정보 유출</title>
 <link>https://biz.chosun.com/science-chosun/science/2026/12/14/MJSGMODDGEYTCNBQME4DSMZYME/</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 09:40:52 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[라라스윗이 고객 문의 회신 중 파일 링크를 오발송해 11/10~12/10 공식몰 수령인 이름·연락처·배송지·공동현관 비밀번호 등이 유출됐습니다. KISA 신고 및 적립금 1만원 보상 예정입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 AI 해킹 도구 ‘아르텍스’ 국내 서버 344대 탐지</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210216</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210216</guid>
-<pubDate>Mon, 14 Dec 2026 06:25:04 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[스텔스몰 추적 결과 AI 자율 침투 도구 아르텍스(ARTEX) 서버가 한국 344대(48시간 내 136대) 포함 전 세계 2,500대 탐지됐으며, 금융·정부 침해 흔적도 확인돼 8787번 포트 점검이 권고됐습니다.]]></description>
 </item>
 </channel>
 </rss>
