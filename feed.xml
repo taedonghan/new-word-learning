@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 06:25:04 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 09:40:52 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 🏛️ 일본 국민민주당 접수 양식 해킹…최대 924명 유출</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147897</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147897</guid>
+<pubDate>Mon, 14 Dec 2026 09:40:53 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[사흘간 이어진 사이버 공격에 당원·서포터 관리 시스템 접수 양식이 뚫려 879명 유출(의심 45명)이 확인됐습니다. 이름·주소·연락처가 포함됐으며 카드·비밀번호는 제외됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 라라스윗 개인정보 유출…배송지·공동현관 비번 포함</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210217</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210217</guid>
+<pubDate>Mon, 14 Dec 2026 09:40:52 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[라라스윗이 고객 문의 회신 중 파일 링크를 오발송해 11/10~12/10 공식몰 수령인 이름·연락처·배송지·공동현관 비밀번호 등이 유출됐습니다. KISA 신고 및 적립금 1만원 보상 예정입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 AI 해킹 도구 ‘아르텍스’ 국내 서버 344대 탐지</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210216</link>
@@ -85,22 +101,6 @@
 <pubDate>Sun, 13 Dec 2026 11:54:49 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[이반티 ITSM 12월 보안 업데이트 직후 허니팟에서 파워셸 실행 및 외부 신호 전송을 시도하는 원격코드실행 탐색 공격이 포착돼 최신 패치와 서버 점검이 권고됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 보이저엑스 '온글잎' 개인정보 추가 유출 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210211</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210211</guid>
-<pubDate>Sun, 13 Dec 2026 11:54:48 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[보이저엑스가 온글잎 해킹 추가 공지를 통해 2023년 갤럭시 행사·와디즈 펀딩 이용자까지 이름·연락처·현금영수증 발급정보가 유출됐음을 확인하고 DB 외부 접근을 차단했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 카페24, NHN페이코 해킹 여파로 간편결제 신규 신청 중단</title>
-<link>https://www.newspim.com/news/view/20261213000012</link>
-<guid isPermaLink="false">https://www.newspim.com/news/view/20261213000012</guid>
-<pubDate>Sun, 13 Dec 2026 10:25:55 +0900</pubDate>
-<category>뉴스핌</category>
-<description><![CDATA[NHN페이코 가맹점 36만 명 정보 유출 여파로 카페24가 페이코 신규 신청을 일시 중단했습니다. 기존 쇼핑몰 결제는 정상 운영되며 사칭 스미싱 주의를 당부했습니다.]]></description>
 </item>
 </channel>
 </rss>
