@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Mon, 14 Dec 2026 19:24:55 +0900</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 20:12:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 법무부 전자여행허가 해킹…외국인 1만2천 명 정보 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261214170600004</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261214170600004</guid>
+<pubDate>Mon, 14 Dec 2026 20:12:37 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[법무부 K-ETA 홈페이지가 취약점 공격을 받아 외국인 약 1만2천 명의 신청 정보가 유출됐으며, 비자포털·하이코리아에서도 같은 공격이 확인돼 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 💳 이더스캔, ASP.NET·IIS 취약점 악용 서버 침해 확인</title>
 <link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 12:54:53 +0900</pubDate>
 <category>뉴시스</category>
 <description><![CDATA[해킹 시도를 확인해 13일부터 홈페이지·인증 서비스와 해외 IP 전 매체 접속을 중단했습니다. 고객정보 유출은 없으며 HTS·MTS 거래는 가능합니다.]]></description>
-</item>
-<item>
-<title>🇦🇺 🛒 호주 최대 철물점 버닝스, 온라인몰 고객정보 추가 유출</title>
-<link>https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101</guid>
-<pubDate>Mon, 14 Dec 2026 12:24:50 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[호주·뉴질랜드 전자상거래 플랫폼 비인가 접근으로 이름·주소·연락처·주문정보가 노출(카드·비번 제외)돼 피해 규모를 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
