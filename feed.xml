@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 10:40:00 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 11:11:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 메타인크립터, 보안기업 한싹 등 국내 기업 5곳 해킹 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210247</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210247</guid>
+<pubDate>Tue, 15 Dec 2026 11:11:27 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[랜섬웨어 조직 메타인크립터가 KCC정보통신·아이커머 외에 보안기업 한싹·신우이엔지·두원까지 국내 5곳을 피해 명단에 올렸으며, 실제 침해 여부는 미확인입니다.]]></description>
+</item>
 <item>
 <title>🇯🇵 💻 일본 JBCC 클라우드 침해…협력사 16곳·고객사 42곳 API 키 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210244</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 00:25:48 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[영국 투자 플랫폼 AJ Bell에서 비인가 접근으로 소수 고객 정보가 유출됐으며, 고객 자산 피해는 없고 당국 신고 후 안내 중이다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏦 美 연금보험사 아테네(Athene) 해킹으로 대규모 개인정보 유출</title>
-<link>https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366</guid>
-<pubDate>Mon, 14 Dec 2026 23:28:00 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[아폴로 산하 미국 대형 연금보험사 아테네가 이달 초 비인가 접근으로 상당수 개인정보가 유출됐다고 공시했으며, 일부 시스템 차단과 검증 강화를 진행 중이다.]]></description>
 </item>
 </channel>
 </rss>
