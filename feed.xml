@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 17:24:58 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 18:55:07 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 글로벌 IT 컨설팅 브릴리오, 임직원 2.5만명 개인·금융정보 유출 주장</title>
+<link>https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk</guid>
+<pubDate>Tue, 15 Dec 2026 18:55:08 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 타카하시(Takahashi)가 브릴리오(Brillio) 임직원 2만5,685명의 사회보장번호(SSN 4,496건)·인도 신분번호(PAN·Aadhaar 각 1.3만여건)·은행 기록 1만3,979건 유출을 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇫🇷 🏭 프랑스 피브스 그룹, 랜섬웨어 그룹 기밀·계약 문서 유출 주장</title>
+<link>https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp</guid>
+<pubDate>Tue, 15 Dec 2026 18:55:07 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 타카하시(Takahashi)가 프랑스 산업엔지니어링 기업 피브스 그룹의 프로젝트 문서 9,660건(2.9GB·대외비 7,592건)과 발주·견적서 1,893건 유출을 주장하며 1월 4일 공개를 예고했습니다.]]></description>
+</item>
 <item>
 <title>🇬🇧 🏛️ 영국, 에너지 부문 노린 러시아 FSB 16센터 첫 제재</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=147999</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 12:55:18 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[EU 이사회가 슈퍼마켓 700곳과 수력발전소 제어시스템을 교란한 이란 혁명수비대 사이버부대 샤히드 카베와 간부 3명의 자산을 동결하고 입국을 금지했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 메타인크립터, 보안기업 한싹 등 국내 기업 5곳 해킹 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210247</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210247</guid>
-<pubDate>Tue, 15 Dec 2026 11:11:27 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[랜섬웨어 조직 메타인크립터가 KCC정보통신·아이커머 외에 보안기업 한싹·신우이엔지·두원까지 국내 5곳을 피해 명단에 올렸으며, 실제 침해 여부는 미확인입니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 💻 일본 JBCC 클라우드 침해…협력사 16곳·고객사 42곳 API 키 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210244</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210244</guid>
-<pubDate>Tue, 15 Dec 2026 10:40:00 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[일본 IT기업 JBCC 'Qanat Universe' 클라우드 침해로 협력사 16곳·고객사 42곳의 API 키·접속 URL이 유출돼 토큰 재발급을 요청했습니다.]]></description>
 </item>
 </channel>
 </rss>
