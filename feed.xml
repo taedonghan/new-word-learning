@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 16:24:37 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:39:39 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🛒 美 대형 서점 반스앤노블, 협력사 해킹으로 고객정보 유출</title>
+<link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</guid>
+<pubDate>Tue, 15 Dec 2026 16:39:39 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[반스앤노블이 리뷰·마케팅 협력사(Yotpo) 해킹으로 고객 이름·이메일·주문 내역 등이 유출됐다고 공지하며 사칭 피싱에 주의를 당부했습니다(결제정보 제외).]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 나이트스파이어, CGN코리아홀딩스 353GB 탈취 주장</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210264</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 09:40:01 +0900</pubDate>
 <category>연합뉴스TV</category>
 <description><![CDATA[지난 9일 아트박스 디자인 쇼핑몰 POOM에 웹방화벽 우회 공격이 발생해 회원 약 4만 6천 명의 이름·ID·연락처·이메일·암호화 비밀번호가 유출돼 개보위·KISA에 신고됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 글로벌 AI 악용 해킹 공격에 사이버 위기경보 ‘관심’ → ‘주의’</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148000</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148000</guid>
-<pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[국가사이버안보센터가 전 세계 AI 악용 해킹과 국내 침해사고 잇따름에 따라 오늘부터 내년 1월 14일까지 사이버 위기경보를 관심에서 주의로 상향했습니다.]]></description>
 </item>
 </channel>
 </rss>
