@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:10:08 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:56:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇪🇸 💳 스페인 결제사 Redsys 게이트웨이 해킹…카드 50만 건 노출</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</guid>
+<pubDate>Wed, 16 Dec 2026 05:56:19 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[스페인 최대 결제망 Redsys에서 11월 말 침해로 수동 입력 카드 약 50만 건(번호·만료일·CVV)이 노출됐습니다. 현재 차단·조치됐으며 사기 피해는 없다고 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 LG전자, 계열사 클라우드PC 경유 랜섬웨어로 사내서버·백업까지 감염</title>
 <link>https://www.etoday.co.kr/news/view/2661143</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 21:12:36 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[미국 보험 대기업 메트라이프(MetLife)가 지난달 미국 단체보험 포털에서 데이터 유출이 발생해 일부 정보가 노출됐다고 밝혔습니다. 탐지 후 시스템을 일시 중단하고 보안 조치를 강화했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 ✈️ 인천공항 보안 자회사 ERP 서버 랜섬웨어 감염…임직원 정보 유출 우려</title>
-<link>https://www.yna.co.kr/view/AKR20261215184200065</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261215184200065</guid>
-<pubDate>Tue, 15 Dec 2026 20:54:54 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[인천국제공항보안의 위탁 ERP 애플리케이션 서버가 랜섬웨어에 감염돼 전·현직 임직원 주민등록번호·연락처·급여 등 개인정보 유출 가능성이 제기됐습니다. 서버 격리 후 KISA에 신고하고 피해 규모를 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
