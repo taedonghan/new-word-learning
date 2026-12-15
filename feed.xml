@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 10:11:15 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 10:40:00 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 💻 일본 JBCC 클라우드 침해…협력사 16곳·고객사 42곳 API 키 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210244</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210244</guid>
+<pubDate>Tue, 15 Dec 2026 10:40:00 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[일본 IT기업 JBCC 'Qanat Universe' 클라우드 침해로 협력사 16곳·고객사 42곳의 API 키·접속 URL이 유출돼 토큰 재발급을 요청했습니다.]]></description>
+</item>
 <item>
 <title>🇦🇺 🏢 호주 오리진에너지 자회사 '원빌' 무단 접근 확인, 앱·시스템 폐쇄</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148006</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 23:28:00 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[아폴로 산하 미국 대형 연금보험사 아테네가 이달 초 비인가 접근으로 상당수 개인정보가 유출됐다고 공시했으며, 일부 시스템 차단과 검증 강화를 진행 중이다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 MS 365 'SoftSeal' 결함으로 100여 개 브랜드 사칭 피싱 약 1,000만 건 발송</title>
-<link>https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</guid>
-<pubDate>Mon, 14 Dec 2026 23:09:59 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[SPF·DMARC·ARC 인증을 우회해 101개 기업을 사칭한 피싱 메일이 수신함에 직행했으며, MS는 12월 긴급 패치와 차단 규칙을 적용했다.]]></description>
 </item>
 </channel>
 </rss>
