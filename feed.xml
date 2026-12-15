@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 09:25:07 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:40:00 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 아트박스 쇼핑몰 ‘POOM’ 해킹…회원 4만 6천여 명 정보 유출</title>
+<link>https://www.yonhapnewstv.co.kr/news/AKR20261215092318T0f</link>
+<guid isPermaLink="false">https://www.yonhapnewstv.co.kr/news/AKR20261215092318T0f</guid>
+<pubDate>Tue, 15 Dec 2026 09:40:01 +0900</pubDate>
+<category>연합뉴스TV</category>
+<description><![CDATA[지난 9일 아트박스 디자인 쇼핑몰 POOM에 웹방화벽 우회 공격이 발생해 회원 약 4만 6천 명의 이름·ID·연락처·이메일·암호화 비밀번호가 유출돼 개보위·KISA에 신고됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏛️ 글로벌 AI 악용 해킹 공격에 사이버 위기경보 ‘관심’ → ‘주의’</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148000</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148000</guid>
+<pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[국가사이버안보센터가 전 세계 AI 악용 해킹과 국내 침해사고 잇따름에 따라 오늘부터 내년 1월 14일까지 사이버 위기경보를 관심에서 주의로 상향했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 제주도시가스 &quot;개인정보 유출 가능성…고객별 확인 어려워&quot;</title>
 <link>https://www.newsis.com/view/NISX20261215_0003908995</link>
@@ -85,22 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 23:09:58 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[일본 본사 멤버십 시스템 비정상 API 호출 7,313건으로 한국 회원의 등급·포인트·거래정보 유출 가능성이 확인돼 개보위 신고 및 차단 조치가 진행됐다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 美 보안업체 Kryptos Logic, Predator 스파이웨어 제로데이 공급 확인</title>
-<link>https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</guid>
-<pubDate>Mon, 14 Dec 2026 22:55:16 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[앰네스티·라이트하우스 조사로 2021~2024년 iOS·크롬 제로데이를 인텔렉사에 공급한 사실이 드러났고, 일부 코드는 러시아 APT29 공격에서도 발견됐다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 솔트웨어, 핏클라우드 해킹으로 AWS 키·포털 ID 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029002</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029002</guid>
-<pubDate>Mon, 14 Dec 2026 22:55:15 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[FitCloud 계정 도용으로 고객사 AWS 연동 액세스 키와 빌링 포털 로그인 ID가 유출돼 키 재발급·해외 IP 차단·MFA 의무화 조치가 진행됐다.]]></description>
 </item>
 </channel>
 </rss>
