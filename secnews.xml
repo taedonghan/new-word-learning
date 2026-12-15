@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>태동 님 보안사고 속보</title>
+<description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
+<language>ko</language>
+<lastBuildDate>Tue, 15 Dec 2026 18:55:07 +0900</lastBuildDate>
+<ttl>15</ttl>
+<item>
+<title>🇺🇸 💻 글로벌 IT 컨설팅 브릴리오, 임직원 2.5만명 개인·금융정보 유출 주장</title>
+<link>https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk</guid>
+<pubDate>Tue, 15 Dec 2026 18:55:08 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 타카하시(Takahashi)가 브릴리오(Brillio) 임직원 2만5,685명의 사회보장번호(SSN 4,496건)·인도 신분번호(PAN·Aadhaar 각 1.3만여건)·은행 기록 1만3,979건 유출을 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇫🇷 🏭 프랑스 피브스 그룹, 랜섬웨어 그룹 기밀·계약 문서 유출 주장</title>
+<link>https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp</guid>
+<pubDate>Tue, 15 Dec 2026 18:55:07 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 타카하시(Takahashi)가 프랑스 산업엔지니어링 기업 피브스 그룹의 프로젝트 문서 9,660건(2.9GB·대외비 7,592건)과 발주·견적서 1,893건 유출을 주장하며 1월 4일 공개를 예고했습니다.]]></description>
+</item>
+<item>
+<title>🇬🇧 🏛️ 영국, 에너지 부문 노린 러시아 FSB 16센터 첫 제재</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147999</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147999</guid>
+<pubDate>Tue, 15 Dec 2026 17:24:58 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[영국 정부가 지난 6월 자국 에너지 부문 사이버 공격 배후로 러시아 FSB 16센터를 지목해 제재했습니다. 러시아의 국가 차원 대영국 사이버 공격 첫 공식 확인입니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏛️ 부산디자인진흥원 플랫폼 해킹…1만 5,000여 명 개인정보 유출</title>
+<link>https://www.news1.kr/local/busan-gyeongnam/6387575</link>
+<guid isPermaLink="false">https://www.news1.kr/local/busan-gyeongnam/6387575</guid>
+<pubDate>Tue, 15 Dec 2026 16:56:16 +0900</pubDate>
+<category>뉴스1</category>
+<description><![CDATA[부산디자인진흥원의 '아시아디자인플랫폼'이 SQL 인젝션 및 파일 다운로드 취약점 공격을 받아 1만 5,117명의 개인정보와 경력증빙서류·사업자등록증 등이 유출됐습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🛒 美 대형 서점 반스앤노블, 협력사 해킹으로 고객정보 유출</title>
+<link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</guid>
+<pubDate>Tue, 15 Dec 2026 16:39:39 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[반스앤노블이 리뷰·마케팅 협력사(Yotpo) 해킹으로 고객 이름·이메일·주문 내역 등이 유출됐다고 공지하며 사칭 피싱에 주의를 당부했습니다(결제정보 제외).]]></description>
+</item>
+<item>
+<title>🇰🇷 🏭 나이트스파이어, CGN코리아홀딩스 353GB 탈취 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210264</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210264</guid>
+<pubDate>Tue, 15 Dec 2026 16:24:37 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[랜섬웨어 조직 나이트스파이어가 국내 발전사업 기업 CGN코리아홀딩스의 발전소 계약·입찰 기밀과 임직원 정보 등 353GB 탈취를 주장했습니다(실제 유출·운영망 침해 여부 미확인).]]></description>
+</item>
+<item>
+<title>🇮🇹 🛒 구찌(Gucci), 계정 3.2만·카드 6,952건 등 DB 유출 주장</title>
+<link>https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y</guid>
+<pubDate>Tue, 15 Dec 2026 15:40:51 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[엠페라도르(Emperador)가 구찌 웹 플랫폼(UAT 환경 추정)에서 계정 3만2,583건, 임직원 메일 1,819건, 암호화된 카드 6,952건, 주소 2.8만 건을 탈취했다며 60만 달러를 요구했습니다.]]></description>
+</item>
+<item>
+<title>🇮🇹 🛒 프라다 그룹, 이벤트 참가자 2.2만 명·매장 연락처 유출 주장</title>
+<link>https://www.ransomware.live/id/UHJhZGEgR3JvdXBAZW1wZXJhZG9y</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UHJhZGEgR3JvdXBAZW1wZXJhZG9y</guid>
+<pubDate>Tue, 15 Dec 2026 15:40:50 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[엠페라도르(Emperador)가 프라다 그룹(프라다·미우미우 등) 이벤트 참가자 2만2,081명 개인정보(이름·이메일·연락처)와 619개 매장·매니저 연락처 유출을 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇮🇹 🛒 로로피아나(Loro Piana), 임직원 계정 5,899건 유출 주장</title>
+<link>https://www.ransomware.live/id/TG9ybyBQaWFuYUBlbXBlcmFkb3I</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TG9ybyBQaWFuYUBlbXBlcmFkb3I</guid>
+<pubDate>Tue, 15 Dec 2026 15:40:49 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[엠페라도르(Emperador)가 LVMH 계열 명품 브랜드 로로피아나의 디지털 자산 관리 플랫폼에서 사내 임직원 계정 5,899건과 비밀번호 해시를 탈취했다고 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇮🇹 🛒 브루넬로 쿠치넬리, 지원자 8.3만 명·주문 4.7만 건 유출 주장</title>
+<link>https://www.ransomware.live/id/QnJ1bmVsbG8gQ3VjaW5lbGxpQGVtcGVyYWRvcg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QnJ1bmVsbG8gQ3VjaW5lbGxpQGVtcGVyYWRvcg</guid>
+<pubDate>Tue, 15 Dec 2026 15:40:48 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[엠페라도르(Emperador)가 이탈리아 명품 브랜드 브루넬로 쿠치넬리의 채용 지원자 8만3,927명 개인정보(성명·생년월일·이메일)와 주소 5.7만 건, 주문 4.7만 건 유출을 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏦 미국 패니메이(Fannie Mae), 랜섬웨어 유출 사이트 등재</title>
+<link>https://www.ransomware.live/id/RmFubmllIE1hZUBlbXBlcmFkb3I</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RmFubmllIE1hZUBlbXBlcmFkb3I</guid>
+<pubDate>Tue, 15 Dec 2026 15:40:47 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 엠페라도르(Emperador)가 미국 국책 모기지 기관 패니메이의 Tableau 분석 시스템에서 개인정보 4만여 건과 계정 4,292건(관리자 26건 포함)을 탈취해 공개했다고 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇪🇺 🏛️ EU, 프랑스 슈퍼마켓 700곳 냉장설비 교란 이란 사이버부대 제재</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=147997</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147997</guid>
+<pubDate>Tue, 15 Dec 2026 12:55:18 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[EU 이사회가 슈퍼마켓 700곳과 수력발전소 제어시스템을 교란한 이란 혁명수비대 사이버부대 샤히드 카베와 간부 3명의 자산을 동결하고 입국을 금지했습니다.]]></description>
+</item>
+</channel>
+</rss>
