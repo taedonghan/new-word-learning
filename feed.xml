@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 09:40:00 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 10:11:15 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇺 🏢 호주 오리진에너지 자회사 '원빌' 무단 접근 확인, 앱·시스템 폐쇄</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148006</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148006</guid>
+<pubDate>Tue, 15 Dec 2026 10:11:15 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[호주 오리진에너지의 공과금 관리 자회사 원빌 고객 시스템에서 무단 접근이 확인돼 앱과 시스템을 닫고 피해 규모와 유출 여부를 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 아트박스 쇼핑몰 ‘POOM’ 해킹…회원 4만 6천여 명 정보 유출</title>
 <link>https://www.yonhapnewstv.co.kr/news/AKR20261215092318T0f</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 23:09:59 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[SPF·DMARC·ARC 인증을 우회해 101개 기업을 사칭한 피싱 메일이 수신함에 직행했으며, MS는 12월 긴급 패치와 차단 규칙을 적용했다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 日 스노우피크 해킹, 韓 회원 데이터 유출 우려</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029004</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029004</guid>
-<pubDate>Mon, 14 Dec 2026 23:09:58 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[일본 본사 멤버십 시스템 비정상 API 호출 7,313건으로 한국 회원의 등급·포인트·거래정보 유출 가능성이 확인돼 개보위 신고 및 차단 조치가 진행됐다.]]></description>
 </item>
 </channel>
 </rss>
