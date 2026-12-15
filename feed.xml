@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 04:09:37 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:10:08 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 LG전자, 계열사 클라우드PC 경유 랜섬웨어로 사내서버·백업까지 감염</title>
+<link>https://www.etoday.co.kr/news/view/2661143</link>
+<guid isPermaLink="false">https://www.etoday.co.kr/news/view/2661143</guid>
+<pubDate>Wed, 16 Dec 2026 05:10:09 +0900</pubDate>
+<category>이투데이</category>
+<description><![CDATA[15일 국회 제출 KISA 침해사고 신고서에서 LG전자가 지난 7일 계열사 클라우드PC를 통해 사내 서버와 복구용 백업까지 랜섬웨어에 감염됐고, 현재도 접속 중단을 유지 중인 사실이 확인됐습니다.]]></description>
+</item>
+<item>
+<title>🇩🇪 🏭 독일 DEUTZ, 진단 SW 업데이트 해킹으로 1,000여 대에 악성코드 유포</title>
+<link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</guid>
+<pubDate>Wed, 16 Dec 2026 05:10:08 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[독일 엔진 제조사 DEUTZ의 SerDia 업데이트 인프라가 ARTEX 기반 AI 공격 도구에 침해돼 수백 개 기업 1,000여 대 기기에 정보탈취 악성코드가 배포된 공급망 공격이 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 VMware vCenter 취약점(CVE-2026-123903), CISA 실제 악용(KEV) 등재</title>
 <link>https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203</link>
@@ -85,22 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 20:54:54 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[인천국제공항보안의 위탁 ERP 애플리케이션 서버가 랜섬웨어에 감염돼 전·현직 임직원 주민등록번호·연락처·급여 등 개인정보 유출 가능성이 제기됐습니다. 서버 격리 후 KISA에 신고하고 피해 규모를 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 글로벌 IT 컨설팅 브릴리오, 임직원 2.5만명 개인·금융정보 유출 주장</title>
-<link>https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk</guid>
-<pubDate>Tue, 15 Dec 2026 18:55:08 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 타카하시(Takahashi)가 브릴리오(Brillio) 임직원 2만5,685명의 사회보장번호(SSN 4,496건)·인도 신분번호(PAN·Aadhaar 각 1.3만여건)·은행 기록 1만3,979건 유출을 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇫🇷 🏭 프랑스 피브스 그룹, 랜섬웨어 그룹 기밀·계약 문서 유출 주장</title>
-<link>https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp</guid>
-<pubDate>Tue, 15 Dec 2026 18:55:07 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 타카하시(Takahashi)가 프랑스 산업엔지니어링 기업 피브스 그룹의 프로젝트 문서 9,660건(2.9GB·대외비 7,592건)과 발주·견적서 1,893건 유출을 주장하며 1월 4일 공개를 예고했습니다.]]></description>
 </item>
 </channel>
 </rss>
