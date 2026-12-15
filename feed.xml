@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 22:41:43 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 22:54:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 오픈소스 배포 플랫폼 Bex 공급망 공격…GitHub Actions 로그로 클라우드·K8s 인증정보 유출</title>
+<link>https://socket.dev/blog/bex-compromise?utm_medium=feed</link>
+<guid isPermaLink="false">https://socket.dev/blog/bex-compromise?utm_medium=feed</guid>
+<pubDate>Tue, 15 Dec 2026 22:54:19 +0900</pubDate>
+<category>Socket</category>
+<description><![CDATA[오픈소스 배포 플랫폼 'bex-co/bex' 저장소에 악성 커밋이 직접 푸시돼 로그 마스킹 필터를 우회하고, 공개 GitHub Actions 빌드 로그로 클라우드와 쿠버네티스 자격증명(kubeconfig 등)을 유출하는 공급망 공격이 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🇨🇦 🏛️ 캐나다 앨버타 주정부, Azur 랜섬웨어에 523GB 유출 주장</title>
 <link>https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSBbVVBEQVRFXUBhenVy</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 16:24:37 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[랜섬웨어 조직 나이트스파이어가 국내 발전사업 기업 CGN코리아홀딩스의 발전소 계약·입찰 기밀과 임직원 정보 등 353GB 탈취를 주장했습니다(실제 유출·운영망 침해 여부 미확인).]]></description>
-</item>
-<item>
-<title>🇮🇹 🛒 구찌(Gucci), 계정 3.2만·카드 6,952건 등 DB 유출 주장</title>
-<link>https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y</guid>
-<pubDate>Tue, 15 Dec 2026 15:40:51 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[엠페라도르(Emperador)가 구찌 웹 플랫폼(UAT 환경 추정)에서 계정 3만2,583건, 임직원 메일 1,819건, 암호화된 카드 6,952건, 주소 2.8만 건을 탈취했다며 60만 달러를 요구했습니다.]]></description>
 </item>
 </channel>
 </rss>
