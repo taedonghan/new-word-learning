@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 01:27:15 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 04:09:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 VMware vCenter 취약점(CVE-2026-123903), CISA 실제 악용(KEV) 등재</title>
+<link>https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203</link>
+<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203</guid>
+<pubDate>Wed, 16 Dec 2026 04:09:37 +0900</pubDate>
+<category>Canadian Centre for Cyber Security</category>
+<description><![CDATA[미국 CISA가 15일 VMware Cloud Foundation·vSphere·vCenter(7.0~9.1.x)에 영향을 미치는 취약점 CVE-2026-123903을 실제 야생 악용 목록(KEV)에 추가했으며, 캐나다 사이버보안센터도 최신 보안 패치 적용을 권고했습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 피싱 키트 'Hostile Harbor', Microsoft 365 계정 2,800여 개 자동 탈취</title>
 <link>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 18:55:07 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 타카하시(Takahashi)가 프랑스 산업엔지니어링 기업 피브스 그룹의 프로젝트 문서 9,660건(2.9GB·대외비 7,592건)과 발주·견적서 1,893건 유출을 주장하며 1월 4일 공개를 예고했습니다.]]></description>
-</item>
-<item>
-<title>🇬🇧 🏛️ 영국, 에너지 부문 노린 러시아 FSB 16센터 첫 제재</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147999</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147999</guid>
-<pubDate>Tue, 15 Dec 2026 17:24:58 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[영국 정부가 지난 6월 자국 에너지 부문 사이버 공격 배후로 러시아 FSB 16센터를 지목해 제재했습니다. 러시아의 국가 차원 대영국 사이버 공격 첫 공식 확인입니다.]]></description>
 </item>
 </channel>
 </rss>
