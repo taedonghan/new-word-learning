@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:56:19 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 06:55:03 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 CJ대한통운 '오네' 챗봇 개인정보 유출 공식 확인</title>
+<link>https://www.cjlogistics.com/ko/newsroom/notice/NR_00001417</link>
+<guid isPermaLink="false">https://www.cjlogistics.com/ko/newsroom/notice/NR_00001417</guid>
+<pubDate>Wed, 16 Dec 2026 06:55:03 +0900</pubDate>
+<category>CJ대한통운</category>
+<description><![CDATA[11월 오네 챗봇 비정상 접근 분석 결과 유출이 확인돼 인수인 이름·동 단위 주소와 일부 전화번호가 포함됐으며, 정확한 규모는 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇪🇸 💳 스페인 결제사 Redsys 게이트웨이 해킹…카드 50만 건 노출</title>
 <link>https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 22:29:12 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[AI 펜테스트 에이전트로 추정되는 공격자가 시트릭스 NetScaler SVM의 인증 우회 취약점(CVE-2026-141110, CVSS 9.4)을 악용해 6시간 동안 설정 파일 탈취와 바인드 셸 설치를 감행했습니다. 즉시 최신 패치 적용과 관리 인터페이스 접근 제한이 권고됩니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏦 미국 보험사 메트라이프, 단체보험 포털 데이터 유출 공개</title>
-<link>https://www.channelnewsasia.com/business/metlife-reveals-data-breach-cyber-hacks-surge-6717701</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/metlife-reveals-data-breach-cyber-hacks-surge-6717701</guid>
-<pubDate>Tue, 15 Dec 2026 21:12:36 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[미국 보험 대기업 메트라이프(MetLife)가 지난달 미국 단체보험 포털에서 데이터 유출이 발생해 일부 정보가 노출됐다고 밝혔습니다. 탐지 후 시스템을 일시 중단하고 보안 조치를 강화했습니다.]]></description>
 </item>
 </channel>
 </rss>
