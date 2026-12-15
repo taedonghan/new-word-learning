@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 08:25:05 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 09:25:07 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 제주도시가스 &quot;개인정보 유출 가능성…고객별 확인 어려워&quot;</title>
+<link>https://www.newsis.com/view/NISX20261215_0003908995</link>
+<guid isPermaLink="false">https://www.newsis.com/view/NISX20261215_0003908995</guid>
+<pubDate>Tue, 15 Dec 2026 09:25:07 +0900</pubDate>
+<category>뉴시스</category>
+<description><![CDATA[10일 외부 정보시스템 랜섬웨어 공격으로 성명·연락처·주소·계좌번호 등 고객정보 유출 가능성이 확인됐습니다. 고객별 확인은 불가하며 KISA 신고 후 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 KCC정보통신도 랜섬웨어 표적…메타인크립터, 해킹 주장</title>
 <link>https://www.kpinews.kr/newsView/1065567368081537</link>
@@ -93,14 +101,6 @@
 <pubDate>Mon, 14 Dec 2026 22:55:15 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[FitCloud 계정 도용으로 고객사 AWS 연동 액세스 키와 빌링 포털 로그인 ID가 유출돼 키 재발급·해외 IP 차단·MFA 의무화 조치가 진행됐다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 에임비랩 마이피드 해킹으로 회원 이름·연락처 등 5종 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4028999</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4028999</guid>
-<pubDate>Mon, 14 Dec 2026 21:39:44 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[축산 스타트업 에임비랩의 스마트 사료관리 플랫폼 마이피드가 비정상 접근 공격을 받아 회원 이름·휴대전화·주소·이메일·ID 등 5종이 유출됐습니다.]]></description>
 </item>
 </channel>
 </rss>
