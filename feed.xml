@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 06:55:03 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:55:55 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🛡️ 美 방산 Avionics Test &amp; Analysis 피습 주장</title>
+<link>https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ</guid>
+<pubDate>Wed, 16 Dec 2026 07:55:55 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 Incransom이 미국 항공전자 시험·분석 기업을 침해해 F-35·F-16 전투기 개발 자료, 정부 계약, 소프트웨어 소스코드를 탈취했다고 주장했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 CJ대한통운 '오네' 챗봇 개인정보 유출 공식 확인</title>
 <link>https://www.cjlogistics.com/ko/newsroom/notice/NR_00001417</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 22:29:13 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[영국 2위 슈퍼마켓 체인 세인즈버리(Sainsbury's)의 'Food to Order' 웹사이트가 사이버 공격을 받아 일부 고객 정보가 무단 노출됐습니다. 회사는 비밀번호와 결제카드 정보는 유출되지 않았다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 AI 에이전트 추정 공격자, 시트릭스 NetScaler 치명적 결함 악용해 설정 탈취</title>
-<link>https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</guid>
-<pubDate>Tue, 15 Dec 2026 22:29:12 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[AI 펜테스트 에이전트로 추정되는 공격자가 시트릭스 NetScaler SVM의 인증 우회 취약점(CVE-2026-141110, CVSS 9.4)을 악용해 6시간 동안 설정 파일 탈취와 바인드 셸 설치를 감행했습니다. 즉시 최신 패치 적용과 관리 인터페이스 접근 제한이 권고됩니다.]]></description>
 </item>
 </channel>
 </rss>
