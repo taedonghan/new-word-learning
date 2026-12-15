@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 22:29:12 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 22:41:43 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇦 🏛️ 캐나다 앨버타 주정부, Azur 랜섬웨어에 523GB 유출 주장</title>
+<link>https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSBbVVBEQVRFXUBhenVy</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSBbVVBEQVRFXUBhenVy</guid>
+<pubDate>Tue, 15 Dec 2026 22:41:43 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 랜섬웨어 조직 Azur가 캐나다 앨버타 주정부를 공격해 인사·재무 개인정보와 Azure 스토리지(415GB), 산불·항공·DB·GitHub 백업 등 총 523GB를 탈취해 유출했다고 주장했습니다(독립 검증 전).]]></description>
+</item>
 <item>
 <title>🇬🇧 🛒 영국 대형 유통사 세인즈버리, 사이버 공격으로 고객정보 노출</title>
 <link>https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 15:40:51 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[엠페라도르(Emperador)가 구찌 웹 플랫폼(UAT 환경 추정)에서 계정 3만2,583건, 임직원 메일 1,819건, 암호화된 카드 6,952건, 주소 2.8만 건을 탈취했다며 60만 달러를 요구했습니다.]]></description>
-</item>
-<item>
-<title>🇮🇹 🛒 프라다 그룹, 이벤트 참가자 2.2만 명·매장 연락처 유출 주장</title>
-<link>https://www.ransomware.live/id/UHJhZGEgR3JvdXBAZW1wZXJhZG9y</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UHJhZGEgR3JvdXBAZW1wZXJhZG9y</guid>
-<pubDate>Tue, 15 Dec 2026 15:40:50 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[엠페라도르(Emperador)가 프라다 그룹(프라다·미우미우 등) 이벤트 참가자 2만2,081명 개인정보(이름·이메일·연락처)와 619개 매장·매니저 연락처 유출을 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
