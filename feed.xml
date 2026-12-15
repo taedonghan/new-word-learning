@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 15:40:48 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 16:24:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 나이트스파이어, CGN코리아홀딩스 353GB 탈취 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210264</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210264</guid>
+<pubDate>Tue, 15 Dec 2026 16:24:37 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[랜섬웨어 조직 나이트스파이어가 국내 발전사업 기업 CGN코리아홀딩스의 발전소 계약·입찰 기밀과 임직원 정보 등 353GB 탈취를 주장했습니다(실제 유출·운영망 침해 여부 미확인).]]></description>
+</item>
 <item>
 <title>🇮🇹 🛒 구찌(Gucci), 계정 3.2만·카드 6,952건 등 DB 유출 주장</title>
 <link>https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 09:40:00 +0900</pubDate>
 <category>보안뉴스</category>
 <description><![CDATA[국가사이버안보센터가 전 세계 AI 악용 해킹과 국내 침해사고 잇따름에 따라 오늘부터 내년 1월 14일까지 사이버 위기경보를 관심에서 주의로 상향했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 제주도시가스 &quot;개인정보 유출 가능성…고객별 확인 어려워&quot;</title>
-<link>https://www.newsis.com/view/NISX20261215_0003908995</link>
-<guid isPermaLink="false">https://www.newsis.com/view/NISX20261215_0003908995</guid>
-<pubDate>Tue, 15 Dec 2026 09:25:07 +0900</pubDate>
-<category>뉴시스</category>
-<description><![CDATA[10일 외부 정보시스템 랜섬웨어 공격으로 성명·연락처·주소·계좌번호 등 고객정보 유출 가능성이 확인됐습니다. 고객별 확인은 불가하며 KISA 신고 후 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
