@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 07:55:55 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:40:14 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 스테이폴리오, 관리자 시스템 해킹으로 고객 개인정보 유출</title>
+<link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE15eXNyWUlsb1VwTll1ZUFLS2REOV9lLThlZ0FlaWo1TEFCLWxPLWFoeU9rcng0LS1FWjNVSFpCVzJaUmZCbE1pUkdORDN6ZDJmMXc?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiUkFVX3lxTE15eXNyWUlsb1VwTll1ZUFLS2REOV9lLThlZ0FlaWo1TEFCLWxPLWFoeU9rcng0LS1FWjNVSFpCVzJaUmZCbE1pUkdORDN6ZDJmMXc?oc=5</guid>
+<pubDate>Wed, 16 Dec 2026 08:40:14 +0900</pubDate>
+<category>한국정경신문</category>
+<description><![CDATA[지난 12일 숙소 플랫폼 스테이폴리오 관리자 시스템에 외부 비정상 접근이 발생해 일부 고객의 이메일과 마일리지 내역이 유출됐습니다. 접속 차단과 관리자 2차인증 적용, KISA 신고를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🛡️ 美 방산 Avionics Test &amp; Analysis 피습 주장</title>
 <link>https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 22:41:43 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신흥 랜섬웨어 조직 Azur가 캐나다 앨버타 주정부를 공격해 인사·재무 개인정보와 Azure 스토리지(415GB), 산불·항공·DB·GitHub 백업 등 총 523GB를 탈취해 유출했다고 주장했습니다(독립 검증 전).]]></description>
-</item>
-<item>
-<title>🇬🇧 🛒 영국 대형 유통사 세인즈버리, 사이버 공격으로 고객정보 노출</title>
-<link>https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/uks-sainsburys-says-customer-data-exposed-in-cyberattack-6717856</guid>
-<pubDate>Tue, 15 Dec 2026 22:29:13 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[영국 2위 슈퍼마켓 체인 세인즈버리(Sainsbury's)의 'Food to Order' 웹사이트가 사이버 공격을 받아 일부 고객 정보가 무단 노출됐습니다. 회사는 비밀번호와 결제카드 정보는 유출되지 않았다고 밝혔습니다.]]></description>
 </item>
 </channel>
 </rss>
