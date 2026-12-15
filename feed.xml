@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 22:54:19 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 23:27:14 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏭 국내 반도체 장비사 피에스케이홀딩스, Qilin 랜섬웨어 피해 목록 등재</title>
+<link>https://www.ransomware.live/id/UFNLIEhvbGRpbmcgR3JvdXAgQ28uLCBMdGRAcWlsaW4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UFNLIEhvbGRpbmcgR3JvdXAgQ28uLCBMdGRAcWlsaW4</guid>
+<pubDate>Tue, 15 Dec 2026 23:27:14 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 Qilin이 국내 반도체 후공정 장비 기업 피에스케이홀딩스(PSK Holdings)를 유출 사이트 피해 목록에 새로 등재했습니다. 구체적인 유출 데이터 규모나 실제 침해 여부는 아직 확인되지 않았습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 오픈소스 배포 플랫폼 Bex 공급망 공격…GitHub Actions 로그로 클라우드·K8s 인증정보 유출</title>
 <link>https://socket.dev/blog/bex-compromise?utm_medium=feed</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 16:39:39 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[반스앤노블이 리뷰·마케팅 협력사(Yotpo) 해킹으로 고객 이름·이메일·주문 내역 등이 유출됐다고 공지하며 사칭 피싱에 주의를 당부했습니다(결제정보 제외).]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 나이트스파이어, CGN코리아홀딩스 353GB 탈취 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210264</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210264</guid>
-<pubDate>Tue, 15 Dec 2026 16:24:37 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[랜섬웨어 조직 나이트스파이어가 국내 발전사업 기업 CGN코리아홀딩스의 발전소 계약·입찰 기밀과 임직원 정보 등 353GB 탈취를 주장했습니다(실제 유출·운영망 침해 여부 미확인).]]></description>
 </item>
 </channel>
 </rss>
