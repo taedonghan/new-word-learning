@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Tue, 15 Dec 2026 18:55:07 +0900</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 20:54:54 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 ✈️ 인천공항 보안 자회사 ERP 서버 랜섬웨어 감염…임직원 정보 유출 우려</title>
+<link>https://www.yna.co.kr/view/AKR20261215184200065</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261215184200065</guid>
+<pubDate>Tue, 15 Dec 2026 20:54:54 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[인천국제공항보안의 위탁 ERP 애플리케이션 서버가 랜섬웨어에 감염돼 전·현직 임직원 주민등록번호·연락처·급여 등 개인정보 유출 가능성이 제기됐습니다. 서버 격리 후 KISA에 신고하고 피해 규모를 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 💻 글로벌 IT 컨설팅 브릴리오, 임직원 2.5만명 개인·금융정보 유출 주장</title>
 <link>https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk</link>
@@ -93,14 +101,6 @@
 <pubDate>Tue, 15 Dec 2026 15:40:47 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 엠페라도르(Emperador)가 미국 국책 모기지 기관 패니메이의 Tableau 분석 시스템에서 개인정보 4만여 건과 계정 4,292건(관리자 26건 포함)을 탈취해 공개했다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇪🇺 🏛️ EU, 프랑스 슈퍼마켓 700곳 냉장설비 교란 이란 사이버부대 제재</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=147997</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=147997</guid>
-<pubDate>Tue, 15 Dec 2026 12:55:18 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[EU 이사회가 슈퍼마켓 700곳과 수력발전소 제어시스템을 교란한 이란 혁명수비대 사이버부대 샤히드 카베와 간부 3명의 자산을 동결하고 입국을 금지했습니다.]]></description>
 </item>
 </channel>
 </rss>
