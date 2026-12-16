@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 04:41:01 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 04:57:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ 美 법무부 긴급알림 시스템 해킹 정황, 직원 정보 유출 우려</title>
+<link>https://bloomingbit.io/feed/news/126746</link>
+<guid isPermaLink="false">https://bloomingbit.io/feed/news/126746</guid>
+<pubDate>Thu, 17 Dec 2026 04:57:34 +0900</pubDate>
+<category>블루밍비트</category>
+<description><![CDATA[NemesIIS 취약점 공격으로 법무부 긴급알림 DB에 침입해 직원 전화번호·문자 내역이 노출됐을 가능성이 제기됐습니다.]]></description>
+</item>
+<item>
+<title>🇫🇷 🏦 프랑스 사모펀드 아디안, CRM 581GB 탈취·1천만달러 요구</title>
+<link>https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I</guid>
+<pubDate>Thu, 17 Dec 2026 04:57:33 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Whitearmor가 투자자 13.5만 명·이메일 23만 건·KYC 등 581GB를 탈취했다며 비트코인 1,000만 달러를 요구했습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 리눅스 'Dirty Wrap' 결함, 루트 탈취·컨테이너 탈출</title>
+<link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</guid>
+<pubDate>Thu, 17 Dec 2026 04:57:32 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[kTLS 결함(CVE-2026-145930)의 PoC가 공개돼 주요 배포판에서 루트 권한 획득과 도커 탈출이 가능합니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 美 특허로펌 HG Law, 고객 특허·소송전략 6,984건 유출</title>
 <link>https://www.ransomware.live/id/aGdsYXcuY29tQDIwMjcgRGF0YWxlYWtz</link>
@@ -77,30 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 04:41:05 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[2027 Dataleaks가 원격치료 인력파견사의 의료진 SSN·암·수술 건강검진과 학교 고객 내역을 공개했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 비롤로지 오스틴, 의료기록·장비 비밀번호 유출</title>
-<link>https://www.ransomware.live/id/dXJvbG9neWF1c3Rpbi5jb21AMjAyNyBEYXRhbGVha3M</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/dXJvbG9neWF1c3Rpbi5jb21AMjAyNyBEYXRhbGVha3M</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:04 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 텍사스 비뇨기과·암센터의 방사선 근접오류 기록과 장비 평문 비밀번호 등 6,569건을 공개했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 업워드 헬스, 환자 3.8만 명 의료·개인정보 유출</title>
-<link>https://www.ransomware.live/id/dXB3YXJkaGVhbHRoLmNvbUAyMDI3IERhdGFsZWFrcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/dXB3YXJkaGVhbHRoLmNvbUAyMDI3IERhdGFsZWFrcw</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:03 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 환자 3.8만 명의 주소·메디케이드 ID·진단과 임신 청구 3.5만 건 등 1.3만 파일을 공개했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 요양시설 투테라, 입소자 진료·SSN 8,823건 유출</title>
-<link>https://www.ransomware.live/id/dHV0ZXJhLmNvbUAyMDI3IERhdGFsZWFrcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/dHV0ZXJhLmNvbUAyMDI3IERhdGFsZWFrcw</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:02 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 입소자 진단·투약·호스피스 기록과 SSN·은행거래 내역 등 8,823개 파일을 공개했습니다.]]></description>
 </item>
 </channel>
 </rss>
