@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 17:26:13 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 18:42:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏢 美 로펌 호글런드, 417GB 유출 주장</title>
+<link>https://www.ransomware.live/id/SG9nbHVuZCAmIE1yb3ppaywgUC5MLkwuQy5AYXVyb3Jh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SG9nbHVuZCAmIE1yb3ppaywgUC5MLkwuQy5AYXVyb3Jh</guid>
+<pubDate>Wed, 16 Dec 2026 18:42:33 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Aurora가 美 로펌 호글런드 파일서버 417GB 탈취를 주장했습니다. 고객 6,481명 SSN·의료·파산기록과 직원 생체정보·급여가 포함됐습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏢 美 스마트홈 인스피리아, 205GB 유출 주장</title>
+<link>https://www.ransomware.live/id/SW5zcGlyaWEsIEluYy5AYXVyb3Jh</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SW5zcGlyaWEsIEluYy5AYXVyb3Jh</guid>
+<pubDate>Wed, 16 Dec 2026 18:42:32 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Aurora가 美 스마트홈 기업 인스피리아의 고객 1,854건 계약·주소·이메일, ERP DB, 임직원 인사·소스코드 등 205GB 탈취를 주장했습니다.]]></description>
+</item>
 <item>
 <title>🇯🇵 💻 NHN 일본 계열사 해킹, 재위탁사 연쇄 유출 확산</title>
 <link>https://www.sedaily.com/article/20127529?ref=naver</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 12:09:44 +0900</pubDate>
 <category>연합뉴스</category>
 <description><![CDATA[지난 13일 외부인의 내부 시스템 비인가 접근으로 일부 이용자의 이메일과 회원번호가 유출된 사실이 확인됐습니다. 공격 IP와 외부 접근을 차단하고 추가 보안 점검을 진행 중입니다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🛒 싱가포르 악기 유통사 Swee Lee, 위탁사 해킹으로 고객정보 유출</title>
-<link>https://www.channelnewsasia.com/singapore/swee-lee-singapore-music-data-breach-6719066</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/swee-lee-singapore-music-data-breach-6719066</guid>
-<pubDate>Wed, 16 Dec 2026 11:39:21 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[서비스 제공업체 시스템이 해킹당해 고객 이름·이메일·전화번호가 외부로 유출됐습니다. 결제·금융정보 및 비밀번호 유출 징후는 없으며 PDPC 신고 및 접근 키 교체를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 온통대전 카드정보 1만 2,259건 유출 가능성… 대전시 긴급 대응</title>
-<link>https://www.daejonilbo.com/news/articleView.html?idxno=2321135</link>
-<guid isPermaLink="false">https://www.daejonilbo.com/news/articleView.html?idxno=2321135</guid>
-<pubDate>Wed, 16 Dec 2026 10:24:29 +0900</pubDate>
-<category>대전일보</category>
-<description><![CDATA[운영사 나이스정보통신 서버가 AI 추정 공격을 받아 온통대전 등 7개 지자체 카드정보 1만 3,516건 유출 가능성이 제기됐습니다. 328명 재발급 권고 및 앱 조회를 시작했습니다.]]></description>
 </item>
 </channel>
 </rss>
