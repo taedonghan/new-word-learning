@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 23:25:00 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:41:06 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇬🇧 🏢 리버풀 FC, 외부업체 요트포 해킹으로 팬 정보 유출</title>
+<link>https://www.topstarnews.net/news/articleView.html?idxno=16302667</link>
+<guid isPermaLink="false">https://www.topstarnews.net/news/articleView.html?idxno=16302667</guid>
+<pubDate>Wed, 16 Dec 2026 23:41:07 +0900</pubDate>
+<category>톱스타뉴스</category>
+<description><![CDATA[리뷰 업체 요트포 침해로 팬 이름·연락처·주소와 일부 주문내역 노출 가능성이 확인됐으며, 비밀번호·결제정보는 영향 없습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🎓 서울과기대, 해킹 일주일 만에 또 개인정보 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029170</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029170</guid>
+<pubDate>Wed, 16 Dec 2026 23:41:06 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[주민번호 마스킹 작업 중 오류로 앞 7자리 동일인 학번 전환이 허용돼 학생 76명이 접속, 성적·장학·학적정보 등이 노출됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 美 로펌 글리슨 플린, 대량 유출 주장</title>
 <link>https://www.ransomware.live/id/R0xFQVNPTiwgRkxZTk4sIEVNSUcgJiBNY0FGRUUsIENIQVJURVJFREByaHlzaWRh</link>
@@ -85,22 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 19:54:56 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Aurora가 스페인 보험사 MUSSAP의 보험청구·계약자·계좌, B2B 마스터키·VPN 키 등 336GB 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 골프존클라우드 해킹, 고객 정보·스코어 유출 우려</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029169</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029169</guid>
-<pubDate>Wed, 16 Dec 2026 18:57:19 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[14일 비정상 접근을 인지한 골프존클라우드가 3일경 고객 이름·전화번호·골프장 이용 및 스코어 정보 유출 가능성을 밝히고 KISA·개보위 신고 후 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 美 로펌 호글런드, 417GB 유출 주장</title>
-<link>https://www.ransomware.live/id/SG9nbHVuZCAmIE1yb3ppaywgUC5MLkwuQy5AYXVyb3Jh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SG9nbHVuZCAmIE1yb3ppaywgUC5MLkwuQy5AYXVyb3Jh</guid>
-<pubDate>Wed, 16 Dec 2026 18:42:33 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Aurora가 美 로펌 호글런드 파일서버 417GB 탈취를 주장했습니다. 고객 6,481명 SSN·의료·파산기록과 직원 생체정보·급여가 포함됐습니다.]]></description>
 </item>
 </channel>
 </rss>
