@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 15:44:48 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 16:10:10 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🛒 바이버, 해외 IP 공격에 고객 615명 개인정보 유출</title>
+<link>https://www.etnews.com/20261216000301</link>
+<guid isPermaLink="false">https://www.etnews.com/20261216000301</guid>
+<pubDate>Wed, 16 Dec 2026 16:10:10 +0900</pubDate>
+<category>전자신문</category>
+<description><![CDATA[명품 시계 거래 플랫폼 바이버가 9일 해외 IP 공격으로 고객 615명의 이름·연락처·이메일 등이 유출되고 172명 추가 유출 가능성도 확인돼 신고 및 개별 통지를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 오라클 DB 24년 만의 치명적 제로데이 'Oracle24Shell' 패치</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210285</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 09:10:33 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신생 조직 Sanguis가 진단 환자 데이터 17만 9,124건(HIV/HCV·신분번호)과 신용카드 전체 정보 8만 9,918건 탈취를 주장했습니다(독립 검증 전).]]></description>
-</item>
-<item>
-<title>🇧🇭 🏥 Sanguis, 바레인 전문병원 환자·왕실 데이터 2만 1천여 건 유출 주장</title>
-<link>https://www.ransomware.live/id/QlNIIEJBSFJBSU4gSE9TUElUQUxAU2FuZ3Vpcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QlNIIEJBSFJBSU4gSE9TUElUQUxAU2FuZ3Vpcw</guid>
-<pubDate>Wed, 16 Dec 2026 09:10:32 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 조직 Sanguis가 바레인 전문병원의 환자 진료기록 2만 1,642건, 국가신분번호 1만 3,694건, 왕실·고위층 424건 탈취를 주장했습니다(독립 검증 전).]]></description>
 </item>
 </channel>
 </rss>
