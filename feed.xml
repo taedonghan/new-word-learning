@@ -4,8 +4,40 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:55:20 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 09:10:31 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇴 🏥 Sanguis, 요르단 의료 커머스 Medxjordan 11만여 건 유출 주장</title>
+<link>https://www.ransomware.live/id/TUVEWEpPUkRBTkBTYW5ndWlz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TUVEWEpPUkRBTkBTYW5ndWlz</guid>
+<pubDate>Wed, 16 Dec 2026 09:10:34 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 조직 Sanguis가 환자 DB 11만 8,479건(이름·진단·위치)과 관리자 해시 7,955건, 활성 관리자 토큰 958개 탈취를 주장했습니다(독립 검증 전).]]></description>
+</item>
+<item>
+<title>🇯🇴 🏥 Sanguis, 요르단 Biolab·PayFort 환자 17만·카드 8만여 건 유출 주장</title>
+<link>https://www.ransomware.live/id/QklPTEFCIC8gUEFZRk9SVEBTYW5ndWlz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QklPTEFCIC8gUEFZRk9SVEBTYW5ndWlz</guid>
+<pubDate>Wed, 16 Dec 2026 09:10:33 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 조직 Sanguis가 진단 환자 데이터 17만 9,124건(HIV/HCV·신분번호)과 신용카드 전체 정보 8만 9,918건 탈취를 주장했습니다(독립 검증 전).]]></description>
+</item>
+<item>
+<title>🇧🇭 🏥 Sanguis, 바레인 전문병원 환자·왕실 데이터 2만 1천여 건 유출 주장</title>
+<link>https://www.ransomware.live/id/QlNIIEJBSFJBSU4gSE9TUElUQUxAU2FuZ3Vpcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QlNIIEJBSFJBSU4gSE9TUElUQUxAU2FuZ3Vpcw</guid>
+<pubDate>Wed, 16 Dec 2026 09:10:32 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 조직 Sanguis가 바레인 전문병원의 환자 진료기록 2만 1,642건, 국가신분번호 1만 3,694건, 왕실·고위층 424건 탈취를 주장했습니다(독립 검증 전).]]></description>
+</item>
+<item>
+<title>🇮🇩 💳 Sanguis, 인도네시아 거래소 Pintu 62만 건·KYC 유출 주장</title>
+<link>https://www.ransomware.live/id/UElOVFUgRklOVEVDSEBTYW5ndWlz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UElOVFUgRklOVEVDSEBTYW5ndWlz</guid>
+<pubDate>Wed, 16 Dec 2026 09:10:31 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 조직 Sanguis가 암호화폐 거래소 Pintu의 운영 DB 62만 건, KYC 신분증 2만 5,404건, 지갑 2만 20개·API 키 2만 5,263개 탈취를 주장했습니다(독립 검증 전).]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 Incransom, 미국 pmp inc 백업·세무·인사정보 13만여 파일 유출 주장</title>
 <link>https://www.ransomware.live/id/cG1wIGluY0BpbmNyYW5zb20</link>
@@ -69,38 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 05:10:08 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[독일 엔진 제조사 DEUTZ의 SerDia 업데이트 인프라가 ARTEX 기반 AI 공격 도구에 침해돼 수백 개 기업 1,000여 대 기기에 정보탈취 악성코드가 배포된 공급망 공격이 확인됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 VMware vCenter 취약점(CVE-2026-123903), CISA 실제 악용(KEV) 등재</title>
-<link>https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203</link>
-<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/vmware-security-advisory-av26-1203</guid>
-<pubDate>Wed, 16 Dec 2026 04:09:37 +0900</pubDate>
-<category>Canadian Centre for Cyber Security</category>
-<description><![CDATA[미국 CISA가 15일 VMware Cloud Foundation·vSphere·vCenter(7.0~9.1.x)에 영향을 미치는 취약점 CVE-2026-123903을 실제 야생 악용 목록(KEV)에 추가했으며, 캐나다 사이버보안센터도 최신 보안 패치 적용을 권고했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 피싱 키트 'Hostile Harbor', Microsoft 365 계정 2,800여 개 자동 탈취</title>
-<link>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</guid>
-<pubDate>Wed, 16 Dec 2026 01:27:15 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[Huntress가 공개한 AiTM 피싱 키트 'Hostile Harbor'가 265개 조직의 Microsoft 365 계정 2,800여 개를 탈취했으며, MFA 통과 후 최소 18초 만에 공격자 인증기(NO_DEVICE)를 등록해 접근을 유지했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 트렌드마이크로, MS IIS 'NemesIIS' 취약점 공격으로 파트너 포털 고객정보 유출</title>
-<link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</guid>
-<pubDate>Wed, 16 Dec 2026 01:12:25 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[보안기업 트렌드마이크로가 MS IIS 'NemesIIS(CVE-2026-142748)' 공격으로 파트너 포털 고객 이름·회사명·이메일·아이디·비밀번호가 유출돼 비밀번호를 초기화하고 당국에 신고했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 국내 반도체 장비사 피에스케이홀딩스, Qilin 랜섬웨어 피해 목록 등재</title>
-<link>https://www.ransomware.live/id/UFNLIEhvbGRpbmcgR3JvdXAgQ28uLCBMdGRAcWlsaW4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UFNLIEhvbGRpbmcgR3JvdXAgQ28uLCBMdGRAcWlsaW4</guid>
-<pubDate>Tue, 15 Dec 2026 23:27:14 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 Qilin이 국내 반도체 후공정 장비 기업 피에스케이홀딩스(PSK Holdings)를 유출 사이트 피해 목록에 새로 등재했습니다. 구체적인 유출 데이터 규모나 실제 침해 여부는 아직 확인되지 않았습니다.]]></description>
 </item>
 </channel>
 </rss>
