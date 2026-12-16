@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 13:54:27 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 14:41:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🏢 싱가포르 여행사 찬브라더스, 제3자 서버 침해로 고객 약 8만 명 개인정보 유출</title>
+<link>https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566</guid>
+<pubDate>Wed, 16 Dec 2026 14:41:48 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[예약 시스템 지원 외부 업체 서버 무단 접근으로 여권 정보·이메일·연락처가 노출됐습니다(카드·계좌 제외, 5% 외국 여권). 접근 차단 후 PDPC 신고 및 조사가 진행 중입니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏛️ 예탁원, 12월 8일 해킹 당시 전자투표 시스템도 127회 공격받아</title>
 <link>https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690149.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 08:55:21 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 Incransom이 pmp inc의 QuickBooks 회계(23GB)·고객 문서(36GB)·세금신고서·인사·은행 데이터 등 13만 3,822개 파일 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 본죽 운영사 본아이에프, 임직원 개인정보 유출 가능성 확인</title>
-<link>https://www.mk.co.kr/article/12235269</link>
-<guid isPermaLink="false">https://www.mk.co.kr/article/12235269</guid>
-<pubDate>Wed, 16 Dec 2026 08:55:20 +0900</pubDate>
-<category>매일경제</category>
-<description><![CDATA[지난 12일 랜섬웨어 침해로 임직원 성명·생년월일·연락처·주소·암호화된 주민번호 유출 가능성이 확인돼 KISA 신고와 긴급 차단을 진행했습니다.]]></description>
 </item>
 </channel>
 </rss>
