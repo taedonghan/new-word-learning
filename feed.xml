@@ -4,8 +4,56 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 21:13:38 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 23:10:03 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇪 🏢 UAE 가가시 그룹, 채용 DB·관리자 키 유출 주장</title>
+<link>https://www.ransomware.live/id/R0FSR0FTSCBHUk9VUEBTYW5ndWlz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/R0FSR0FTSCBHUk9VUEBTYW5ndWlz</guid>
+<pubDate>Wed, 16 Dec 2026 23:10:08 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Sanguis가 이력서 204건·통화녹음 20건과 Supabase 전체 관리자 키 탈취를 주장하며 15만달러를 요구했습니다.]]></description>
+</item>
+<item>
+<title>🇦🇪 🏢 UAE 알시라위 그룹, 프로젝트·고객 DB 유출 주장</title>
+<link>https://www.ransomware.live/id/QUwgU0hJUkFXSSBHUk9VUEBTYW5ndWlz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QUwgU0hJUkFXSSBHUk9VUEBTYW5ndWlz</guid>
+<pubDate>Wed, 16 Dec 2026 23:10:07 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Sanguis가 임직원 148명·고객 1,447명 정보와 헬프데스크 티켓 등 7.6만건 탈취를 주장하며 15만달러를 요구했습니다.]]></description>
+</item>
+<item>
+<title>🇦🇪 🏢 UAE 알리앤손스, 임직원 9,157명 인사 DB 유출 주장</title>
+<link>https://www.ransomware.live/id/QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM</guid>
+<pubDate>Wed, 16 Dec 2026 23:10:06 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Sanguis가 임직원 9,157명의 이메일·연락처와 관리자·임원 인증 토큰 탈취를 주장하며 20만달러를 요구했습니다.]]></description>
+</item>
+<item>
+<title>🇸🇦 🏭 사우디 라와비 홀딩, 협력사 포털 DB 유출 주장</title>
+<link>https://www.ransomware.live/id/UkFXQUJJIEhPTERJTkdAU2FuZ3Vpcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UkFXQUJJIEhPTERJTkdAU2FuZ3Vpcw</guid>
+<pubDate>Wed, 16 Dec 2026 23:10:05 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Sanguis가 협력사 1,456곳 정보와 송장 14만행, 사업자·세무서류 2,146건 탈취를 주장하며 30만달러를 요구했습니다.]]></description>
+</item>
+<item>
+<title>🇦🇪 🛒 UAE 찰허브 그룹, 8개국 온보딩 DB 유출 주장</title>
+<link>https://www.ransomware.live/id/Q0hBTEhPVUIgR1JPVVBAU2FuZ3Vpcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q0hBTEhPVUIgR1JPVVBAU2FuZ3Vpcw</guid>
+<pubDate>Wed, 16 Dec 2026 23:10:04 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Sanguis가 8개국 임직원 1,827명과 온보딩 DB 1.6만행, 관리자 계정 탈취를 주장하며 22일까지 협상을 요구했습니다.]]></description>
+</item>
+<item>
+<title>🇦🇪 🏢 UAE 아이와, 지원자 6만6천명 채용 DB 유출 주장</title>
+<link>https://www.ransomware.live/id/RVlFV0EgUkVDUlVJVE1FTlRAU2FuZ3Vpcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RVlFV0EgUkVDUlVJVE1FTlRAU2FuZ3Vpcw</guid>
+<pubDate>Wed, 16 Dec 2026 23:10:03 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 조직 Sanguis가 지원자 6만6천여 명의 연락처·이력서 8만8천건 등 채용 DB 탈취를 주장하며 25만달러를 요구했습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 Redis CI 계정 탈취, 비밀값 덤프 27건 푸시</title>
 <link>https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline</link>
@@ -53,54 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 18:42:32 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Aurora가 美 스마트홈 기업 인스피리아의 고객 1,854건 계약·주소·이메일, ERP DB, 임직원 인사·소스코드 등 205GB 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 💻 NHN 일본 계열사 해킹, 재위탁사 연쇄 유출 확산</title>
-<link>https://www.sedaily.com/article/20127529?ref=naver</link>
-<guid isPermaLink="false">https://www.sedaily.com/article/20127529?ref=naver</guid>
-<pubDate>Wed, 16 Dec 2026 17:26:12 +0900</pubDate>
-<category>서울경제</category>
-<description><![CDATA[NHN테코러스 해킹으로 메일 중계 고객사 34곳과 재위탁사(이그랜트) 고객사들에서 이메일·ID·해시 비밀번호 유출 공지가 잇따르며 AWS 이전 등 피해가 확산 중입니다.]]></description>
-</item>
-<item>
-<title>🇩🇰 🏥 덴마크 제약사 룬드벡, DB·백업 유출 주장</title>
-<link>https://www.ransomware.live/id/TFVOREJFQ0sgKEguIExVTkRCRUNLIEEvUylAVGVtcGVzdA</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TFVOREJFQ0sgKEguIExVTkRCRUNLIEEvUylAVGVtcGVzdA</guid>
-<pubDate>Wed, 16 Dec 2026 16:26:10 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 조직 Tempest가 룬드벡 Azure SQL 백업 620건(38만 행)과 평문 비밀번호·Git 저장소 등을 탈취했다고 주장했습니다(미검증).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 美 메이요 클리닉 헌혈자 9만7천 명 유출 주장</title>
-<link>https://www.ransomware.live/id/TUFZTyBDTElOSUMgKFJPQ0hFU1RFUilAVGVtcGVzdA</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TUFZTyBDTElOSUMgKFJPQ0hFU1RFUilAVGVtcGVzdA</guid>
-<pubDate>Wed, 16 Dec 2026 16:26:09 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 조직 Tempest가 메이요 클리닉 헌혈자 9만7,019명의 이름·주소·혈액형 등 27년 치 기록을 탈취·유출했다고 주장했습니다(미검증).]]></description>
-</item>
-<item>
-<title>🌐 💻 ONLYOFFICE·vCenter 결함, CISA KEV 등재</title>
-<link>https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</guid>
-<pubDate>Wed, 16 Dec 2026 16:26:08 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[미국 CISA가 실제 악용 중인 ONLYOFFICE(CVE-2026-142119)와 vCenter 결함을 KEV에 추가했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 바이버, 해외 IP 공격에 고객 615명 개인정보 유출</title>
-<link>https://www.etnews.com/20261216000301</link>
-<guid isPermaLink="false">https://www.etnews.com/20261216000301</guid>
-<pubDate>Wed, 16 Dec 2026 16:10:10 +0900</pubDate>
-<category>전자신문</category>
-<description><![CDATA[명품 시계 거래 플랫폼 바이버가 9일 해외 IP 공격으로 고객 615명의 이름·연락처·이메일 등이 유출되고 172명 추가 유출 가능성도 확인돼 신고 및 개별 통지를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 오라클 DB 24년 만의 치명적 제로데이 'Oracle24Shell' 패치</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210285</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210285</guid>
-<pubDate>Wed, 16 Dec 2026 15:44:48 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[티오리가 오라클 DB(9.2~23.26)에서 인증 없이 원격 코드 실행이 가능한 취약점(CVE-2026-127507, CVSS 9.8)을 발견해 공식 패치가 진행됐습니다.]]></description>
 </item>
 </channel>
 </rss>
