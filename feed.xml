@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 16:26:08 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 17:26:13 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇯🇵 💻 NHN 일본 계열사 해킹, 재위탁사 연쇄 유출 확산</title>
+<link>https://www.sedaily.com/article/20127529?ref=naver</link>
+<guid isPermaLink="false">https://www.sedaily.com/article/20127529?ref=naver</guid>
+<pubDate>Wed, 16 Dec 2026 17:26:12 +0900</pubDate>
+<category>서울경제</category>
+<description><![CDATA[NHN테코러스 해킹으로 메일 중계 고객사 34곳과 재위탁사(이그랜트) 고객사들에서 이메일·ID·해시 비밀번호 유출 공지가 잇따르며 AWS 이전 등 피해가 확산 중입니다.]]></description>
+</item>
 <item>
 <title>🇩🇰 🏥 덴마크 제약사 룬드벡, DB·백업 유출 주장</title>
 <link>https://www.ransomware.live/id/TFVOREJFQ0sgKEguIExVTkRCRUNLIEEvUylAVGVtcGVzdA</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 10:24:29 +0900</pubDate>
 <category>대전일보</category>
 <description><![CDATA[운영사 나이스정보통신 서버가 AI 추정 공격을 받아 온통대전 등 7개 지자체 카드정보 1만 3,516건 유출 가능성이 제기됐습니다. 328명 재발급 권고 및 앱 조회를 시작했습니다.]]></description>
-</item>
-<item>
-<title>🇦🇺 🛒 호주 패션 리테일 Universal Store, 고객·직원 정보 유출</title>
-<link>https://www.channelnewsasia.com/business/australias-universal-store-reports-cyber-breach-involving-customer-employee-data-6719031</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/business/australias-universal-store-reports-cyber-breach-involving-customer-employee-data-6719031</guid>
-<pubDate>Wed, 16 Dec 2026 10:11:06 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[호주 패션 리테일 Universal Store가 외부 비인가자의 고객·직원 개인정보 DB 접근을 확인해 피해 범위를 조사하고 당사자에게 안내 중이라고 밝혔습니다.]]></description>
 </item>
 </channel>
 </rss>
