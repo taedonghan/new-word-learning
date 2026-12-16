@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 04:57:32 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 05:55:52 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 포티웹 결함 악용, 비인가 관리자 생성</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/</guid>
+<pubDate>Thu, 17 Dec 2026 05:55:52 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[인증우회(CVE-2026-142383) 악용으로 설정 탈취가 포착됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ 美 법무부 긴급알림 시스템 해킹 정황, 직원 정보 유출 우려</title>
 <link>https://bloomingbit.io/feed/news/126746</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 04:41:06 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[2027 Dataleaks가 영국 로펌의 노무분쟁·민원 사건 811건과 신탁계좌 SQL·미승인 예산 자료를 공개했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 美 보코비전, 의료진 SSN·건강검진 8,109건 유출</title>
-<link>https://www.ransomware.live/id/dm9jb3Zpc2lvbi5jb21AMjAyNyBEYXRhbGVha3M</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/dm9jb3Zpc2lvbi5jb21AMjAyNyBEYXRhbGVha3M</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:05 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 원격치료 인력파견사의 의료진 SSN·암·수술 건강검진과 학교 고객 내역을 공개했습니다.]]></description>
 </item>
 </channel>
 </rss>
