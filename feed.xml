@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 10:24:29 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:39:21 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🛒 싱가포르 악기 유통사 Swee Lee, 위탁사 해킹으로 고객정보 유출</title>
+<link>https://www.channelnewsasia.com/singapore/swee-lee-singapore-music-data-breach-6719066</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/swee-lee-singapore-music-data-breach-6719066</guid>
+<pubDate>Wed, 16 Dec 2026 11:39:21 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[서비스 제공업체 시스템이 해킹당해 고객 이름·이메일·전화번호가 외부로 유출됐습니다. 결제·금융정보 및 비밀번호 유출 징후는 없으며 PDPC 신고 및 접근 키 교체를 마쳤습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 온통대전 카드정보 1만 2,259건 유출 가능성… 대전시 긴급 대응</title>
 <link>https://www.daejonilbo.com/news/articleView.html?idxno=2321135</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 07:55:55 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 Incransom이 미국 항공전자 시험·분석 기업을 침해해 F-35·F-16 전투기 개발 자료, 정부 계약, 소프트웨어 소스코드를 탈취했다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 CJ대한통운 '오네' 챗봇 개인정보 유출 공식 확인</title>
-<link>https://www.cjlogistics.com/ko/newsroom/notice/NR_00001417</link>
-<guid isPermaLink="false">https://www.cjlogistics.com/ko/newsroom/notice/NR_00001417</guid>
-<pubDate>Wed, 16 Dec 2026 06:55:03 +0900</pubDate>
-<category>CJ대한통운</category>
-<description><![CDATA[11월 오네 챗봇 비정상 접근 분석 결과 유출이 확인돼 인수인 이름·동 단위 주소와 일부 전화번호가 포함됐으며, 정확한 규모는 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
