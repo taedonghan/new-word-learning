@@ -4,103 +4,103 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 08:09:55 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 08:42:49 +0900</lastBuildDate>
 <ttl>15</ttl>
 <item>
-<title>🇰🇷 🎓 겟스마트 해킹, 회원·인사정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210290</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210290</guid>
-<pubDate>Thu, 17 Dec 2026 08:09:55 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[외부 클라우드 관리 서비스 해킹으로 유출된 접근 키가 악용돼 회원 기본정보와 사번·부서·직급·시험 성적·학습 기록 등이 유출됐습니다.]]></description>
-</item>
-<item>
-<title>🇨🇭 🛒 스위스 시계 오메가, 고객정보 유출</title>
-<link>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</guid>
-<pubDate>Thu, 17 Dec 2026 07:42:45 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[제3자 모듈 해킹으로 2017~21년 주문자 성명·이메일·전화·구매액 유출. 피싱 주의.]]></description>
-</item>
-<item>
-<title>🌐 💳 바이비트 카드 결제사 스레드 해킹, 개인정보 유출</title>
-<link>https://coinness.com/news/1179693</link>
-<guid isPermaLink="false">https://coinness.com/news/1179693</guid>
-<pubDate>Thu, 17 Dec 2026 06:40:04 +0900</pubDate>
-<category>코인니스</category>
-<description><![CDATA[바이비트 카드 제3자 결제업체 스레드(Thredd) 침해로 일부 이용자 이름·이메일·배송 주소·전화번호가 유출됐습니다. 바이비트는 계정과 자산은 안전하다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🇮🇪 🏢 호스텔월드 해킹, 투숙객 예약정보 유출</title>
-<link>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</guid>
-<pubDate>Thu, 17 Dec 2026 06:40:03 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[시스템 취약점으로 성명·이메일·전화·예약 내역이 유출돼 왓츠앱 피싱에 악용 중입니다.]]></description>
-</item>
-<item>
-<title>🇧🇷 💳 브라질 결제플랫폼 Braip 해킹 주장</title>
-<link>https://www.ransomware.live/id/QnJhaXBAcmh5c2lkYQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QnJhaXBAcmh5c2lkYQ</guid>
-<pubDate>Thu, 17 Dec 2026 06:25:09 +0900</pubDate>
+<title>🇺🇸 🏢 미 테일러드 매니지먼트, 급여·검사 유출 주장</title>
+<link>https://www.ransomware.live/id/dGFpbG9yZWRtYW5hZ2VtZW50LmNvbUAyMDI3IERhdGFsZWFrcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/dGFpbG9yZWRtYW5hZ2VtZW50LmNvbUAyMDI3IERhdGFsZWFrcw</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:12 +0900</pubDate>
 <category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 Rhysida가 브라질 플랫폼 Braip을 공격해 110만 건 출금 내역, 계좌·납세번호(CPF/CNPJ) 15,006건, 직원 계정 해시 등 대규모 금융·개인정보 탈취를 주장했습니다.]]></description>
+<description><![CDATA[2027 Dataleaks가 파견직 6,159명 약물검사 결과와 생년월일·급여·계좌 등 10,012개 파일 유출을 공개했습니다.]]></description>
 </item>
 <item>
-<title>🌐 💻 포티웹 결함 악용, 비인가 관리자 생성</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/</guid>
-<pubDate>Thu, 17 Dec 2026 05:55:52 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[인증우회(CVE-2026-142383) 악용으로 설정 탈취가 포착됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ 美 법무부 긴급알림 시스템 해킹 정황, 직원 정보 유출 우려</title>
-<link>https://bloomingbit.io/feed/news/126746</link>
-<guid isPermaLink="false">https://bloomingbit.io/feed/news/126746</guid>
-<pubDate>Thu, 17 Dec 2026 04:57:34 +0900</pubDate>
-<category>블루밍비트</category>
-<description><![CDATA[NemesIIS 취약점 공격으로 법무부 긴급알림 DB에 침입해 직원 전화번호·문자 내역이 노출됐을 가능성이 제기됐습니다.]]></description>
-</item>
-<item>
-<title>🇫🇷 🏦 프랑스 사모펀드 아디안, CRM 581GB 탈취·1천만달러 요구</title>
-<link>https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I</guid>
-<pubDate>Thu, 17 Dec 2026 04:57:33 +0900</pubDate>
+<title>🇺🇸 🏥 미 세인트 메리스 병원, 환자·직원 유출 주장</title>
+<link>https://www.ransomware.live/id/c3RtYXJ5c21haW5lLmNvbUAyMDI3IERhdGFsZWFrcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/c3RtYXJ5c21haW5lLmNvbUAyMDI3IERhdGFsZWFrcw</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:11 +0900</pubDate>
 <category>Ransomware.live</category>
-<description><![CDATA[Whitearmor가 투자자 13.5만 명·이메일 23만 건·KYC 등 581GB를 탈취했다며 비트코인 1,000만 달러를 요구했습니다.]]></description>
+<description><![CDATA[2027 Dataleaks가 환자 11.6만 건 진단·주소와 직원 1,555명 백신 기록 등 10,806개 파일 유출을 공개했습니다.]]></description>
 </item>
 <item>
-<title>🌐 💻 리눅스 'Dirty Wrap' 결함, 루트 탈취·컨테이너 탈출</title>
-<link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</guid>
-<pubDate>Thu, 17 Dec 2026 04:57:32 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[kTLS 결함(CVE-2026-145930)의 PoC가 공개돼 주요 배포판에서 루트 권한 획득과 도커 탈출이 가능합니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 美 특허로펌 HG Law, 고객 특허·소송전략 6,984건 유출</title>
-<link>https://www.ransomware.live/id/aGdsYXcuY29tQDIwMjcgRGF0YWxlYWtz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/aGdsYXcuY29tQDIwMjcgRGF0YWxlYWtz</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:13 +0900</pubDate>
+<title>🇬🇧 ⚖️ 영국 슬레이터&amp;고든, 의뢰인 의료 유출 주장</title>
+<link>https://www.ransomware.live/id/c2xhdGVyZ29yZG9uLmNvLnVrQDIwMjcgRGF0YWxlYWtz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/c2xhdGVyZ29yZG9uLmNvLnVrQDIwMjcgRGF0YWxlYWtz</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:10 +0900</pubDate>
 <category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 고객 특허 포트폴리오 4,783건과 1만여 건 특허심판·라이선스 협상 기밀을 공개했습니다.]]></description>
+<description><![CDATA[2027 Dataleaks가 의뢰인 4,317명의 주소·생년월일·진료·사망 기록 등 14,370개 파일 유출을 공개했습니다.]]></description>
 </item>
 <item>
-<title>🇦🇺 🏥 호주 히어링 오스트레일리아, 소아진단·예약 13만행 유출</title>
-<link>https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:12 +0900</pubDate>
+<title>🇺🇸 🛡️ 미 보안감사사 셸먼, 취약점·회계 유출 주장</title>
+<link>https://www.ransomware.live/id/c2NoZWxsbWFuLmNvbUAyMDI3IERhdGFsZWFrcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/c2NoZWxsbWFuLmNvbUAyMDI3IERhdGFsZWFrcw</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:09 +0900</pubDate>
 <category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 예약 5.9만 행·바우처 7.6만 행과 소아 청력진단·시스템 비밀번호를 공개했습니다.]]></description>
+<description><![CDATA[2027 Dataleaks가 고객사 미조치 취약점 호스트 정보와 회계 전표 106만 건 등 5,489개 파일 유출을 공개했습니다.]]></description>
 </item>
 <item>
-<title>🇬🇧 🏢 英 HCR 로펌, 부동산 거래·채무·복구문서 유출</title>
-<link>https://www.ransomware.live/id/aGNybGF3LmNvbUAyMDI3IERhdGFsZWFrcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/aGNybGF3LmNvbUAyMDI3IERhdGFsZWFrcw</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:11 +0900</pubDate>
+<title>🇬🇧 ⚖️ 영국 로펌 RWK 굿맨, 의료과실 유출 주장</title>
+<link>https://www.ransomware.live/id/cndrZ29vZG1hbi5jb21AMjAyNyBEYXRhbGVha3M</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/cndrZ29vZG1hbi5jb21AMjAyNyBEYXRhbGVha3M</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:08 +0900</pubDate>
 <category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 부동산 거래 255건 고객정보와 채무대장, 은행정보 및 재해복구 플레이북 4,958건을 공개했습니다.]]></description>
+<description><![CDATA[2027 Dataleaks가 뇌·척추 손상 소송 의뢰인 진료 기록과 최대 3,500만 파운드 합의금 유출을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🌐 ⚖️ 글로벌 IP 로펌 라우스, 영업비밀 유출 주장</title>
+<link>https://www.ransomware.live/id/cm91c2UuY29tQDIwMjcgRGF0YWxlYWtz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/cm91c2UuY29tQDIwMjcgRGF0YWxlYWtz</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:07 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 고객 사건 6,997건과 비공개 영업비밀·소송 합의 등 33,551개 파일 유출을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🇩🇰 🏢 덴마크 람볼, 프로젝트 원가·직원 유출 주장</title>
+<link>https://www.ransomware.live/id/cmFtYm9sbC5jb21AMjAyNyBEYXRhbGVha3M</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/cmFtYm9sbC5jb21AMjAyNyBEYXRhbGVha3M</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:06 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 런던·중동 프로젝트 매출·원가와 안전보건 담당 직원 연락처 유출을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🌐 💳 투자사 파트리아, 투자자 계좌·여권 유출 주장</title>
+<link>https://www.ransomware.live/id/cGF0cmlhLmNvbUAyMDI3IERhdGFsZWFrcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/cGF0cmlhLmNvbUAyMDI3IERhdGFsZWFrcw</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:05 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 370여 투자자 계좌·11만 건 은행 거래와 직원 연봉, 여권 사본 유출을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏢 미 설계사 파크힐, 직원 연봉·계약 유출 주장</title>
+<link>https://www.ransomware.live/id/cGFya2hpbGwuY29tQDIwMjcgRGF0YWxlYWtz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/cGFya2hpbGwuY29tQDIwMjcgRGF0YWxlYWtz</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:04 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 직원 1,829명 연봉·원가와 공공 프로젝트 2.6만 건의 수익성 내역 유출을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🌐 🏢 페이지 이그제큐티브, 후보자 연봉 유출 주장</title>
+<link>https://www.ransomware.live/id/cGFnZWV4ZWN1dGl2ZS5jb21AMjAyNyBEYXRhbGVha3M</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/cGFnZWV4ZWN1dGl2ZS5jb21AMjAyNyBEYXRhbGVha3M</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:03 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 후보자 7.8만 건 연봉·면접 노트와 탈락자 주소 등 14,987개 파일 유출을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏥 미 노스 쇼어 헬스케어, 환자·SSN 유출 주장</title>
+<link>https://www.ransomware.live/id/bnNob3JlaGMuY29tQDIwMjcgRGF0YWxlYWtz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/bnNob3JlaGMuY29tQDIwMjcgRGF0YWxlYWtz</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:02 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 입소자 진료 기록 9,469건과 직원 318명 SSN·계좌 등 12,649개 파일 유출을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🌐 💳 결제사 나약스, 가맹점·과금 오류 유출 주장</title>
+<link>https://www.ransomware.live/id/bmF5YXguY29tQDIwMjcgRGF0YWxlYWtz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/bmF5YXguY29tQDIwMjcgRGF0YWxlYWtz</guid>
+<pubDate>Thu, 17 Dec 2026 08:43:01 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 가맹점 1.9만 곳 연락처와 15만 건 중복 과금 장애 보고서 등 9,303개 파일 유출을 공개했습니다.]]></description>
 </item>
 </channel>
 </rss>
