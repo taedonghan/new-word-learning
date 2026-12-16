@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 15:10:49 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 15:44:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 오라클 DB 24년 만의 치명적 제로데이 'Oracle24Shell' 패치</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210285</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210285</guid>
+<pubDate>Wed, 16 Dec 2026 15:44:48 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[티오리가 오라클 DB(9.2~23.26)에서 인증 없이 원격 코드 실행이 가능한 취약점(CVE-2026-127507, CVSS 9.8)을 발견해 공식 패치가 진행됐습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 효성에프엠에스 해킹 여파로 메뉴잇 고객정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210284</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 09:10:32 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신생 조직 Sanguis가 바레인 전문병원의 환자 진료기록 2만 1,642건, 국가신분번호 1만 3,694건, 왕실·고위층 424건 탈취를 주장했습니다(독립 검증 전).]]></description>
-</item>
-<item>
-<title>🇮🇩 💳 Sanguis, 인도네시아 거래소 Pintu 62만 건·KYC 유출 주장</title>
-<link>https://www.ransomware.live/id/UElOVFUgRklOVEVDSEBTYW5ndWlz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UElOVFUgRklOVEVDSEBTYW5ndWlz</guid>
-<pubDate>Wed, 16 Dec 2026 09:10:31 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 조직 Sanguis가 암호화폐 거래소 Pintu의 운영 DB 62만 건, KYC 신분증 2만 5,404건, 지갑 2만 20개·API 키 2만 5,263개 탈취를 주장했습니다(독립 검증 전).]]></description>
 </item>
 </channel>
 </rss>
