@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 14:41:48 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 15:10:49 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 효성에프엠에스 해킹 여파로 메뉴잇 고객정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210284</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210284</guid>
+<pubDate>Wed, 16 Dec 2026 15:10:49 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[효성FMS 해킹 여파로 위탁사 메뉴잇 정기결제 고객의 성명·연락처·마스킹 계좌·카드번호 등이 유출됐습니다. 효성FMS 측 데이터 삭제로 피해자 특정이 지연되고 있습니다.]]></description>
+</item>
 <item>
 <title>🇸🇬 🏢 싱가포르 여행사 찬브라더스, 제3자 서버 침해로 고객 약 8만 명 개인정보 유출</title>
 <link>https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 09:10:31 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[신생 조직 Sanguis가 암호화폐 거래소 Pintu의 운영 DB 62만 건, KYC 신분증 2만 5,404건, 지갑 2만 20개·API 키 2만 5,263개 탈취를 주장했습니다(독립 검증 전).]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 Incransom, 미국 pmp inc 백업·세무·인사정보 13만여 파일 유출 주장</title>
-<link>https://www.ransomware.live/id/cG1wIGluY0BpbmNyYW5zb20</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/cG1wIGluY0BpbmNyYW5zb20</guid>
-<pubDate>Wed, 16 Dec 2026 08:55:21 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 Incransom이 pmp inc의 QuickBooks 회계(23GB)·고객 문서(36GB)·세금신고서·인사·은행 데이터 등 13만 3,822개 파일 탈취를 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
