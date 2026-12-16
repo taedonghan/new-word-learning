@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 20:42:52 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 21:13:38 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Redis CI 계정 탈취, 비밀값 덤프 27건 푸시</title>
+<link>https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline</link>
+<guid isPermaLink="false">https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline</guid>
+<pubDate>Wed, 16 Dec 2026 21:13:38 +0900</pubDate>
+<category>StepSecurity</category>
+<description><![CDATA[엔지니어 2명의 깃허브 계정이 탈취돼 9개 저장소에 비밀값 덤프 워크플로우가 푸시됐습니다. 패키지 서명 환경도 포함됐으나 배포물 변조는 아직 없습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 SAP NetWeaver 만점 결함 악용</title>
 <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 15:44:48 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[티오리가 오라클 DB(9.2~23.26)에서 인증 없이 원격 코드 실행이 가능한 취약점(CVE-2026-127507, CVSS 9.8)을 발견해 공식 패치가 진행됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 효성에프엠에스 해킹 여파로 메뉴잇 고객정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210284</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210284</guid>
-<pubDate>Wed, 16 Dec 2026 15:10:49 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[효성FMS 해킹 여파로 위탁사 메뉴잇 정기결제 고객의 성명·연락처·마스킹 계좌·카드번호 등이 유출됐습니다. 효성FMS 측 데이터 삭제로 피해자 특정이 지연되고 있습니다.]]></description>
 </item>
 </channel>
 </rss>
