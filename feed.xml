@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 12:09:44 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 13:54:27 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏛️ 예탁원, 12월 8일 해킹 당시 전자투표 시스템도 127회 공격받아</title>
+<link>https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690149.html</link>
+<guid isPermaLink="false">https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690149.html</guid>
+<pubDate>Wed, 16 Dec 2026 13:54:27 +0900</pubDate>
+<category>TV조선</category>
+<description><![CDATA[지난 8일 한국예탁결제원 해킹 사고 당시 7개국 IP에서 전자투표 시스템에도 127회 공격 시도가 있었던 것으로 확인됐습니다. 예탁원은 공격 성공은 없었다고 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🎮 스마일게이트, 외부 비인가 접근으로 이용자 이메일·회원번호 유출</title>
 <link>https://www.yna.co.kr/view/AKR20261216097400017</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 08:55:20 +0900</pubDate>
 <category>매일경제</category>
 <description><![CDATA[지난 12일 랜섬웨어 침해로 임직원 성명·생년월일·연락처·주소·암호화된 주민번호 유출 가능성이 확인돼 KISA 신고와 긴급 차단을 진행했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 스테이폴리오, 관리자 시스템 해킹으로 고객 개인정보 유출</title>
-<link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE15eXNyWUlsb1VwTll1ZUFLS2REOV9lLThlZ0FlaWo1TEFCLWxPLWFoeU9rcng0LS1FWjNVSFpCVzJaUmZCbE1pUkdORDN6ZDJmMXc?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiUkFVX3lxTE15eXNyWUlsb1VwTll1ZUFLS2REOV9lLThlZ0FlaWo1TEFCLWxPLWFoeU9rcng0LS1FWjNVSFpCVzJaUmZCbE1pUkdORDN6ZDJmMXc?oc=5</guid>
-<pubDate>Wed, 16 Dec 2026 08:40:14 +0900</pubDate>
-<category>한국정경신문</category>
-<description><![CDATA[지난 12일 숙소 플랫폼 스테이폴리오 관리자 시스템에 외부 비정상 접근이 발생해 일부 고객의 이메일과 마일리지 내역이 유출됐습니다. 접속 차단과 관리자 2차인증 적용, KISA 신고를 마쳤습니다.]]></description>
 </item>
 </channel>
 </rss>
