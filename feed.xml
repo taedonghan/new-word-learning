@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 18:42:32 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 18:57:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 골프존클라우드 해킹, 고객 정보·스코어 유출 우려</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029169</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029169</guid>
+<pubDate>Wed, 16 Dec 2026 18:57:19 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[14일 비정상 접근을 인지한 골프존클라우드가 3일경 고객 이름·전화번호·골프장 이용 및 스코어 정보 유출 가능성을 밝히고 KISA·개보위 신고 후 조사 중입니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 美 로펌 호글런드, 417GB 유출 주장</title>
 <link>https://www.ransomware.live/id/SG9nbHVuZCAmIE1yb3ppaywgUC5MLkwuQy5AYXVyb3Jh</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 13:54:27 +0900</pubDate>
 <category>TV조선</category>
 <description><![CDATA[지난 8일 한국예탁결제원 해킹 사고 당시 7개국 IP에서 전자투표 시스템에도 127회 공격 시도가 있었던 것으로 확인됐습니다. 예탁원은 공격 성공은 없었다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎮 스마일게이트, 외부 비인가 접근으로 이용자 이메일·회원번호 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261216097400017</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261216097400017</guid>
-<pubDate>Wed, 16 Dec 2026 12:09:44 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[지난 13일 외부인의 내부 시스템 비인가 접근으로 일부 이용자의 이메일과 회원번호가 유출된 사실이 확인됐습니다. 공격 IP와 외부 접근을 차단하고 추가 보안 점검을 진행 중입니다.]]></description>
 </item>
 </channel>
 </rss>
