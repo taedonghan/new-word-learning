@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 11:39:21 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 12:09:44 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🎮 스마일게이트, 외부 비인가 접근으로 이용자 이메일·회원번호 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261216097400017</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261216097400017</guid>
+<pubDate>Wed, 16 Dec 2026 12:09:44 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[지난 13일 외부인의 내부 시스템 비인가 접근으로 일부 이용자의 이메일과 회원번호가 유출된 사실이 확인됐습니다. 공격 IP와 외부 접근을 차단하고 추가 보안 점검을 진행 중입니다.]]></description>
+</item>
 <item>
 <title>🇸🇬 🛒 싱가포르 악기 유통사 Swee Lee, 위탁사 해킹으로 고객정보 유출</title>
 <link>https://www.channelnewsasia.com/singapore/swee-lee-singapore-music-data-breach-6719066</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 08:40:14 +0900</pubDate>
 <category>한국정경신문</category>
 <description><![CDATA[지난 12일 숙소 플랫폼 스테이폴리오 관리자 시스템에 외부 비정상 접근이 발생해 일부 고객의 이메일과 마일리지 내역이 유출됐습니다. 접속 차단과 관리자 2차인증 적용, KISA 신고를 마쳤습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🛡️ 美 방산 Avionics Test &amp; Analysis 피습 주장</title>
-<link>https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ</guid>
-<pubDate>Wed, 16 Dec 2026 07:55:55 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 Incransom이 미국 항공전자 시험·분석 기업을 침해해 F-35·F-16 전투기 개발 자료, 정부 계약, 소프트웨어 소스코드를 탈취했다고 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
