@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 09:41:32 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 10:11:06 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇦🇺 🛒 호주 패션 리테일 Universal Store, 고객·직원 정보 유출</title>
+<link>https://www.channelnewsasia.com/business/australias-universal-store-reports-cyber-breach-involving-customer-employee-data-6719031</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/australias-universal-store-reports-cyber-breach-involving-customer-employee-data-6719031</guid>
+<pubDate>Wed, 16 Dec 2026 10:11:06 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[호주 패션 리테일 Universal Store가 외부 비인가자의 고객·직원 개인정보 DB 접근을 확인해 피해 범위를 조사하고 당사자에게 안내 중이라고 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🇪🇸 🏭 Aoqin, 스페인 조명사 Grupo Prilux 1.1TB 탈취 주장</title>
 <link>https://www.ransomware.live/id/R3J1cG8gUHJpbHV4QEFvcWlu</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 05:56:19 +0900</pubDate>
 <category>BleepingComputer</category>
 <description><![CDATA[스페인 최대 결제망 Redsys에서 11월 말 침해로 수동 입력 카드 약 50만 건(번호·만료일·CVV)이 노출됐습니다. 현재 차단·조치됐으며 사기 피해는 없다고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 LG전자, 계열사 클라우드PC 경유 랜섬웨어로 사내서버·백업까지 감염</title>
-<link>https://www.etoday.co.kr/news/view/2661143</link>
-<guid isPermaLink="false">https://www.etoday.co.kr/news/view/2661143</guid>
-<pubDate>Wed, 16 Dec 2026 05:10:09 +0900</pubDate>
-<category>이투데이</category>
-<description><![CDATA[15일 국회 제출 KISA 침해사고 신고서에서 LG전자가 지난 7일 계열사 클라우드PC를 통해 사내 서버와 복구용 백업까지 랜섬웨어에 감염됐고, 현재도 접속 중단을 유지 중인 사실이 확인됐습니다.]]></description>
 </item>
 </channel>
 </rss>
