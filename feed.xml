@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 10:11:06 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 10:24:29 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 온통대전 카드정보 1만 2,259건 유출 가능성… 대전시 긴급 대응</title>
+<link>https://www.daejonilbo.com/news/articleView.html?idxno=2321135</link>
+<guid isPermaLink="false">https://www.daejonilbo.com/news/articleView.html?idxno=2321135</guid>
+<pubDate>Wed, 16 Dec 2026 10:24:29 +0900</pubDate>
+<category>대전일보</category>
+<description><![CDATA[운영사 나이스정보통신 서버가 AI 추정 공격을 받아 온통대전 등 7개 지자체 카드정보 1만 3,516건 유출 가능성이 제기됐습니다. 328명 재발급 권고 및 앱 조회를 시작했습니다.]]></description>
+</item>
 <item>
 <title>🇦🇺 🛒 호주 패션 리테일 Universal Store, 고객·직원 정보 유출</title>
 <link>https://www.channelnewsasia.com/business/australias-universal-store-reports-cyber-breach-involving-customer-employee-data-6719031</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 06:55:03 +0900</pubDate>
 <category>CJ대한통운</category>
 <description><![CDATA[11월 오네 챗봇 비정상 접근 분석 결과 유출이 확인돼 인수인 이름·동 단위 주소와 일부 전화번호가 포함됐으며, 정확한 규모는 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇪🇸 💳 스페인 결제사 Redsys 게이트웨이 해킹…카드 50만 건 노출</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</guid>
-<pubDate>Wed, 16 Dec 2026 05:56:19 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[스페인 최대 결제망 Redsys에서 11월 말 침해로 수동 입력 카드 약 50만 건(번호·만료일·CVV)이 노출됐습니다. 현재 차단·조치됐으며 사기 피해는 없다고 밝혔습니다.]]></description>
 </item>
 </channel>
 </rss>
