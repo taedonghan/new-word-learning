@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 18:57:19 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 19:54:56 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇪🇸 🏦 스페인 보험사 MUSSAP, 336GB 유출 주장</title>
+<link>https://www.ransomware.live/id/TVVTU0FQIE3DunR1YSBkJ0Fzc2VndXJhbmNlc0BhdXJvcmE</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TVVTU0FQIE3DunR1YSBkJ0Fzc2VndXJhbmNlc0BhdXJvcmE</guid>
+<pubDate>Wed, 16 Dec 2026 19:54:56 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Aurora가 스페인 보험사 MUSSAP의 보험청구·계약자·계좌, B2B 마스터키·VPN 키 등 336GB 탈취를 주장했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 골프존클라우드 해킹, 고객 정보·스코어 유출 우려</title>
 <link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029169</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 14:41:48 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[예약 시스템 지원 외부 업체 서버 무단 접근으로 여권 정보·이메일·연락처가 노출됐습니다(카드·계좌 제외, 5% 외국 여권). 접근 차단 후 PDPC 신고 및 조사가 진행 중입니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏛️ 예탁원, 12월 8일 해킹 당시 전자투표 시스템도 127회 공격받아</title>
-<link>https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690149.html</link>
-<guid isPermaLink="false">https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690149.html</guid>
-<pubDate>Wed, 16 Dec 2026 13:54:27 +0900</pubDate>
-<category>TV조선</category>
-<description><![CDATA[지난 8일 한국예탁결제원 해킹 사고 당시 7개국 IP에서 전자투표 시스템에도 127회 공격 시도가 있었던 것으로 확인됐습니다. 예탁원은 공격 성공은 없었다고 밝혔습니다.]]></description>
 </item>
 </channel>
 </rss>
