@@ -4,8 +4,48 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 04:11:20 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 04:27:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏢 美 인터솔루션즈, 직원 9천 명 SSN·계좌 유출 주장</title>
+<link>https://www.ransomware.live/id/aW50ZXJzb2x1dGlvbnMuY29tQDIwMjcgRGF0YWxlYWtz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/aW50ZXJzb2x1dGlvbnMuY29tQDIwMjcgRGF0YWxlYWtz</guid>
+<pubDate>Thu, 17 Dec 2026 04:27:30 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 직원 9,084명의 사회보장번호(SSN)·은행계좌 8,352건 등 2,909개 파일을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏢 美 인스파이어 솔루션즈, 급여·주소 1.6만 파일 유출</title>
+<link>https://www.ransomware.live/id/aW5zcHlyc29sdXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/aW5zcHlyc29sdXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw</guid>
+<pubDate>Thu, 17 Dec 2026 04:27:29 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 직원 1,795명 급여·세금과 자택 주소 3,022건, 신분증 등 16,714개 파일을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏥 美 인피니티 리햅, 환자 재활·진단기록 유출 주장</title>
+<link>https://www.ransomware.live/id/aW5maW5pdHlyZWhhYi5jb21AMjAyNyBEYXRhbGVha3M</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/aW5maW5pdHlyZWhhYi5jb21AMjAyNyBEYXRhbGVha3M</guid>
+<pubDate>Thu, 17 Dec 2026 04:27:28 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 환자 412명 이상의 재활 경과·진단·치료계획과 원격진료 의료진 연락처를 공개했습니다.]]></description>
+</item>
+<item>
+<title>🇬🇧 🏢 英 로펌 하워드 케네디, 금융·부동산 고객 기밀 유출</title>
+<link>https://www.ransomware.live/id/aG93YXJka2VubmVkeS5jb21AMjAyNyBEYXRhbGVha3M</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/aG93YXJka2VubmVkeS5jb21AMjAyNyBEYXRhbGVha3M</guid>
+<pubDate>Thu, 17 Dec 2026 04:27:27 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 은행·부동산 거래 내역과 신탁 잔액, 소송 예산 등 2,345개 파일을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏢 美 로펌 힐거스 그라벤, 처방·노무분쟁 4,941건 유출</title>
+<link>https://www.ransomware.live/id/aGlsZ2Vyc2xhdy5jb21AMjAyNyBEYXRhbGVha3M</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/aGlsZ2Vyc2xhdy5jb21AMjAyNyBEYXRhbGVha3M</guid>
+<pubDate>Thu, 17 Dec 2026 04:27:26 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 환자 처방기록 2.6만 행·노무분쟁 5만 행 및 기밀 합의 전략 파일을 공개했습니다.]]></description>
+</item>
 <item>
 <title>🇫🇮 🏢 핀란드 회계법인 어카운터, 고객사 재무·VPN 등 8,655건 유출 주장</title>
 <link>https://www.ransomware.live/id/QWNjb3VudG9yLmZpQDIwMjcgRGF0YWxlYWtz</link>
@@ -61,46 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 23:41:07 +0900</pubDate>
 <category>톱스타뉴스</category>
 <description><![CDATA[리뷰 업체 요트포 침해로 팬 이름·연락처·주소와 일부 주문내역 노출 가능성이 확인됐으며, 비밀번호·결제정보는 영향 없습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🎓 서울과기대, 해킹 일주일 만에 또 개인정보 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029170</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029170</guid>
-<pubDate>Wed, 16 Dec 2026 23:41:06 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[주민번호 마스킹 작업 중 오류로 앞 7자리 동일인 학번 전환이 허용돼 학생 76명이 접속, 성적·장학·학적정보 등이 노출됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 美 로펌 글리슨 플린, 대량 유출 주장</title>
-<link>https://www.ransomware.live/id/R0xFQVNPTiwgRkxZTk4sIEVNSUcgJiBNY0FGRUUsIENIQVJURVJFREByaHlzaWRh</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/R0xFQVNPTiwgRkxZTk4sIEVNSUcgJiBNY0FGRUUsIENIQVJURVJFREByaHlzaWRh</guid>
-<pubDate>Wed, 16 Dec 2026 23:25:00 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Rhysida가 메일 223GB와 의료·소송자료 2.7만건, 여권·SSN 등 신분증·급여 자료 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇦🇪 🏢 UAE 가가시 그룹, 채용 DB·관리자 키 유출 주장</title>
-<link>https://www.ransomware.live/id/R0FSR0FTSCBHUk9VUEBTYW5ndWlz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/R0FSR0FTSCBHUk9VUEBTYW5ndWlz</guid>
-<pubDate>Wed, 16 Dec 2026 23:10:08 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Sanguis가 이력서 204건·통화녹음 20건과 Supabase 전체 관리자 키 탈취를 주장하며 15만달러를 요구했습니다.]]></description>
-</item>
-<item>
-<title>🇦🇪 🏢 UAE 알시라위 그룹, 프로젝트·고객 DB 유출 주장</title>
-<link>https://www.ransomware.live/id/QUwgU0hJUkFXSSBHUk9VUEBTYW5ndWlz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QUwgU0hJUkFXSSBHUk9VUEBTYW5ndWlz</guid>
-<pubDate>Wed, 16 Dec 2026 23:10:07 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Sanguis가 임직원 148명·고객 1,447명 정보와 헬프데스크 티켓 등 7.6만건 탈취를 주장하며 15만달러를 요구했습니다.]]></description>
-</item>
-<item>
-<title>🇦🇪 🏢 UAE 알리앤손스, 임직원 9,157명 인사 DB 유출 주장</title>
-<link>https://www.ransomware.live/id/QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM</guid>
-<pubDate>Wed, 16 Dec 2026 23:10:06 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Sanguis가 임직원 9,157명의 이메일·연락처와 관리자·임원 인증 토큰 탈취를 주장하며 20만달러를 요구했습니다.]]></description>
 </item>
 </channel>
 </rss>
