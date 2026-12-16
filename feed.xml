@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 19:54:56 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 20:42:52 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 SAP NetWeaver 만점 결함 악용</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</guid>
+<pubDate>Wed, 16 Dec 2026 20:42:52 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[SAML 인증 우회(CVE-2026-120017, CVSS 10.0)가 특권 계정 사칭 공격에 실제 악용 중이라고 Onapsis가 밝혔습니다.]]></description>
+</item>
 <item>
 <title>🇪🇸 🏦 스페인 보험사 MUSSAP, 336GB 유출 주장</title>
 <link>https://www.ransomware.live/id/TVVTU0FQIE3DunR1YSBkJ0Fzc2VndXJhbmNlc0BhdXJvcmE</link>
@@ -93,14 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 15:10:49 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[효성FMS 해킹 여파로 위탁사 메뉴잇 정기결제 고객의 성명·연락처·마스킹 계좌·카드번호 등이 유출됐습니다. 효성FMS 측 데이터 삭제로 피해자 특정이 지연되고 있습니다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🏢 싱가포르 여행사 찬브라더스, 제3자 서버 침해로 고객 약 8만 명 개인정보 유출</title>
-<link>https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566</guid>
-<pubDate>Wed, 16 Dec 2026 14:41:48 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[예약 시스템 지원 외부 업체 서버 무단 접근으로 여권 정보·이메일·연락처가 노출됐습니다(카드·계좌 제외, 5% 외국 여권). 접근 차단 후 PDPC 신고 및 조사가 진행 중입니다.]]></description>
 </item>
 </channel>
 </rss>
