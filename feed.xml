@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 16:10:10 +0900</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 16:26:08 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇩🇰 🏥 덴마크 제약사 룬드벡, DB·백업 유출 주장</title>
+<link>https://www.ransomware.live/id/TFVOREJFQ0sgKEguIExVTkRCRUNLIEEvUylAVGVtcGVzdA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TFVOREJFQ0sgKEguIExVTkRCRUNLIEEvUylAVGVtcGVzdA</guid>
+<pubDate>Wed, 16 Dec 2026 16:26:10 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 조직 Tempest가 룬드벡 Azure SQL 백업 620건(38만 행)과 평문 비밀번호·Git 저장소 등을 탈취했다고 주장했습니다(미검증).]]></description>
+</item>
+<item>
+<title>🇺🇸 🏥 美 메이요 클리닉 헌혈자 9만7천 명 유출 주장</title>
+<link>https://www.ransomware.live/id/TUFZTyBDTElOSUMgKFJPQ0hFU1RFUilAVGVtcGVzdA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TUFZTyBDTElOSUMgKFJPQ0hFU1RFUilAVGVtcGVzdA</guid>
+<pubDate>Wed, 16 Dec 2026 16:26:09 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신생 조직 Tempest가 메이요 클리닉 헌혈자 9만7,019명의 이름·주소·혈액형 등 27년 치 기록을 탈취·유출했다고 주장했습니다(미검증).]]></description>
+</item>
+<item>
+<title>🌐 💻 ONLYOFFICE·vCenter 결함, CISA KEV 등재</title>
+<link>https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</guid>
+<pubDate>Wed, 16 Dec 2026 16:26:08 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[미국 CISA가 실제 악용 중인 ONLYOFFICE(CVE-2026-142119)와 vCenter 결함을 KEV에 추가했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🛒 바이버, 해외 IP 공격에 고객 615명 개인정보 유출</title>
 <link>https://www.etnews.com/20261216000301</link>
@@ -77,30 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 10:11:06 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[호주 패션 리테일 Universal Store가 외부 비인가자의 고객·직원 개인정보 DB 접근을 확인해 피해 범위를 조사하고 당사자에게 안내 중이라고 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🇪🇸 🏭 Aoqin, 스페인 조명사 Grupo Prilux 1.1TB 탈취 주장</title>
-<link>https://www.ransomware.live/id/R3J1cG8gUHJpbHV4QEFvcWlu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/R3J1cG8gUHJpbHV4QEFvcWlu</guid>
-<pubDate>Wed, 16 Dec 2026 09:41:32 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 Aoqin이 스페인 조명 제조사 Grupo Prilux에서 계약·은행·고객정보·기밀 등 1.1TB 탈취를 주장하며 12월 23일 공개를 예고했습니다(독립 검증 전).]]></description>
-</item>
-<item>
-<title>🇯🇴 🏥 Sanguis, 요르단 의료 커머스 Medxjordan 11만여 건 유출 주장</title>
-<link>https://www.ransomware.live/id/TUVEWEpPUkRBTkBTYW5ndWlz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TUVEWEpPUkRBTkBTYW5ndWlz</guid>
-<pubDate>Wed, 16 Dec 2026 09:10:34 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 조직 Sanguis가 환자 DB 11만 8,479건(이름·진단·위치)과 관리자 해시 7,955건, 활성 관리자 토큰 958개 탈취를 주장했습니다(독립 검증 전).]]></description>
-</item>
-<item>
-<title>🇯🇴 🏥 Sanguis, 요르단 Biolab·PayFort 환자 17만·카드 8만여 건 유출 주장</title>
-<link>https://www.ransomware.live/id/QklPTEFCIC8gUEFZRk9SVEBTYW5ndWlz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QklPTEFCIC8gUEFZRk9SVEBTYW5ndWlz</guid>
-<pubDate>Wed, 16 Dec 2026 09:10:33 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 조직 Sanguis가 진단 환자 데이터 17만 9,124건(HIV/HCV·신분번호)과 신용카드 전체 정보 8만 9,918건 탈취를 주장했습니다(독립 검증 전).]]></description>
 </item>
 </channel>
 </rss>
