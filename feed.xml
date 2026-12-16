@@ -4,8 +4,56 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Wed, 16 Dec 2026 23:41:06 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 04:11:20 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇫🇮 🏢 핀란드 회계법인 어카운터, 고객사 재무·VPN 등 8,655건 유출 주장</title>
+<link>https://www.ransomware.live/id/QWNjb3VudG9yLmZpQDIwMjcgRGF0YWxlYWtz</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QWNjb3VudG9yLmZpQDIwMjcgRGF0YWxlYWtz</guid>
+<pubDate>Thu, 17 Dec 2026 04:11:24 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[2027 Dataleaks가 Accountor의 고객사 손익·미수금·계약 및 관리자·VPN 접속정보 8,655개 파일을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🇨🇦 🛒 캐나다 서점 인디고, 외부업체 요트포 해킹으로 고객정보 유출</title>
+<link>https://www.koreatimes.net/society/181228</link>
+<guid isPermaLink="false">https://www.koreatimes.net/society/181228</guid>
+<pubDate>Thu, 17 Dec 2026 04:11:23 +0900</pubDate>
+<category>캐나다 한국일보</category>
+<description><![CDATA[리뷰 업체 요트포 침해로 일부 계정의 이름·이메일·전화번호가 노출됐으며, 계정과 결제·구매 정보는 안전하다고 밝혔습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🏢 네슬레코리아 개인정보 유출 공지, 입사지원 정보도 포함</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029171</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029171</guid>
+<pubDate>Thu, 17 Dec 2026 04:11:22 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[네슬레 본사에 이어 한국법인도 비인가 접근으로 성명·생년월일·연락처·주소와 입사지원 정보 유출 가능성을 안내했습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 시스코 ASA·FTD CVSS 10.0 결함 실제 악용</title>
+<link>https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273</link>
+<guid isPermaLink="false">https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273</guid>
+<pubDate>Thu, 17 Dec 2026 04:11:21 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[VPN 웹서버 결함(CVE-2026-131524)이 11월 실제 공격에 악용돼 즉시 업데이트가 필요합니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 줄리아(Julia) 언어 CI 침해, AWS 키·PyPI 토큰 탈취</title>
+<link>https://thehackernews.com/2026/12/hackers-breach-julia-programming.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-breach-julia-programming.html</guid>
+<pubDate>Thu, 17 Dec 2026 04:11:20 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[유출 키로 Julia CI에 침입해 AWS 키 4개·PyPI 토큰 2개 등을 탈취했고, 구버전 서명 인증서도 폐기됐습니다.]]></description>
+</item>
+<item>
+<title>🇩🇪 📱 독일 보안청, 백도어 역이용해 감염 기기에 직접 경고 전송</title>
+<link>https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html</guid>
+<pubDate>Thu, 17 Dec 2026 04:11:19 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[독일 BSI가 Keenadu 백도어 서버를 싱크홀링한 뒤 악성코드 자체를 통해 감염 안드로이드 기기 화면에 경고 배너를 띄웠습니다.]]></description>
+</item>
 <item>
 <title>🇬🇧 🏢 리버풀 FC, 외부업체 요트포 해킹으로 팬 정보 유출</title>
 <link>https://www.topstarnews.net/news/articleView.html?idxno=16302667</link>
@@ -53,54 +101,6 @@
 <pubDate>Wed, 16 Dec 2026 23:10:06 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Sanguis가 임직원 9,157명의 이메일·연락처와 관리자·임원 인증 토큰 탈취를 주장하며 20만달러를 요구했습니다.]]></description>
-</item>
-<item>
-<title>🇸🇦 🏭 사우디 라와비 홀딩, 협력사 포털 DB 유출 주장</title>
-<link>https://www.ransomware.live/id/UkFXQUJJIEhPTERJTkdAU2FuZ3Vpcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UkFXQUJJIEhPTERJTkdAU2FuZ3Vpcw</guid>
-<pubDate>Wed, 16 Dec 2026 23:10:05 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Sanguis가 협력사 1,456곳 정보와 송장 14만행, 사업자·세무서류 2,146건 탈취를 주장하며 30만달러를 요구했습니다.]]></description>
-</item>
-<item>
-<title>🇦🇪 🛒 UAE 찰허브 그룹, 8개국 온보딩 DB 유출 주장</title>
-<link>https://www.ransomware.live/id/Q0hBTEhPVUIgR1JPVVBAU2FuZ3Vpcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q0hBTEhPVUIgR1JPVVBAU2FuZ3Vpcw</guid>
-<pubDate>Wed, 16 Dec 2026 23:10:04 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Sanguis가 8개국 임직원 1,827명과 온보딩 DB 1.6만행, 관리자 계정 탈취를 주장하며 22일까지 협상을 요구했습니다.]]></description>
-</item>
-<item>
-<title>🇦🇪 🏢 UAE 아이와, 지원자 6만6천명 채용 DB 유출 주장</title>
-<link>https://www.ransomware.live/id/RVlFV0EgUkVDUlVJVE1FTlRAU2FuZ3Vpcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/RVlFV0EgUkVDUlVJVE1FTlRAU2FuZ3Vpcw</guid>
-<pubDate>Wed, 16 Dec 2026 23:10:03 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[신생 조직 Sanguis가 지원자 6만6천여 명의 연락처·이력서 8만8천건 등 채용 DB 탈취를 주장하며 25만달러를 요구했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 Redis CI 계정 탈취, 비밀값 덤프 27건 푸시</title>
-<link>https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline</link>
-<guid isPermaLink="false">https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline</guid>
-<pubDate>Wed, 16 Dec 2026 21:13:38 +0900</pubDate>
-<category>StepSecurity</category>
-<description><![CDATA[엔지니어 2명의 깃허브 계정이 탈취돼 9개 저장소에 비밀값 덤프 워크플로우가 푸시됐습니다. 패키지 서명 환경도 포함됐으나 배포물 변조는 아직 없습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 SAP NetWeaver 만점 결함 악용</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</guid>
-<pubDate>Wed, 16 Dec 2026 20:42:52 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[SAML 인증 우회(CVE-2026-120017, CVSS 10.0)가 특권 계정 사칭 공격에 실제 악용 중이라고 Onapsis가 밝혔습니다.]]></description>
-</item>
-<item>
-<title>🇪🇸 🏦 스페인 보험사 MUSSAP, 336GB 유출 주장</title>
-<link>https://www.ransomware.live/id/TVVTU0FQIE3DunR1YSBkJ0Fzc2VndXJhbmNlc0BhdXJvcmE</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TVVTU0FQIE3DunR1YSBkJ0Fzc2VndXJhbmNlc0BhdXJvcmE</guid>
-<pubDate>Wed, 16 Dec 2026 19:54:56 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Aurora가 스페인 보험사 MUSSAP의 보험청구·계약자·계좌, B2B 마스터키·VPN 키 등 336GB 탈취를 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
