@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 06:25:09 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 06:40:03 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💳 바이비트 카드 결제사 스레드 해킹, 개인정보 유출</title>
+<link>https://coinness.com/news/1179693</link>
+<guid isPermaLink="false">https://coinness.com/news/1179693</guid>
+<pubDate>Thu, 17 Dec 2026 06:40:04 +0900</pubDate>
+<category>코인니스</category>
+<description><![CDATA[바이비트 카드 제3자 결제업체 스레드(Thredd) 침해로 일부 이용자 이름·이메일·배송 주소·전화번호가 유출됐습니다. 바이비트는 계정과 자산은 안전하다고 밝혔습니다.]]></description>
+</item>
+<item>
+<title>🇮🇪 🏢 호스텔월드 해킹, 투숙객 예약정보 유출</title>
+<link>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</guid>
+<pubDate>Thu, 17 Dec 2026 06:40:03 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[시스템 취약점으로 성명·이메일·전화·예약 내역이 유출돼 왓츠앱 피싱에 악용 중입니다.]]></description>
+</item>
 <item>
 <title>🇧🇷 💳 브라질 결제플랫폼 Braip 해킹 주장</title>
 <link>https://www.ransomware.live/id/QnJhaXBAcmh5c2lkYQ</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 04:41:09 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[2027 Dataleaks가 구직자 4,100여 명의 연락처·이력과 근로자 SSN·임금 등 19,575개 파일을 공개했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 美 윌하이트 로펌, 상해소송 3,550건·의료기록 유출</title>
-<link>https://www.ransomware.live/id/d2lsaGl0ZWxhd2Zpcm0uY29tQDIwMjcgRGF0YWxlYWtz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/d2lsaGl0ZWxhd2Zpcm0uY29tQDIwMjcgRGF0YWxlYWtz</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:08 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 고객 부상·의료기관 청구·합의금과 신탁잔액 등 3,550건의 소송 자료를 공개했습니다.]]></description>
-</item>
-<item>
-<title>🇦🇺 🏥 호주 요양기관 와리갈, 입소자·보증금 1.5만건 유출</title>
-<link>https://www.ransomware.live/id/d2FycmlnYWwuY29tLmF1QDIwMjcgRGF0YWxlYWtz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/d2FycmlnYWwuY29tLmF1QDIwMjcgRGF0YWxlYWtz</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:07 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 입소자 3,851명의 생년월일·보증금 잔액과 투약시스템 공유계정 등 15,349건을 공개했습니다.]]></description>
 </item>
 </channel>
 </rss>
