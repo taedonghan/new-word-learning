@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 06:40:03 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 07:42:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇭 🛒 스위스 시계 오메가, 고객정보 유출</title>
+<link>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</guid>
+<pubDate>Thu, 17 Dec 2026 07:42:45 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[제3자 모듈 해킹으로 2017~21년 주문자 성명·이메일·전화·구매액 유출. 피싱 주의.]]></description>
+</item>
 <item>
 <title>🌐 💳 바이비트 카드 결제사 스레드 해킹, 개인정보 유출</title>
 <link>https://coinness.com/news/1179693</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 04:41:10 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[2027 Dataleaks가 개인·지자체 소송 553건과 유언검인, 은행결제 지시서 등 7,150개 파일을 공개했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ 美 텍사스 고용지원기관, 구직자·SSN 1.9만건 유출</title>
-<link>https://www.ransomware.live/id/d3Jrc29sdXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/d3Jrc29sdXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw</guid>
-<pubDate>Thu, 17 Dec 2026 04:41:09 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 구직자 4,100여 명의 연락처·이력과 근로자 SSN·임금 등 19,575개 파일을 공개했습니다.]]></description>
 </item>
 </channel>
 </rss>
