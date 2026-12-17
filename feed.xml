@@ -4,8 +4,40 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 05:24:50 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 07:41:33 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏦 Emperador, 베인캐피탈 CRM·사용자 DB 유출 주장</title>
+<link>https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg</guid>
+<pubDate>Fri, 18 Dec 2026 07:41:36 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Emperador가 베인캐피탈의 CRM 2종 연락처(BDC 4,435건·유럽 6,596건 등)와 커뮤니티 사용자 DB 등 768KB 유출을 주장했다.]]></description>
+</item>
+<item>
+<title>🌐 💻 Emperador, 체인스택 인프라·구 API 키 유출 주장</title>
+<link>https://www.ransomware.live/id/Q2hhaW5zdGFja0BlbXBlcmFkb3I</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q2hhaW5zdGFja0BlbXBlcmFkb3I</guid>
+<pubDate>Fri, 18 Dec 2026 07:41:35 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Emperador가 체인스택의 인프라 맵과 퇴역 API 키 14개(20.5KB) 탈취를 주장했다. 해당 키와 자격증명은 만료돼 작동하지 않는다.]]></description>
+</item>
+<item>
+<title>🌐 💳 Emperador, 이토로(eToro) 48.6만 계정 유출 주장</title>
+<link>https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y</guid>
+<pubDate>Fri, 18 Dec 2026 07:41:34 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Emperador가 글로벌 투자 플랫폼 이토로의 48만 6,064개 계정(8MB) 유출을 주장했다. 사용자명·이름·인증 등급 등이며 이메일·비밀번호·KYC는 제외됐다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏦 Emperador, 블랙스톤 문서 제출물 유출 주장</title>
+<link>https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I</guid>
+<pubDate>Fri, 18 Dec 2026 07:41:33 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[Emperador가 세계 최대 대체자산운용사 블랙스톤의 비공개 문서 제출물 1,156건(41KB)을 확보했다고 주장했다. 유통사·작성자 정보 등이며 개인정보는 미포함이다.]]></description>
+</item>
 <item>
 <title>🌐 🏢 Booking.com 협력사 침해, 신분증 정보 노출</title>
 <link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
@@ -69,38 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 04:13:12 +0900</pubDate>
 <category>내외경제TV</category>
 <description><![CDATA[OTT 공유 플랫폼 GBUTS에서 개인정보 유출 의심 정황이 포착됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 패스트뷰 '뷰어스' 해킹, 파트너 계정정보 유출</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210318</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210318</guid>
-<pubDate>Fri, 18 Dec 2026 04:13:11 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[12월 8일 관리자 시스템 불법 접근으로 파트너 이메일·권한 등이 유출됐습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💳 마트페이 해킹, 모바일카드 CVC·회원정보 유출</title>
-<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029285</link>
-<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029285</guid>
-<pubDate>Fri, 18 Dec 2026 04:13:10 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[12일 비인가 접근으로 회원정보와 카드번호·CVC가 유출돼 카드를 전면 교체했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🛒 국내 대형 이커머스 S사 정보 다크웹 판매 주장</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210333</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210333</guid>
-<pubDate>Fri, 18 Dec 2026 04:13:09 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[S사 고객정보·주문·결제내역 대량 판매글이 다크웹에 올라 진위 확인 중입니다.]]></description>
-</item>
-<item>
-<title>🌐 🛒 TakeOver, 중동 KFC 운영사 해킹 주장</title>
-<link>https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy</guid>
-<pubDate>Thu, 17 Dec 2026 20:27:24 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[아메리카나(KFC)에서 400만 건 이상 고객 주문 기록 탈취를 주장하며 몸값을 요구했습니다.]]></description>
 </item>
 </channel>
 </rss>
