@@ -4,8 +4,32 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 19:10:25 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 20:27:22 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🛒 TakeOver, 중동 KFC 운영사 해킹 주장</title>
+<link>https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy</guid>
+<pubDate>Thu, 17 Dec 2026 20:27:24 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[아메리카나(KFC)에서 400만 건 이상 고객 주문 기록 탈취를 주장하며 몸값을 요구했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 💻 MS 'IIS2Bleed' 실제 악용 확인</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</guid>
+<pubDate>Thu, 17 Dec 2026 20:27:23 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[HTTP.sys 결함(CVE-2026-145705) 악용 확인, CISA 패치 명령.]]></description>
+</item>
+<item>
+<title>🇫🇮 🏛️ 핀란드 &quot;러, 정부 Signal 해킹 시도&quot;</title>
+<link>https://www.channelnewsasia.com/business/finnish-intelligence-service-says-russia-tried-hack-government-signal-users-6722986</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/business/finnish-intelligence-service-says-russia-tried-hack-government-signal-users-6722986</guid>
+<pubDate>Thu, 17 Dec 2026 20:27:22 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[외교·안보·방산 Signal 표적 러 피싱 경고.]]></description>
+</item>
 <item>
 <title>🌐 📱 GhostBroker 모바일 악성코드</title>
 <link>https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</link>
@@ -77,30 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 18:43:56 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[N0n이 하만 커넥티드카 39만 계정(이메일·비번해시)과 차량 GPS 69만 건·음성녹음 7만 건 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇫🇷 🏭 N0n, 프랑스 소네파르(Sonepar) 10개국 직원·카탈로그 탈취 주장</title>
-<link>https://www.ransomware.live/id/U29uZXBhckBOMG4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U29uZXBhckBOMG4</guid>
-<pubDate>Thu, 17 Dec 2026 18:43:55 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 글로벌 전기유통 소네파르 10개국 직원 이름·이메일과 105GB 검색 인덱스·1,800만 카탈로그 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇦🇪 🛒 N0n, UAE 홈센터(Home Centre) 회원 146만 명 유출 주장</title>
-<link>https://www.ransomware.live/id/SG9tZSBDZW50cmVATjBu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SG9tZSBDZW50cmVATjBu</guid>
-<pubDate>Thu, 17 Dec 2026 18:43:54 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 중동 가구유통 홈센터 로열티 회원 145만9천 명의 실명·이메일·전화번호·생년월일 등 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 N0n, 스트리밍 가이아(Gaia) 구독자 625만 건 탈취 주장</title>
-<link>https://www.ransomware.live/id/R2FpYUBOMG4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/R2FpYUBOMG4</guid>
-<pubDate>Thu, 17 Dec 2026 18:43:53 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 미국 스트리밍 서비스 가이아의 구독자 625만 건·결제 및 추천 정산 기록·소비자 이메일 등 탈취를 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
