@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 08:40:02 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 08:54:19 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 Node.js JSON.parse() 치명적 RCE 긴급 패치</title>
+<link>https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed</link>
+<guid isPermaLink="false">https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed</guid>
+<pubDate>Fri, 18 Dec 2026 08:54:20 +0900</pubDate>
+<category>Socket</category>
+<description><![CDATA[Node.js가 일반 JSON 요청 처리에도 노출되는 V8 메모리 손상 기반 원격코드실행(RCE) 취약점을 긴급 업데이트로 패치했습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 라이키, 믹스패널 해킹 여파 60명 정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210335</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210335</guid>
+<pubDate>Fri, 18 Dec 2026 08:54:19 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[콘텐츠 플랫폼 라이키(LIKEY)가 위탁사 믹스패널 해킹으로 이용자 60명의 식별번호·닉네임·접속지역 등이 유출돼 개별 통지했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💻 모비릭스 해킹, 임직원·이용자 정보 유출</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210334</link>
@@ -85,22 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 04:13:15 +0900</pubDate>
 <category>The Hacker News</category>
 <description><![CDATA[수락 안 한 친구요청만으로 코드 실행이 가능했으며 10월 패치됐습니다.]]></description>
-</item>
-<item>
-<title>🇵🇱 🏭 폴란드 국영 에너지 '오를렌' 해킹, 거래·결제 타격</title>
-<link>https://zdnet.co.kr/view/?no=20261218010401</link>
-<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261218010401</guid>
-<pubDate>Fri, 18 Dec 2026 04:13:14 +0900</pubDate>
-<category>ZDNet Korea</category>
-<description><![CDATA[랜섬웨어 정황으로 가스 거래 중단 및 3,500개 주유소 현장 결제에 차질이 빚어졌습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 KISA, 아파치 톰캣 취약점 17개 패치 권고</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210324</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210324</guid>
-<pubDate>Fri, 18 Dec 2026 04:13:13 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[인증 우회·민감정보 노출 등 17개 결함에 대해 기업·공공·금융권 패치를 권고했습니다.]]></description>
 </item>
 </channel>
 </rss>
