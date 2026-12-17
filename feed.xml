@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 15:55:05 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:25:04 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 드루팔 JSON:API 치명적 결함 실제 악용</title>
+<link>https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</guid>
+<pubDate>Thu, 17 Dec 2026 16:25:04 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[드루팔 JSON:API 결함(CVE-2026-154269)이 실제 악용돼 비로그인 상태로 제한 데이터가 노출될 수 있어 긴급 패치가 배포됐습니다.]]></description>
+</item>
 <item>
 <title>🇸🇬 🛒 싱가포르 드링키스, 클라우드 침해로 3.8만명 유출</title>
 <link>https://www.channelnewsasia.com/singapore/drinkies-sg-data-breach-asia-pacific-breweries-6722421</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 09:56:43 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 더젠틀맨이 사우디 에너지·담수화 기업 아크와 파워에서 351GB 데이터를 탈취했다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇧🇷 🏭 브라질 광산기업 발레, 1.1TB 탈취 주장</title>
-<link>https://www.ransomware.live/id/VmFsZUB0aGVnZW50bGVtZW4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/VmFsZUB0aGVnZW50bGVtZW4</guid>
-<pubDate>Thu, 17 Dec 2026 09:56:42 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 더젠틀맨이 브라질 최대 광산기업 발레(Vale)에서 핵심 파일 67만여 건(1.1TB)을 탈취했다고 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
