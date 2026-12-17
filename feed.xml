@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 17:25:32 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:25:10 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏛️ 용역 해킹 의심 조직 TA393, 걸프 정부·에너지 기관 표적 피싱</title>
+<link>https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html</guid>
+<pubDate>Thu, 17 Dec 2026 18:25:11 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[프루프포인트가 UAE·사우디 정부·투자·에너지 기관을 겨냥해 MS·애플 계정과 시그널 대화를 탈취하는 TA393 표적 피싱 캠페인을 공개했습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 바라쿠다 ESG 치명적 결함(CVE-2026-151754) 실제 악용</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html</guid>
+<pubDate>Thu, 17 Dec 2026 18:25:10 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[바라쿠다 이메일 보안 게이트웨이(ESG)의 무인증 명령 실행 결함(CVSS 9.2)이 실제 악용돼 루트 권한 탈취와 로그 삭제가 확인됐습니다. 패치 적용이 필요합니다.]]></description>
+</item>
 <item>
 <title>🇸🇬 🛒 로빈슨스 로열티 협력사 해킹, 고객정보 유출</title>
 <link>https://www.channelnewsasia.com/singapore/robinsons-data-breach-loyalty-programme-yotpo-6722576</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 13:27:34 +0900</pubDate>
 <category>파이낸셜뉴스</category>
 <description><![CDATA[인터넷뱅킹 부가서비스 비정상 조회 시도로 고객 236명의 이용자번호·입출금 계좌번호 유출. 서비스 중단·의심 IP 차단 및 전수 점검 중.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏦 우리은행 제휴서비스 AI 해킹, 1만4천건 유출</title>
-<link>https://www.yna.co.kr/view/AKR20261217100151002</link>
-<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261217100151002</guid>
-<pubDate>Thu, 17 Dec 2026 13:09:17 +0900</pubDate>
-<category>연합뉴스</category>
-<description><![CDATA[제휴 신청인 738건·직원 1만3,437건 등 총 1만4,175건(성명·ID·연락처·이메일) 유출. 주민번호·금융정보는 미유출, 시스템 폐쇄 점검 중.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏢 LG 4개 계열사, 임직원 포털 ID 유출 신고</title>
-<link>https://www.donga.com/news/Economy/article/all/20261217/135216214/1</link>
-<guid isPermaLink="false">https://www.donga.com/news/Economy/article/all/20261217/135216214/1</guid>
-<pubDate>Thu, 17 Dec 2026 12:39:15 +0900</pubDate>
-<category>동아일보</category>
-<description><![CDATA[LG CNS·LG엔솔·LG전자·LG화학이 임직원 포털 계정 ID 유출 정황을 확인해 개인정보위에 신고하고 비밀번호 변경을 당부했습니다.]]></description>
 </item>
 </channel>
 </rss>
