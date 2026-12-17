@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:09:17 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:27:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 SC제일은행 인터넷뱅킹 부가서비스 해킹, 236명 유출</title>
+<link>https://www.fnnews.com/news/202612171313337653</link>
+<guid isPermaLink="false">https://www.fnnews.com/news/202612171313337653</guid>
+<pubDate>Thu, 17 Dec 2026 13:27:34 +0900</pubDate>
+<category>파이낸셜뉴스</category>
+<description><![CDATA[인터넷뱅킹 부가서비스 비정상 조회 시도로 고객 236명의 이용자번호·입출금 계좌번호 유출. 서비스 중단·의심 IP 차단 및 전수 점검 중.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏦 우리은행 제휴서비스 AI 해킹, 1만4천건 유출</title>
 <link>https://www.yna.co.kr/view/AKR20261217100151002</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 09:56:36 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 더젠틀맨이 코카콜라 보틀러(cokeflorida.com)에서 375GB 핵심 데이터를 탈취했다고 주장하며 목록에 올렸습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 VMware Tools 인증 우회, 랜섬웨어 악용 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210294</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210294</guid>
-<pubDate>Thu, 17 Dec 2026 09:56:35 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[CISA가 VMware Tools 인증 우회 취약점(CVE-2023-20867)을 랜섬웨어 캠페인 악용 목록으로 갱신했습니다. 가상머신 패치 점검이 필요합니다.]]></description>
 </item>
 </channel>
 </rss>
