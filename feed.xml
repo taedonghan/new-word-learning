@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 15:27:34 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 15:39:48 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 🏦 산구이스, 초고액자산가 자문사 FTI 해킹 주장</title>
+<link>https://www.ransomware.live/id/RlRJIMK3IFVITlcgRklEVUNJQVJZQFNhbmd1aXM</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RlRJIMK3IFVITlcgRklEVUNJQVJZQFNhbmd1aXM</guid>
+<pubDate>Thu, 17 Dec 2026 15:39:48 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[신흥 랜섬웨어 조직 산구이스가 FTI 초고액자산가 고객 4,614명의 실명·신탁ID·약 2.9억 달러 잔액 등 19만여 건을 탈취했다고 주장했습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏛️ 리시다, 미 체스터필드 타운십 해킹 주장</title>
 <link>https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 09:56:41 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 더젠틀맨이 멕시코 시멘트 기업 세멕스(Cemex)에서 핵심 파일 390만 건을 탈취했다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💻 데이터·AI 기업 SAS, 662GB 탈취 주장</title>
-<link>https://www.ransomware.live/id/U0FTQHRoZWdlbnRsZW1lbg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U0FTQHRoZWdlbnRsZW1lbg</guid>
-<pubDate>Thu, 17 Dec 2026 09:56:40 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 더젠틀맨이 글로벌 분석·AI 소프트웨어 기업 SAS에서 파일 48만여 건(662GB)을 탈취했다고 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
