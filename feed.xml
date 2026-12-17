@@ -4,8 +4,24 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 08:42:49 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 09:39:26 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏭 랜섬웨어 조직 더젠틀맨, 인텔 피해 등재</title>
+<link>https://www.ransomware.live/id/SW50ZWxAdGhlZ2VudGxlbWVu</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SW50ZWxAdGhlZ2VudGxlbWVu</guid>
+<pubDate>Thu, 17 Dec 2026 09:39:27 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 Thegentlemen이 미 반도체 기업 인텔을 피해 목록에 올렸습니다. 구체적 유출 규모는 공개하지 않았습니다.]]></description>
+</item>
+<item>
+<title>🌐 💻 VMware vCenter 인증 우회, 서명키 탈취 확인</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210292</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210292</guid>
+<pubDate>Thu, 17 Dec 2026 09:39:26 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[CVE-2026-123903 실제 악용 과정에서 공격자가 관리자 계정 생성 후 인증 토큰 서명키까지 탈취한 정황이 확인됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏢 미 테일러드 매니지먼트, 급여·검사 유출 주장</title>
 <link>https://www.ransomware.live/id/dGFpbG9yZWRtYW5hZ2VtZW50LmNvbUAyMDI3IERhdGFsZWFrcw</link>
@@ -85,22 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 08:43:03 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[2027 Dataleaks가 후보자 7.8만 건 연봉·면접 노트와 탈락자 주소 등 14,987개 파일 유출을 공개했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 미 노스 쇼어 헬스케어, 환자·SSN 유출 주장</title>
-<link>https://www.ransomware.live/id/bnNob3JlaGMuY29tQDIwMjcgRGF0YWxlYWtz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/bnNob3JlaGMuY29tQDIwMjcgRGF0YWxlYWtz</guid>
-<pubDate>Thu, 17 Dec 2026 08:43:02 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 입소자 진료 기록 9,469건과 직원 318명 SSN·계좌 등 12,649개 파일 유출을 공개했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💳 결제사 나약스, 가맹점·과금 오류 유출 주장</title>
-<link>https://www.ransomware.live/id/bmF5YXguY29tQDIwMjcgRGF0YWxlYWtz</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/bmF5YXguY29tQDIwMjcgRGF0YWxlYWtz</guid>
-<pubDate>Thu, 17 Dec 2026 08:43:01 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[2027 Dataleaks가 가맹점 1.9만 곳 연락처와 15만 건 중복 과금 장애 보고서 등 9,303개 파일 유출을 공개했습니다.]]></description>
 </item>
 </channel>
 </rss>
