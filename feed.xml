@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:54:37 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 15:27:34 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏛️ 리시다, 미 체스터필드 타운십 해킹 주장</title>
+<link>https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE</guid>
+<pubDate>Thu, 17 Dec 2026 15:27:34 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 리시다가 미시간주 체스터필드 타운십을 공격해 사회보장번호 1,166건·신분증 사본 등 대량 탈취를 주장했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 💳 티머니모빌리티 PG 해킹, 결제내역 8만6천건 유출</title>
 <link>https://www.fnnews.com/news/202612171342538145</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 09:56:40 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 더젠틀맨이 글로벌 분석·AI 소프트웨어 기업 SAS에서 파일 48만여 건(662GB)을 탈취했다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇮🇱 💳 보안기업 바이오캐치, 파일 130만 건 탈취 주장</title>
-<link>https://www.ransomware.live/id/QmlvQ2F0Y2hAdGhlZ2VudGxlbWVu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QmlvQ2F0Y2hAdGhlZ2VudGxlbWVu</guid>
-<pubDate>Thu, 17 Dec 2026 09:56:39 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 더젠틀맨이 Visa 자회사인 금융사기 방지 보안기업 바이오캐치에서 핵심 파일 130만 건을 탈취했다고 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
