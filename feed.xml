@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:55:10 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 17:25:32 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇸🇬 🛒 로빈슨스 로열티 협력사 해킹, 고객정보 유출</title>
+<link>https://www.channelnewsasia.com/singapore/robinsons-data-breach-loyalty-programme-yotpo-6722576</link>
+<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/robinsons-data-breach-loyalty-programme-yotpo-6722576</guid>
+<pubDate>Thu, 17 Dec 2026 17:25:32 +0900</pubDate>
+<category>CNA</category>
+<description><![CDATA[싱가포르 백화점 로빈슨스의 로열티 운영사 요트포(Yotpo)가 해킹돼 고객 이름·이메일·연락처·주문정보가 노출됐습니다. 결제정보는 제외됐으며 PDPC에 신고했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 📱 콴다 해킹, 회원 9,490명 개인정보 유출</title>
 <link>https://www.news1.kr/it-science/internet-platform/6390604</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 12:39:15 +0900</pubDate>
 <category>동아일보</category>
 <description><![CDATA[LG CNS·LG엔솔·LG전자·LG화학이 임직원 포털 계정 ID 유출 정황을 확인해 개인정보위에 신고하고 비밀번호 변경을 당부했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 🏭 광안이앤씨 해킹, 주민번호·계좌 유출 우려</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210296</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210296</guid>
-<pubDate>Thu, 17 Dec 2026 11:10:48 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[전기·통신 공사업체 광안이앤씨가 외부 해킹으로 성명·주민등록번호·계좌번호 등 개인정보 유출 가능성이 확인돼 관계기관 신고 후 조사 중입니다.]]></description>
 </item>
 </channel>
 </rss>
