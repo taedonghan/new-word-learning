@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 12:39:15 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:09:17 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏦 우리은행 제휴서비스 AI 해킹, 1만4천건 유출</title>
+<link>https://www.yna.co.kr/view/AKR20261217100151002</link>
+<guid isPermaLink="false">https://www.yna.co.kr/view/AKR20261217100151002</guid>
+<pubDate>Thu, 17 Dec 2026 13:09:17 +0900</pubDate>
+<category>연합뉴스</category>
+<description><![CDATA[제휴 신청인 738건·직원 1만3,437건 등 총 1만4,175건(성명·ID·연락처·이메일) 유출. 주민번호·금융정보는 미유출, 시스템 폐쇄 점검 중.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏢 LG 4개 계열사, 임직원 포털 ID 유출 신고</title>
 <link>https://www.donga.com/news/Economy/article/all/20261217/135216214/1</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 09:56:35 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[CISA가 VMware Tools 인증 우회 취약점(CVE-2023-20867)을 랜섬웨어 캠페인 악용 목록으로 갱신했습니다. 가상머신 패치 점검이 필요합니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 랜섬웨어 조직 더젠틀맨, 인텔 피해 등재</title>
-<link>https://www.ransomware.live/id/SW50ZWxAdGhlZ2VudGxlbWVu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SW50ZWxAdGhlZ2VudGxlbWVu</guid>
-<pubDate>Thu, 17 Dec 2026 09:39:27 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 Thegentlemen이 미 반도체 기업 인텔을 피해 목록에 올렸습니다. 구체적 유출 규모는 공개하지 않았습니다.]]></description>
 </item>
 </channel>
 </rss>
