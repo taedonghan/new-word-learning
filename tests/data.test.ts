@@ -48,7 +48,7 @@ test("all terms have two different explanations, examples and safe reference lin
   }
 });
 test("comic data provides four to eight panels for each level", () => {
-  assert.equal(terms.filter((t) => t.comic).length, 4);
+  assert.equal(terms.filter((t) => t.comic).length, 5);
   for (const t of terms.filter((t) => t.comic))
     for (const level of ["beginner", "expert"] as const) {
       assert.ok(t.comic![level].length >= 4 && t.comic![level].length <= 8);
