@@ -4,8 +4,80 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 20:27:22 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 04:13:09 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇨🇭 🛒 Syntax, 스위스 Digitec Galaxus 해킹 주장</title>
+<link>https://www.ransomware.live/id/RGlnaXRlYyBHYWxheHVzQFN5bnRheA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/RGlnaXRlYyBHYWxheHVzQFN5bnRheA</guid>
+<pubDate>Fri, 18 Dec 2026 04:13:17 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[스위스 최대 전자제품 온라인몰 고객 기록 45만 건 이상 탈취를 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏭 Redwire, 스탠리 블랙앤드데커 972GB 탈취 주장</title>
+<link>https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl</guid>
+<pubDate>Fri, 18 Dec 2026 04:13:16 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[고객 920만 명 정보와 지원 티켓 720만 건(DEWALT 포함) 탈취를 주장했습니다.]]></description>
+</item>
+<item>
+<title>🌐 📱 안드로이드 위챗, 제로클릭 스파이웨어 결함 공개</title>
+<link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link>
+<guid isPermaLink="false">https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</guid>
+<pubDate>Fri, 18 Dec 2026 04:13:15 +0900</pubDate>
+<category>The Hacker News</category>
+<description><![CDATA[수락 안 한 친구요청만으로 코드 실행이 가능했으며 10월 패치됐습니다.]]></description>
+</item>
+<item>
+<title>🇵🇱 🏭 폴란드 국영 에너지 '오를렌' 해킹, 거래·결제 타격</title>
+<link>https://zdnet.co.kr/view/?no=20261218010401</link>
+<guid isPermaLink="false">https://zdnet.co.kr/view/?no=20261218010401</guid>
+<pubDate>Fri, 18 Dec 2026 04:13:14 +0900</pubDate>
+<category>ZDNet Korea</category>
+<description><![CDATA[랜섬웨어 정황으로 가스 거래 중단 및 3,500개 주유소 현장 결제에 차질이 빚어졌습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 KISA, 아파치 톰캣 취약점 17개 패치 권고</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210324</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210324</guid>
+<pubDate>Fri, 18 Dec 2026 04:13:13 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[인증 우회·민감정보 노출 등 17개 결함에 대해 기업·공공·금융권 패치를 권고했습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 닷즈, OTT 계정 공유 'GBUTS' 개인정보 유출 의심</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE9xdWxRNVFGVEl0SER3Q0loaFhrbnRkRGxzQnE3NHB2cTlLRm5Gb2pXQ05RTnpRRjV5V25hdHNHaXA1M0ZVRy02NzZsWV8yV0d0U01wLW83RXZ0ckczdjhGajZpVkhjcEdQeDhN?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMia0FVX3lxTE9xdWxRNVFGVEl0SER3Q0loaFhrbnRkRGxzQnE3NHB2cTlLRm5Gb2pXQ05RTnpRRjV5V25hdHNHaXA1M0ZVRy02NzZsWV8yV0d0U01wLW83RXZ0ckczdjhGajZpVkhjcEdQeDhN?oc=5</guid>
+<pubDate>Fri, 18 Dec 2026 04:13:12 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[OTT 공유 플랫폼 GBUTS에서 개인정보 유출 의심 정황이 포착됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💻 패스트뷰 '뷰어스' 해킹, 파트너 계정정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210318</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210318</guid>
+<pubDate>Fri, 18 Dec 2026 04:13:11 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[12월 8일 관리자 시스템 불법 접근으로 파트너 이메일·권한 등이 유출됐습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 💳 마트페이 해킹, 모바일카드 CVC·회원정보 유출</title>
+<link>https://www.nbntv.co.kr/news/articleView.html?idxno=4029285</link>
+<guid isPermaLink="false">https://www.nbntv.co.kr/news/articleView.html?idxno=4029285</guid>
+<pubDate>Fri, 18 Dec 2026 04:13:10 +0900</pubDate>
+<category>내외경제TV</category>
+<description><![CDATA[12일 비인가 접근으로 회원정보와 카드번호·CVC가 유출돼 카드를 전면 교체했습니다.]]></description>
+</item>
+<item>
+<title>🇰🇷 🛒 국내 대형 이커머스 S사 정보 다크웹 판매 주장</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210333</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210333</guid>
+<pubDate>Fri, 18 Dec 2026 04:13:09 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[S사 고객정보·주문·결제내역 대량 판매글이 다크웹에 올라 진위 확인 중입니다.]]></description>
+</item>
 <item>
 <title>🌐 🛒 TakeOver, 중동 KFC 운영사 해킹 주장</title>
 <link>https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy</link>
@@ -29,78 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 20:27:22 +0900</pubDate>
 <category>CNA</category>
 <description><![CDATA[외교·안보·방산 Signal 표적 러 피싱 경고.]]></description>
-</item>
-<item>
-<title>🌐 📱 GhostBroker 모바일 악성코드</title>
-<link>https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</link>
-<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</guid>
-<pubDate>Thu, 17 Dec 2026 19:10:25 +0900</pubDate>
-<category>BleepingComputer</category>
-<description><![CDATA[가짜 투자 플랫폼 AuroraEx를 통해 유포된 GhostBroker(안드로이드 133개 취약점 루팅·원격제어)와 DarkSwordBroker(iOS 키체인·150여 개 암호화폐 지갑 탈취)가 발견됐습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏦 올스테이트 전산 장애, AI 사이버 공격 지목</title>
-<link>https://www.boannews.com/news/articleView.html?idxno=148056</link>
-<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148056</guid>
-<pubDate>Thu, 17 Dec 2026 18:54:45 +0900</pubDate>
-<category>보안뉴스</category>
-<description><![CDATA[미국 보험사 올스테이트가 11월 전산망 이상 활동 원인으로 AI 사이버 공격을 지목해 SEC에 공시하고 앱 차단 등으로 상담·신규 가입에 차질이 빚어졌습니다.]]></description>
-</item>
-<item>
-<title>🇨🇦 🛒 N0n, 알도(ALDO) 온라인 방문자 추적·매출 데이터 탈취 주장</title>
-<link>https://www.ransomware.live/id/QUxETyBHcm91cCBJbmMuQE4wbg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QUxETyBHcm91cCBJbmMuQE4wbg</guid>
-<pubDate>Thu, 17 Dec 2026 18:44:02 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 신발 유통 알도 그룹의 2만여 온라인 방문자 실시간 검색·열람 이력과 4만6천여 상품 매출 데이터 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 💳 N0n, 핀테크 Amount 대출자 21.9만 명 SSN·DB 접속정보 탈취 주장</title>
-<link>https://www.ransomware.live/id/QW1vdW50IEluYy5ATjBu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QW1vdW50IEluYy5ATjBu</guid>
-<pubDate>Thu, 17 Dec 2026 18:44:01 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 대출자 21만9천 명 이름·주소·생년월일·SSN·신용점수와 평문 운영 DB 접속 문자열 등 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 N0n, 아스파이어(Aspire) 8,578만 회원·결제 내역 탈취 주장</title>
-<link>https://www.ransomware.live/id/QXNwaXJlIExpZmVzdHlsZXNATjBu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QXNwaXJlIExpZmVzdHlsZXNATjBu</guid>
-<pubDate>Thu, 17 Dec 2026 18:44:00 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 글로벌 컨시어지 아스파이어 회원 8,578만 명의 이름·집주소·전화·이메일과 카드 결제 내역 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇯🇵 🏥 N0n, 일본 시오노기 제약 미국 환자 처방 데이터 탈취 주장</title>
-<link>https://www.ransomware.live/id/U2hpb25vZ2kgJiBDby4sIEx0ZC5ATjBu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U2hpb25vZ2kgJiBDby4sIEx0ZC5ATjBu</guid>
-<pubDate>Thu, 17 Dec 2026 18:43:59 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 시오노기 제약 미국 제품군 환자 수백만 건의 처방 청구·본인부담금·의사 실명 및 병원 주소 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 N0n, 할리데이비슨 고객 채팅·직원 명단 탈취 주장</title>
-<link>https://www.ransomware.live/id/SGFybGV5IERhdmlkc29uIE1vdG9yIENvbXBhbnlATjBu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SGFybGV5IERhdmlkc29uIE1vdG9yIENvbXBhbnlATjBu</guid>
-<pubDate>Thu, 17 Dec 2026 18:43:58 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 할리데이비슨 쇼핑객 상담 채팅 8,127건(메시지 6만 건)과 직원 이름·이메일 명단 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏥 N0n, 푸마 바이오테크놀로지 암 환자 처방 데이터 탈취 주장</title>
-<link>https://www.ransomware.live/id/UHVtYSBCaW90ZWNobm9sb2d5LCBJbmMuQE4wbg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/UHVtYSBCaW90ZWNobm9sb2d5LCBJbmMuQE4wbg</guid>
-<pubDate>Thu, 17 Dec 2026 18:43:57 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 유방암 치료제 관련 환자 진단 청구와 환자-처방의 연결 데이터 116만 행 및 고객 주소 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 N0n, 하만(Harman) 39만 계정·GPS·음성녹음 탈취 주장</title>
-<link>https://www.ransomware.live/id/SGFybWFuIEludGVybmF0aW9uYWwgSW5kdXN0cmllcywgSW5jb3Jwb3JhdGVkQE4wbg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/SGFybWFuIEludGVybmF0aW9uYWwgSW5kdXN0cmllcywgSW5jb3Jwb3JhdGVkQE4wbg</guid>
-<pubDate>Thu, 17 Dec 2026 18:43:56 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 하만 커넥티드카 39만 계정(이메일·비번해시)과 차량 GPS 69만 건·음성녹음 7만 건 탈취를 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
