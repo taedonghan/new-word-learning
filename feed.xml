@@ -4,103 +4,103 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 18:25:10 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:43:40 +0900</lastBuildDate>
 <ttl>15</ttl>
 <item>
-<title>🌐 🏛️ 용역 해킹 의심 조직 TA393, 걸프 정부·에너지 기관 표적 피싱</title>
-<link>https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html</guid>
-<pubDate>Thu, 17 Dec 2026 18:25:11 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[프루프포인트가 UAE·사우디 정부·투자·에너지 기관을 겨냥해 MS·애플 계정과 시그널 대화를 탈취하는 TA393 표적 피싱 캠페인을 공개했습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 바라쿠다 ESG 치명적 결함(CVE-2026-151754) 실제 악용</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html</guid>
-<pubDate>Thu, 17 Dec 2026 18:25:10 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[바라쿠다 이메일 보안 게이트웨이(ESG)의 무인증 명령 실행 결함(CVSS 9.2)이 실제 악용돼 루트 권한 탈취와 로그 삭제가 확인됐습니다. 패치 적용이 필요합니다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🛒 로빈슨스 로열티 협력사 해킹, 고객정보 유출</title>
-<link>https://www.channelnewsasia.com/singapore/robinsons-data-breach-loyalty-programme-yotpo-6722576</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/robinsons-data-breach-loyalty-programme-yotpo-6722576</guid>
-<pubDate>Thu, 17 Dec 2026 17:25:32 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[싱가포르 백화점 로빈슨스의 로열티 운영사 요트포(Yotpo)가 해킹돼 고객 이름·이메일·연락처·주문정보가 노출됐습니다. 결제정보는 제외됐으며 PDPC에 신고했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 📱 콴다 해킹, 회원 9,490명 개인정보 유출</title>
-<link>https://www.news1.kr/it-science/internet-platform/6390604</link>
-<guid isPermaLink="false">https://www.news1.kr/it-science/internet-platform/6390604</guid>
-<pubDate>Thu, 17 Dec 2026 16:55:10 +0900</pubDate>
-<category>뉴스1</category>
-<description><![CDATA[AI 학습 플랫폼 콴다 시스템이 해킹돼 9,490명의 이름·연락처·보호자 번호·시험지·AI 튜터 대화 등이 유출되고 37명 계정에 무단 로그인됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 드루팔 JSON:API 치명적 결함 실제 악용</title>
-<link>https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</guid>
-<pubDate>Thu, 17 Dec 2026 16:25:04 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[드루팔 JSON:API 결함(CVE-2026-154269)이 실제 악용돼 비로그인 상태로 제한 데이터가 노출될 수 있어 긴급 패치가 배포됐습니다.]]></description>
-</item>
-<item>
-<title>🇸🇬 🛒 싱가포르 드링키스, 클라우드 침해로 3.8만명 유출</title>
-<link>https://www.channelnewsasia.com/singapore/drinkies-sg-data-breach-asia-pacific-breweries-6722421</link>
-<guid isPermaLink="false">https://www.channelnewsasia.com/singapore/drinkies-sg-data-breach-asia-pacific-breweries-6722421</guid>
-<pubDate>Thu, 17 Dec 2026 15:55:05 +0900</pubDate>
-<category>CNA</category>
-<description><![CDATA[주류 플랫폼 드링키스 클라우드 무단 접근으로 3만8천여 명의 이름·연락처·주문내역 등이 유출됐습니다.]]></description>
-</item>
-<item>
-<title>🌐 🏦 산구이스, 초고액자산가 자문사 FTI 해킹 주장</title>
-<link>https://www.ransomware.live/id/RlRJIMK3IFVITlcgRklEVUNJQVJZQFNhbmd1aXM</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/RlRJIMK3IFVITlcgRklEVUNJQVJZQFNhbmd1aXM</guid>
-<pubDate>Thu, 17 Dec 2026 15:39:48 +0900</pubDate>
+<title>🇨🇦 🛒 N0n, 알도(ALDO) 온라인 방문자 추적·매출 데이터 탈취 주장</title>
+<link>https://www.ransomware.live/id/QUxETyBHcm91cCBJbmMuQE4wbg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QUxETyBHcm91cCBJbmMuQE4wbg</guid>
+<pubDate>Thu, 17 Dec 2026 18:44:02 +0900</pubDate>
 <category>Ransomware.live</category>
-<description><![CDATA[신흥 랜섬웨어 조직 산구이스가 FTI 초고액자산가 고객 4,614명의 실명·신탁ID·약 2.9억 달러 잔액 등 19만여 건을 탈취했다고 주장했습니다.]]></description>
+<description><![CDATA[N0n이 신발 유통 알도 그룹의 2만여 온라인 방문자 실시간 검색·열람 이력과 4만6천여 상품 매출 데이터 탈취를 주장했습니다.]]></description>
 </item>
 <item>
-<title>🇺🇸 🏛️ 리시다, 미 체스터필드 타운십 해킹 주장</title>
-<link>https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE</guid>
-<pubDate>Thu, 17 Dec 2026 15:27:34 +0900</pubDate>
+<title>🇺🇸 💳 N0n, 핀테크 Amount 대출자 21.9만 명 SSN·DB 접속정보 탈취 주장</title>
+<link>https://www.ransomware.live/id/QW1vdW50IEluYy5ATjBu</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QW1vdW50IEluYy5ATjBu</guid>
+<pubDate>Thu, 17 Dec 2026 18:44:01 +0900</pubDate>
 <category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 리시다가 미시간주 체스터필드 타운십을 공격해 사회보장번호 1,166건·신분증 사본 등 대량 탈취를 주장했습니다.]]></description>
+<description><![CDATA[N0n이 대출자 21만9천 명 이름·주소·생년월일·SSN·신용점수와 평문 운영 DB 접속 문자열 등 탈취를 주장했습니다.]]></description>
 </item>
 <item>
-<title>🇰🇷 💳 티머니모빌리티 PG 해킹, 결제내역 8만6천건 유출</title>
-<link>https://www.fnnews.com/news/202612171342538145</link>
-<guid isPermaLink="false">https://www.fnnews.com/news/202612171342538145</guid>
-<pubDate>Thu, 17 Dec 2026 13:54:37 +0900</pubDate>
-<category>파이낸셜뉴스</category>
-<description><![CDATA[비정상 시스템 호출로 주문자명·휴대전화·암호화 카드번호 등 결제내역 8만6,734건과 가맹점 정산정보 256건 유출. 유출 경로 차단 후 KISA 신고.]]></description>
+<title>🇺🇸 🏢 N0n, 아스파이어(Aspire) 8,578만 회원·결제 내역 탈취 주장</title>
+<link>https://www.ransomware.live/id/QXNwaXJlIExpZmVzdHlsZXNATjBu</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/QXNwaXJlIExpZmVzdHlsZXNATjBu</guid>
+<pubDate>Thu, 17 Dec 2026 18:44:00 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 글로벌 컨시어지 아스파이어 회원 8,578만 명의 이름·집주소·전화·이메일과 카드 결제 내역 탈취를 주장했습니다.]]></description>
 </item>
 <item>
-<title>🇨🇦 🏛️ 앨버타 주정부, 개인정보 유출 공식 인정</title>
-<link>https://ceoeconomy.com/kr/article/alberta-government-confirms-data-breach-after-initially-denying-hacker-groups</link>
-<guid isPermaLink="false">https://ceoeconomy.com/kr/article/alberta-government-confirms-data-breach-after-initially-denying-hacker-groups</guid>
-<pubDate>Thu, 17 Dec 2026 13:40:03 +0900</pubDate>
-<category>CEO경제신문</category>
-<description><![CDATA[아주르 523GB 탈취 주장 부인 뒤 입장 번복해 주민 유출 인정. 규모 조사 중.]]></description>
+<title>🇯🇵 🏥 N0n, 일본 시오노기 제약 미국 환자 처방 데이터 탈취 주장</title>
+<link>https://www.ransomware.live/id/U2hpb25vZ2kgJiBDby4sIEx0ZC5ATjBu</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U2hpb25vZ2kgJiBDby4sIEx0ZC5ATjBu</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:59 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 시오노기 제약 미국 제품군 환자 수백만 건의 처방 청구·본인부담금·의사 실명 및 병원 주소 탈취를 주장했습니다.]]></description>
 </item>
 <item>
-<title>🌐 💻 13개국 공조로 아키라 랜섬웨어 서버 300개 차단</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210301</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210301</guid>
-<pubDate>Thu, 17 Dec 2026 13:40:02 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[유로폴 등 13개국 합동 작전으로 아키라 등 불법 호스팅 용의자 체포, 서버·도메인 300여 개 폐쇄 및 300만 유로 이상 압수.]]></description>
+<title>🇺🇸 🏭 N0n, 할리데이비슨 고객 채팅·직원 명단 탈취 주장</title>
+<link>https://www.ransomware.live/id/SGFybGV5IERhdmlkc29uIE1vdG9yIENvbXBhbnlATjBu</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SGFybGV5IERhdmlkc29uIE1vdG9yIENvbXBhbnlATjBu</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:58 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 할리데이비슨 쇼핑객 상담 채팅 8,127건(메시지 6만 건)과 직원 이름·이메일 명단 탈취를 주장했습니다.]]></description>
 </item>
 <item>
-<title>🇰🇷 🏦 SC제일은행 인터넷뱅킹 부가서비스 해킹, 236명 유출</title>
-<link>https://www.fnnews.com/news/202612171313337653</link>
-<guid isPermaLink="false">https://www.fnnews.com/news/202612171313337653</guid>
-<pubDate>Thu, 17 Dec 2026 13:27:34 +0900</pubDate>
-<category>파이낸셜뉴스</category>
-<description><![CDATA[인터넷뱅킹 부가서비스 비정상 조회 시도로 고객 236명의 이용자번호·입출금 계좌번호 유출. 서비스 중단·의심 IP 차단 및 전수 점검 중.]]></description>
+<title>🇺🇸 🏥 N0n, 푸마 바이오테크놀로지 암 환자 처방 데이터 탈취 주장</title>
+<link>https://www.ransomware.live/id/UHVtYSBCaW90ZWNobm9sb2d5LCBJbmMuQE4wbg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UHVtYSBCaW90ZWNobm9sb2d5LCBJbmMuQE4wbg</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:57 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 유방암 치료제 관련 환자 진단 청구와 환자-처방의 연결 데이터 116만 행 및 고객 주소 탈취를 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏭 N0n, 하만(Harman) 39만 계정·GPS·음성녹음 탈취 주장</title>
+<link>https://www.ransomware.live/id/SGFybWFuIEludGVybmF0aW9uYWwgSW5kdXN0cmllcywgSW5jb3Jwb3JhdGVkQE4wbg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SGFybWFuIEludGVybmF0aW9uYWwgSW5kdXN0cmllcywgSW5jb3Jwb3JhdGVkQE4wbg</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:56 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 하만 커넥티드카 39만 계정(이메일·비번해시)과 차량 GPS 69만 건·음성녹음 7만 건 탈취를 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇫🇷 🏭 N0n, 프랑스 소네파르(Sonepar) 10개국 직원·카탈로그 탈취 주장</title>
+<link>https://www.ransomware.live/id/U29uZXBhckBOMG4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/U29uZXBhckBOMG4</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:55 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 글로벌 전기유통 소네파르 10개국 직원 이름·이메일과 105GB 검색 인덱스·1,800만 카탈로그 탈취를 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇦🇪 🛒 N0n, UAE 홈센터(Home Centre) 회원 146만 명 유출 주장</title>
+<link>https://www.ransomware.live/id/SG9tZSBDZW50cmVATjBu</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/SG9tZSBDZW50cmVATjBu</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:54 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 중동 가구유통 홈센터 로열티 회원 145만9천 명의 실명·이메일·전화번호·생년월일 등 탈취를 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏢 N0n, 스트리밍 가이아(Gaia) 구독자 625만 건 탈취 주장</title>
+<link>https://www.ransomware.live/id/R2FpYUBOMG4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/R2FpYUBOMG4</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:53 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 미국 스트리밍 서비스 가이아의 구독자 625만 건·결제 및 추천 정산 기록·소비자 이메일 등 탈취를 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇺🇸 🏛️ N0n, 비영리 LVCIL 취약계층 개인정보 탈취 주장</title>
+<link>https://www.ransomware.live/id/TGVoaWdoIFZhbGxleSBDZW50ZXIgZm9yIEluZGVwZW5kZW50IExpdmluZ0BOMG4</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TGVoaWdoIFZhbGxleSBDZW50ZXIgZm9yIEluZGVwZW5kZW50IExpdmluZ0BOMG4</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:52 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 미국 비영리기관 LVCIL의 취약계층 이용자 개인정보, 직원·자원봉사자 연락처, 재무제표 탈취를 주장했습니다.]]></description>
+</item>
+<item>
+<title>🇨🇦 🏥 N0n, 내셔널 덴탈(National Dental) 고객·금융자료 탈취 주장</title>
+<link>https://www.ransomware.live/id/TmF0aW9uYWwgRGVudGFsQE4wbg</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/TmF0aW9uYWwgRGVudGFsQE4wbg</guid>
+<pubDate>Thu, 17 Dec 2026 18:43:51 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[N0n이 북미 치과·의사 연락처 1만7,275건, 이메일 4만8천 건과 은행명세서·법인카드·세무자료 탈취를 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
