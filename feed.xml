@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 18:54:45 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:10:25 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 📱 GhostBroker 모바일 악성코드</title>
+<link>https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</link>
+<guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/</guid>
+<pubDate>Thu, 17 Dec 2026 19:10:25 +0900</pubDate>
+<category>BleepingComputer</category>
+<description><![CDATA[가짜 투자 플랫폼 AuroraEx를 통해 유포된 GhostBroker(안드로이드 133개 취약점 루팅·원격제어)와 DarkSwordBroker(iOS 키체인·150여 개 암호화폐 지갑 탈취)가 발견됐습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏦 올스테이트 전산 장애, AI 사이버 공격 지목</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148056</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 18:43:53 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[N0n이 미국 스트리밍 서비스 가이아의 구독자 625만 건·결제 및 추천 정산 기록·소비자 이메일 등 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏛️ N0n, 비영리 LVCIL 취약계층 개인정보 탈취 주장</title>
-<link>https://www.ransomware.live/id/TGVoaWdoIFZhbGxleSBDZW50ZXIgZm9yIEluZGVwZW5kZW50IExpdmluZ0BOMG4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TGVoaWdoIFZhbGxleSBDZW50ZXIgZm9yIEluZGVwZW5kZW50IExpdmluZ0BOMG4</guid>
-<pubDate>Thu, 17 Dec 2026 18:43:52 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 미국 비영리기관 LVCIL의 취약계층 이용자 개인정보, 직원·자원봉사자 연락처, 재무제표 탈취를 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
