@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 11:10:48 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:39:15 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 🏢 LG 4개 계열사, 임직원 포털 ID 유출 신고</title>
+<link>https://www.donga.com/news/Economy/article/all/20261217/135216214/1</link>
+<guid isPermaLink="false">https://www.donga.com/news/Economy/article/all/20261217/135216214/1</guid>
+<pubDate>Thu, 17 Dec 2026 12:39:15 +0900</pubDate>
+<category>동아일보</category>
+<description><![CDATA[LG CNS·LG엔솔·LG전자·LG화학이 임직원 포털 계정 ID 유출 정황을 확인해 개인정보위에 신고하고 비밀번호 변경을 당부했습니다.]]></description>
+</item>
 <item>
 <title>🇰🇷 🏭 광안이앤씨 해킹, 주민번호·계좌 유출 우려</title>
 <link>https://www.dailysecu.com/news/articleView.html?idxno=210296</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 09:39:27 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 Thegentlemen이 미 반도체 기업 인텔을 피해 목록에 올렸습니다. 구체적 유출 규모는 공개하지 않았습니다.]]></description>
-</item>
-<item>
-<title>🌐 💻 VMware vCenter 인증 우회, 서명키 탈취 확인</title>
-<link>https://www.dailysecu.com/news/articleView.html?idxno=210292</link>
-<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210292</guid>
-<pubDate>Thu, 17 Dec 2026 09:39:26 +0900</pubDate>
-<category>데일리시큐</category>
-<description><![CDATA[CVE-2026-123903 실제 악용 과정에서 공격자가 관리자 계정 생성 후 인증 토큰 서명키까지 탈취한 정황이 확인됐습니다.]]></description>
 </item>
 </channel>
 </rss>
