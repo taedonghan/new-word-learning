@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 07:41:33 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 08:40:02 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💻 모비릭스 해킹, 임직원·이용자 정보 유출</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210334</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210334</guid>
+<pubDate>Fri, 18 Dec 2026 08:40:02 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[코스닥 상장 모바일 게임사 모비릭스가 외부 해킹 공격으로 임직원과 게임 이용자의 개인정보가 유출된 사실을 공개했습니다.]]></description>
+</item>
 <item>
 <title>🇺🇸 🏦 Emperador, 베인캐피탈 CRM·사용자 DB 유출 주장</title>
 <link>https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 04:13:13 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[인증 우회·민감정보 노출 등 17개 결함에 대해 기업·공공·금융권 패치를 권고했습니다.]]></description>
-</item>
-<item>
-<title>🇰🇷 💻 닷즈, OTT 계정 공유 'GBUTS' 개인정보 유출 의심</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE9xdWxRNVFGVEl0SER3Q0loaFhrbnRkRGxzQnE3NHB2cTlLRm5Gb2pXQ05RTnpRRjV5V25hdHNHaXA1M0ZVRy02NzZsWV8yV0d0U01wLW83RXZ0ckczdjhGajZpVkhjcEdQeDhN?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMia0FVX3lxTE9xdWxRNVFGVEl0SER3Q0loaFhrbnRkRGxzQnE3NHB2cTlLRm5Gb2pXQ05RTnpRRjV5V25hdHNHaXA1M0ZVRy02NzZsWV8yV0d0U01wLW83RXZ0ckczdjhGajZpVkhjcEdQeDhN?oc=5</guid>
-<pubDate>Fri, 18 Dec 2026 04:13:12 +0900</pubDate>
-<category>내외경제TV</category>
-<description><![CDATA[OTT 공유 플랫폼 GBUTS에서 개인정보 유출 의심 정황이 포착됐습니다.]]></description>
 </item>
 </channel>
 </rss>
