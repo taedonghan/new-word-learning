@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 13:40:02 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:54:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 💳 티머니모빌리티 PG 해킹, 결제내역 8만6천건 유출</title>
+<link>https://www.fnnews.com/news/202612171342538145</link>
+<guid isPermaLink="false">https://www.fnnews.com/news/202612171342538145</guid>
+<pubDate>Thu, 17 Dec 2026 13:54:37 +0900</pubDate>
+<category>파이낸셜뉴스</category>
+<description><![CDATA[비정상 시스템 호출로 주문자명·휴대전화·암호화 카드번호 등 결제내역 8만6,734건과 가맹점 정산정보 256건 유출. 유출 경로 차단 후 KISA 신고.]]></description>
+</item>
 <item>
 <title>🇨🇦 🏛️ 앨버타 주정부, 개인정보 유출 공식 인정</title>
 <link>https://ceoeconomy.com/kr/article/alberta-government-confirms-data-breach-after-initially-denying-hacker-groups</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 09:56:39 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[랜섬웨어 조직 더젠틀맨이 Visa 자회사인 금융사기 방지 보안기업 바이오캐치에서 핵심 파일 130만 건을 탈취했다고 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏢 데이터센터 기업 디지털 리얼티, 1.1TB 유출 주장</title>
-<link>https://www.ransomware.live/id/RGlnaXRhbCBSZWFsdHlAdGhlZ2VudGxlbWVu</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/RGlnaXRhbCBSZWFsdHlAdGhlZ2VudGxlbWVu</guid>
-<pubDate>Thu, 17 Dec 2026 09:56:38 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 더젠틀맨이 글로벌 데이터센터 기업 디지털 리얼티에서 1.1TB 핵심 데이터를 탈취했다고 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
