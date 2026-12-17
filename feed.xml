@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:25:04 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 16:55:10 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇰🇷 📱 콴다 해킹, 회원 9,490명 개인정보 유출</title>
+<link>https://www.news1.kr/it-science/internet-platform/6390604</link>
+<guid isPermaLink="false">https://www.news1.kr/it-science/internet-platform/6390604</guid>
+<pubDate>Thu, 17 Dec 2026 16:55:10 +0900</pubDate>
+<category>뉴스1</category>
+<description><![CDATA[AI 학습 플랫폼 콴다 시스템이 해킹돼 9,490명의 이름·연락처·보호자 번호·시험지·AI 튜터 대화 등이 유출되고 37명 계정에 무단 로그인됐습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 드루팔 JSON:API 치명적 결함 실제 악용</title>
 <link>https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 11:10:48 +0900</pubDate>
 <category>데일리시큐</category>
 <description><![CDATA[전기·통신 공사업체 광안이앤씨가 외부 해킹으로 성명·주민등록번호·계좌번호 등 개인정보 유출 가능성이 확인돼 관계기관 신고 후 조사 중입니다.]]></description>
-</item>
-<item>
-<title>🇸🇦 🏭 사우디 아크와 파워, 351GB 탈취 주장</title>
-<link>https://www.ransomware.live/id/QUNXQSBQb3dlckB0aGVnZW50bGVtZW4</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QUNXQSBQb3dlckB0aGVnZW50bGVtZW4</guid>
-<pubDate>Thu, 17 Dec 2026 09:56:43 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[랜섬웨어 조직 더젠틀맨이 사우디 에너지·담수화 기업 아크와 파워에서 351GB 데이터를 탈취했다고 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
