@@ -392,6 +392,43 @@ export const terms: Term[] = [
       url: "https://www.un.org/en/climatechange/science/climate-issues/greenwashing",
     },
   },
+    {
+    id: "slopaganda",
+    name: "슬로파간다",
+    english: "Slopaganda",
+    aliases: ["슬롭파간다", "slop propaganda", "AI 선전물"],
+    category: "AI·디지털",
+    color: "peach",
+    icon: "sparkles",
+    definition:
+      "생성형 AI로 싸고 빠르게 대량으로 만들어 주로 소셜 미디어로 퍼뜨리는 저품질 선전물.",
+    beginner:
+      "AI로 뚝딱 만든 엉성한 그림이나 영상이 SNS에 잔뜩 올라올 때가 있죠. 그게 사람들을 특정한 생각으로 몰아가려고 만든 거라면 슬로파간다예요. AI가 만든 질 낮은 콘텐츠를 뜻하는 '슬롭'과 선전을 뜻하는 '프로파간다'를 합친 말이에요. 가짜인 게 뻔해 보여도 자꾸 보면 마음이 흔들릴 수 있어요.",
+    expert:
+      "slop(AI가 만든 저품질 콘텐츠)과 propaganda를 합친 말로, 옥스퍼드 사전은 '생성형 AI로 제작되어 특히 소셜 미디어로 널리 유포되는 저품질 선전물'로 정의합니다. 1920년대에는 엉성한 선전을 가리키는 말이었지만, 생성형 AI가 등장하면서 정치적 메시지를 자동으로 대량 생산하고 퍼뜨리는 현상을 뜻하게 됐습니다. 정교함보다 양과 속도, 감정적 반응에 기대는 것이 특징입니다.",
+    example:
+      "선거를 앞두고 특정 후보를 조롱하는 AI 합성 이미지가 SNS에 쏟아지자, 전문가들은 이를 슬로파간다라고 지적했다.",
+    caution:
+      "AI로 만든 콘텐츠가 모두 슬로파간다인 것은 아닙니다. 특정 주장이나 견해로 사람들을 이끌려는 선전 목적이 있어야 합니다. 또 뻔히 가짜처럼 보인다고 해서 영향력이 없는 것도 아닙니다.",
+    source: {
+      name: "Oxford University Press · Word of the Year 2026: slopaganda",
+      url: "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/",
+    },
+    comic: {
+      beginner: [
+        { title: "SNS에 이상한 그림이?", text: "총을 든 거위 떼가 행진하는 AI 그림이 피드에 올라왔어요.", scene: "question" },
+        { title: "AI가 순식간에 뚝딱", text: "AI로 이런 그림을 몇 초 만에 수백 장씩 만들 수 있어요.", scene: "robot" },
+        { title: "여기저기 퍼져요", text: "엉성해도 웃기고 자극적이라 공유가 계속 늘어나요.", scene: "growth" },
+        { title: "이게 슬로파간다!", text: "생각을 몰아가려는 AI 저품질 선전물이에요. 누가 왜 만들었는지 생각해 봐요.", scene: "check" },
+      ],
+      expert: [
+        { title: "생성형 AI로 대량 제작", text: "적은 비용으로 이미지·영상·글을 실시간으로 쏟아낼 수 있습니다.", scene: "robot" },
+        { title: "SNS를 타고 확산", text: "특정 집단을 겨냥해 반복해서 보여 주며 빠르게 퍼집니다.", scene: "growth" },
+        { title: "사실보다 감정을 겨냥", text: "복잡한 문제를 단순한 메시지로 줄여 감정적 반응을 끌어냅니다.", scene: "question" },
+        { title: "출처와 의도 확인", text: "누가 만들었는지, 어떤 주장을 밀고 있는지 원 출처로 검증합니다.", scene: "check" },
+      ],
+    },
+  },
 ];
 export function normalize(value: string) {
   return value.toLowerCase().replace(/[\s·\-_]/g, "");
