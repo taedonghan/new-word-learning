@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Thu, 17 Dec 2026 18:43:40 +0900</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:54:45 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇺🇸 🏦 올스테이트 전산 장애, AI 사이버 공격 지목</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148056</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148056</guid>
+<pubDate>Thu, 17 Dec 2026 18:54:45 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[미국 보험사 올스테이트가 11월 전산망 이상 활동 원인으로 AI 사이버 공격을 지목해 SEC에 공시하고 앱 차단 등으로 상담·신규 가입에 차질이 빚어졌습니다.]]></description>
+</item>
 <item>
 <title>🇨🇦 🛒 N0n, 알도(ALDO) 온라인 방문자 추적·매출 데이터 탈취 주장</title>
 <link>https://www.ransomware.live/id/QUxETyBHcm91cCBJbmMuQE4wbg</link>
@@ -93,14 +101,6 @@
 <pubDate>Thu, 17 Dec 2026 18:43:52 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[N0n이 미국 비영리기관 LVCIL의 취약계층 이용자 개인정보, 직원·자원봉사자 연락처, 재무제표 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇨🇦 🏥 N0n, 내셔널 덴탈(National Dental) 고객·금융자료 탈취 주장</title>
-<link>https://www.ransomware.live/id/TmF0aW9uYWwgRGVudGFsQE4wbg</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/TmF0aW9uYWwgRGVudGFsQE4wbg</guid>
-<pubDate>Thu, 17 Dec 2026 18:43:51 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[N0n이 북미 치과·의사 연락처 1만7,275건, 이메일 4만8천 건과 은행명세서·법인카드·세무자료 탈취를 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
