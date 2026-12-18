@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 10:39:37 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:11:13 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 PHP mod_php 치명적 취약점 2건 수정</title>
+<link>https://www.dailysecu.com/news/articleView.html?idxno=210338</link>
+<guid isPermaLink="false">https://www.dailysecu.com/news/articleView.html?idxno=210338</guid>
+<pubDate>Fri, 18 Dec 2026 11:11:13 +0900</pubDate>
+<category>데일리시큐</category>
+<description><![CDATA[아파치 mod_php에서 원격 코드 실행이 가능한 취약점 2건(CVSS 9.2)이 수정됐습니다. 외부 공개 서버는 PHP-FPM 전환 또는 최신 버전 패치가 필요합니다.]]></description>
+</item>
 <item>
 <title>🇵🇭 🏭 SoulGroup 랜섬웨어, 필리핀 펩시콜라(PCPPI) 침해 주장</title>
 <link>https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 04:13:17 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[스위스 최대 전자제품 온라인몰 고객 기록 45만 건 이상 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏭 Redwire, 스탠리 블랙앤드데커 972GB 탈취 주장</title>
-<link>https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl</guid>
-<pubDate>Fri, 18 Dec 2026 04:13:16 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[고객 920만 명 정보와 지원 티켓 720만 건(DEWALT 포함) 탈취를 주장했습니다.]]></description>
 </item>
 </channel>
 </rss>
