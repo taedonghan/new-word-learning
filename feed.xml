@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 12:39:47 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:56:23 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🇰🇷 🏦 상상인플러스저축은행, 계좌번호·통장 비밀번호 유출</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148100</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148100</guid>
+<pubDate>Fri, 18 Dec 2026 12:56:23 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[16일 고객 개인신용정보 외부 유출을 확인해 성명·사용자ID·계좌번호와 4자리 통장비밀번호 포함 가능성이 있어 즉시 변경을 당부했습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 🇰🇷 🏛️ 국립항공박물관, 내부 직원 권한 외 개인정보 열람·유출</title>
 <link>https://www.boannews.com/news/articleView.html?idxno=148098</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 07:41:35 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Emperador가 체인스택의 인프라 맵과 퇴역 API 키 14개(20.5KB) 탈취를 주장했다. 해당 키와 자격증명은 만료돼 작동하지 않는다.]]></description>
-</item>
-<item>
-<title>🌐 💳 Emperador, 이토로(eToro) 48.6만 계정 유출 주장</title>
-<link>https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y</guid>
-<pubDate>Fri, 18 Dec 2026 07:41:34 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Emperador가 글로벌 투자 플랫폼 이토로의 48만 6,064개 계정(8MB) 유출을 주장했다. 사용자명·이름·인증 등급 등이며 이메일·비밀번호·KYC는 제외됐다.]]></description>
 </item>
 </channel>
 </rss>
