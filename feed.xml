@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 08:54:19 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 10:39:37 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🇵🇭 🏭 SoulGroup 랜섬웨어, 필리핀 펩시콜라(PCPPI) 침해 주장</title>
+<link>https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA</link>
+<guid isPermaLink="false">https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA</guid>
+<pubDate>Fri, 18 Dec 2026 10:39:37 +0900</pubDate>
+<category>Ransomware.live</category>
+<description><![CDATA[랜섬웨어 조직 SoulGroup이 연매출 8억 달러·직원 5,000명 규모의 필리핀 펩시콜라 제조·유통 대기업 PCPPI를 피해 목록에 등재했습니다.]]></description>
+</item>
 <item>
 <title>🌐 💻 Node.js JSON.parse() 치명적 RCE 긴급 패치</title>
 <link>https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 04:13:16 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[고객 920만 명 정보와 지원 티켓 720만 건(DEWALT 포함) 탈취를 주장했습니다.]]></description>
-</item>
-<item>
-<title>🌐 📱 안드로이드 위챗, 제로클릭 스파이웨어 결함 공개</title>
-<link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</guid>
-<pubDate>Fri, 18 Dec 2026 04:13:15 +0900</pubDate>
-<category>The Hacker News</category>
-<description><![CDATA[수락 안 한 친구요청만으로 코드 실행이 가능했으며 10월 패치됐습니다.]]></description>
 </item>
 </channel>
 </rss>
