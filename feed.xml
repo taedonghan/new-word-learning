@@ -4,8 +4,16 @@
 <title>태동 님 보안사고 속보</title>
 <description>국내외 보안사고·침해·개인정보 유출·긴급 취약점 속보 요약</description>
 <language>ko</language>
-<lastBuildDate>Fri, 18 Dec 2026 11:39:36 +0900</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 12:39:47 +0900</lastBuildDate>
 <ttl>15</ttl>
+<item>
+<title>🌐 💻 🇰🇷 🏛️ 국립항공박물관, 내부 직원 권한 외 개인정보 열람·유출</title>
+<link>https://www.boannews.com/news/articleView.html?idxno=148098</link>
+<guid isPermaLink="false">https://www.boannews.com/news/articleView.html?idxno=148098</guid>
+<pubDate>Fri, 18 Dec 2026 12:39:47 +0900</pubDate>
+<category>보안뉴스</category>
+<description><![CDATA[14일 권한 없는 내부 직원이 그룹웨어에 접근해 임직원 성명·직급·연봉·성과급 지급액 등을 열람한 사실이 확인돼 18일 정보주체에게 통지됐습니다.]]></description>
+</item>
 <item>
 <title>🇪🇸 🏛️ Hyflock 랜섬웨어, 스페인 국제개발협력청(AECID) 침해 주장</title>
 <link>https://www.ransomware.live/id/QUVDSUQgPSBTcGFuaXNoIEFnZW5jeSBmb3IgSW50ZXJuYXRpb25hbCBEZXZlbG9wbWVudCBDb29wZXJhdGlvbiAoQUVDSUQpIEVsIFNhbHZhZG9yIE9mZmljLi4uQEhZRkxPQ0s</link>
@@ -93,14 +101,6 @@
 <pubDate>Fri, 18 Dec 2026 07:41:34 +0900</pubDate>
 <category>Ransomware.live</category>
 <description><![CDATA[Emperador가 글로벌 투자 플랫폼 이토로의 48만 6,064개 계정(8MB) 유출을 주장했다. 사용자명·이름·인증 등급 등이며 이메일·비밀번호·KYC는 제외됐다.]]></description>
-</item>
-<item>
-<title>🇺🇸 🏦 Emperador, 블랙스톤 문서 제출물 유출 주장</title>
-<link>https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I</link>
-<guid isPermaLink="false">https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I</guid>
-<pubDate>Fri, 18 Dec 2026 07:41:33 +0900</pubDate>
-<category>Ransomware.live</category>
-<description><![CDATA[Emperador가 세계 최대 대체자산운용사 블랙스톤의 비공개 문서 제출물 1,156건(41KB)을 확보했다고 주장했다. 유통사·작성자 정보 등이며 개인정보는 미포함이다.]]></description>
 </item>
 </channel>
 </rss>
